@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "compute.schema.json",
+  "title": "Compute record, schema 1",
+  "description": "A GPU rental rate: provider, product, hourly rate, region and conditions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "type", "title", "summary", "aliases", "status", "observed_on", "sources", "links", "unknowns", "schema",
+    "provider", "product", "hourly_rate", "currency", "region", "conditions"
+  ],
+  "properties": {
+    "review": { "$ref": "review.schema.json" },
+    "provenance": { "$ref": "provenance.schema.json" },
+    "id": { "$ref": "envelope.schema.json#/$defs/id", "pattern": "^compute/" },
+    "type": { "const": "compute" },
+    "title": { "$ref": "envelope.schema.json#/$defs/title" },
+    "summary": { "$ref": "envelope.schema.json#/$defs/summary" },
+    "aliases": { "$ref": "envelope.schema.json#/$defs/aliases" },
+    "status": { "$ref": "envelope.schema.json#/$defs/status" },
+    "observed_on": { "$ref": "envelope.schema.json#/$defs/observed_on" },
+    "sources": { "$ref": "envelope.schema.json#/$defs/sources", "minItems": 1 },
+    "links": { "$ref": "envelope.schema.json#/$defs/links" },
+    "supersedes": { "$ref": "envelope.schema.json#/$defs/supersedes" },
+    "unknowns": { "$ref": "envelope.schema.json#/$defs/unknowns" },
+    "schema": { "$ref": "envelope.schema.json#/$defs/schema" },
+    "provider": { "$ref": "envelope.schema.json#/$defs/provider_id" },
+    "product": { "description": "The provider's product code.", "type": "string", "minLength": 1, "maxLength": 80 },
+    "hourly_rate": { "$ref": "envelope.schema.json#/$defs/decimal" },
+    "currency": { "$ref": "envelope.schema.json#/$defs/currency" },
+    "region": { "type": ["string", "null"], "minLength": 1, "maxLength": 80 },
+    "conditions": { "description": "What the rate depends on, such as on-demand or spot.", "$ref": "envelope.schema.json#/$defs/text_or_null" }
+  }
+}

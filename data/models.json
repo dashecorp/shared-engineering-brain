@@ -1,0 +1,6531 @@
+{
+  "format": 1,
+  "type": "model",
+  "records": [
+    {
+      "id": "model/anthropic/claude-fable-5",
+      "type": "model",
+      "title": "Claude Fable 5",
+      "summary": "Claude Fable 5 (claude-fable-5): context 1,000,000 tokens, output up to 128,000, 10/50 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude fable 5",
+        "fable 5",
+        "claude-fable-5"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-fable-5",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-06-09",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "10",
+          "cached_input_read": "1",
+          "cached_input_write": "12.50",
+          "output": "50",
+          "batch_input": "5",
+          "batch_output": "25",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-fable-5-1",
+      "type": "model",
+      "title": "Claude Fable 5.1",
+      "summary": "Claude Fable 5.1 (claude-fable-5-1): context 1,000,000 tokens, output up to 128,000, 10/50 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude fable 5.1",
+        "fable 5.1",
+        "claude-fable-5-1"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-fable-5-1",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-09-01",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "10",
+          "cached_input_read": "0.25",
+          "cached_input_write": "12.50",
+          "output": "50",
+          "batch_input": "5",
+          "batch_output": "25",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-fable-5-2",
+      "type": "model",
+      "title": "Claude Fable 5.2",
+      "summary": "Claude Fable 5.2 (claude-fable-5-2): context 1,000,000 tokens, output up to 128,000, 8/40 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude fable 5.2",
+        "fable 5.2",
+        "claude-fable-5-2"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-fable-5-2",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-11-09",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "8",
+          "cached_input_read": "0.20",
+          "cached_input_write": "10",
+          "output": "40",
+          "batch_input": "4",
+          "batch_output": "20",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Fast mode",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "16",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "80",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-haiku-4-5",
+      "type": "model",
+      "title": "Claude Haiku 4.5",
+      "summary": "Claude Haiku 4.5 (claude-haiku-4-5-20251001): context 200,000 tokens, output up to 64,000, 1/5 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude haiku 4.5",
+        "haiku 4.5",
+        "claude-haiku-4-5",
+        "claude-haiku-4-5-20251001"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-haiku-4-5-20251001",
+      "context_window": 200000,
+      "max_output": 64000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2025-10-15",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1",
+          "cached_input_read": "0.10",
+          "cached_input_write": "1.25",
+          "output": "5",
+          "batch_input": "0.50",
+          "batch_output": "2.50",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-haiku-5-5",
+      "type": "model",
+      "title": "Claude Haiku 5.5",
+      "summary": "Claude Haiku 5.5 (claude-haiku-5-5): context 1,000,000 tokens, output up to 128,000, 0.10/0.50 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude haiku 5.5",
+        "haiku 5.5",
+        "claude-haiku-5-5"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-haiku-5-5",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-10-07",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Prompt up to 100,000 tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.10",
+          "cached_input_read": "0.01",
+          "cached_input_write": "0.125",
+          "output": "0.50",
+          "batch_input": "0.05",
+          "batch_output": "0.25",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Prompt over 100,000 tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.50",
+          "cached_input_read": "0.05",
+          "cached_input_write": "0.625",
+          "output": "2.50",
+          "batch_input": "0.25",
+          "batch_output": "1.25",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-mythos-5",
+      "type": "model",
+      "title": "Claude Mythos 5",
+      "summary": "Claude Mythos 5 (claude-mythos-5): context 1,000,000 tokens, output up to 128,000, 10/50 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude mythos 5",
+        "mythos 5",
+        "claude-mythos-5"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-mythos-5",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-06-09",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "10",
+          "cached_input_read": "1",
+          "cached_input_write": "12.50",
+          "output": "50",
+          "batch_input": "5",
+          "batch_output": "25",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-mythos-5-1",
+      "type": "model",
+      "title": "Claude Mythos 5.1",
+      "summary": "Claude Mythos 5.1 (claude-mythos-5-1): context 1,000,000 tokens, output up to 128,000, 10/50 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude mythos 5.1",
+        "mythos 5.1",
+        "claude-mythos-5-1"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-mythos-5-1",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-09-01",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "10",
+          "cached_input_read": "0.25",
+          "cached_input_write": "12.50",
+          "output": "50",
+          "batch_input": "5",
+          "batch_output": "25",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-mythos-5-2",
+      "type": "model",
+      "title": "Claude Mythos 5.2",
+      "summary": "Claude Mythos 5.2 (claude-mythos-5-2): context 1,000,000 tokens, output up to 128,000, 8/40 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude mythos 5.2",
+        "mythos 5.2",
+        "claude-mythos-5-2"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-mythos-5-2",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-11-09",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "8",
+          "cached_input_read": "0.20",
+          "cached_input_write": "10",
+          "output": "40",
+          "batch_input": "4",
+          "batch_output": "20",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Fast mode",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "16",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "80",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-opus-4",
+      "type": "model",
+      "title": "Claude Opus 4",
+      "summary": "Claude Opus 4 (claude-opus-4-20250514): context 200,000 tokens, output up to 32,000, 15/75 USD per million input/output tokens, retired.",
+      "aliases": [
+        "claude opus 4",
+        "opus 4",
+        "claude-opus-4",
+        "claude-opus-4-20250514"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "released_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-opus-4-20250514",
+      "context_window": 200000,
+      "max_output": 32000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": "2026-06-15",
+      "lifecycle": "retired",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "15",
+          "cached_input_read": "1.50",
+          "cached_input_write": "18.75",
+          "output": "75",
+          "batch_input": "7.50",
+          "batch_output": "37.50",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-opus-4-1",
+      "type": "model",
+      "title": "Claude Opus 4.1",
+      "summary": "Claude Opus 4.1 (claude-opus-4-1-20250805): context 200,000 tokens, output up to 32,000, 15/75 USD per million input/output tokens, retired.",
+      "aliases": [
+        "claude opus 4.1",
+        "opus 4.1",
+        "claude-opus-4-1",
+        "claude-opus-4-1-20250805"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "released_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-opus-4-1-20250805",
+      "context_window": 200000,
+      "max_output": 32000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": "2026-08-05",
+      "lifecycle": "retired",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "15",
+          "cached_input_read": "1.50",
+          "cached_input_write": "18.75",
+          "output": "75",
+          "batch_input": "7.50",
+          "batch_output": "37.50",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-opus-4-5",
+      "type": "model",
+      "title": "Claude Opus 4.5",
+      "summary": "Claude Opus 4.5 (claude-opus-4-5-20251101): context 200,000 tokens, output up to 64,000, 5/25 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude opus 4.5",
+        "opus 4.5",
+        "claude-opus-4-5",
+        "claude-opus-4-5-20251101"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-opus-4-5-20251101",
+      "context_window": 200000,
+      "max_output": 64000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2025-11-24",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "5",
+          "cached_input_read": "0.50",
+          "cached_input_write": "6.25",
+          "output": "25",
+          "batch_input": "2.50",
+          "batch_output": "12.50",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-opus-4-6",
+      "type": "model",
+      "title": "Claude Opus 4.6",
+      "summary": "Claude Opus 4.6 (claude-opus-4-6): context 1,000,000 tokens, output up to 128,000, 5/25 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude opus 4.6",
+        "opus 4.6",
+        "claude-opus-4-6"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-opus-4-6",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-02-05",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "5",
+          "cached_input_read": "0.50",
+          "cached_input_write": "6.25",
+          "output": "25",
+          "batch_input": "2.50",
+          "batch_output": "12.50",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-opus-4-7",
+      "type": "model",
+      "title": "Claude Opus 4.7",
+      "summary": "Claude Opus 4.7 (claude-opus-4-7): context 1,000,000 tokens, output up to 128,000, 5/25 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude opus 4.7",
+        "opus 4.7",
+        "claude-opus-4-7"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-opus-4-7",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-04-16",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "5",
+          "cached_input_read": "0.50",
+          "cached_input_write": "6.25",
+          "output": "25",
+          "batch_input": "2.50",
+          "batch_output": "12.50",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-opus-4-8",
+      "type": "model",
+      "title": "Claude Opus 4.8",
+      "summary": "Claude Opus 4.8 (claude-opus-4-8): context 1,000,000 tokens, output up to 128,000, 5/25 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude opus 4.8",
+        "opus 4.8",
+        "claude-opus-4-8"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-opus-4-8",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-05-28",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "5",
+          "cached_input_read": "0.50",
+          "cached_input_write": "6.25",
+          "output": "25",
+          "batch_input": "2.50",
+          "batch_output": "12.50",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Fast mode, deprecated for this model",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "10",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-opus-5",
+      "type": "model",
+      "title": "Claude Opus 5",
+      "summary": "Claude Opus 5 (claude-opus-5): context 1,000,000 tokens, output up to 128,000, 5/25 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude opus 5",
+        "opus 5",
+        "claude-opus-5"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-opus-5",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-07-24",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "5",
+          "cached_input_read": "0.50",
+          "cached_input_write": "6.25",
+          "output": "25",
+          "batch_input": "2.50",
+          "batch_output": "12.50",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Fast mode, in research preview for this model",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "10",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-opus-5-5",
+      "type": "model",
+      "title": "Claude Opus 5.5",
+      "summary": "Claude Opus 5.5 (claude-opus-5-5): context 1,000,000 tokens, output up to 128,000, 4/20 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude opus 5.5",
+        "opus 5.5",
+        "claude-opus-5-5"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-opus-5-5",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-09-22",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4",
+          "cached_input_read": "0.20",
+          "cached_input_write": "5",
+          "output": "20",
+          "batch_input": "2",
+          "batch_output": "10",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Fast mode",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "8",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "40",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-sonnet-4",
+      "type": "model",
+      "title": "Claude Sonnet 4",
+      "summary": "Claude Sonnet 4 (claude-sonnet-4-20250514): context 200,000 tokens, output up to 64,000, 3/15 USD per million input/output tokens, retired.",
+      "aliases": [
+        "claude sonnet 4",
+        "sonnet 4",
+        "claude-sonnet-4",
+        "claude-sonnet-4-20250514"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "released_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-sonnet-4-20250514",
+      "context_window": 200000,
+      "max_output": 64000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": "2026-06-15",
+      "lifecycle": "retired",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "3",
+          "cached_input_read": "0.30",
+          "cached_input_write": "3.75",
+          "output": "15",
+          "batch_input": "1.50",
+          "batch_output": "7.50",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-sonnet-4-5",
+      "type": "model",
+      "title": "Claude Sonnet 4.5",
+      "summary": "Claude Sonnet 4.5 (claude-sonnet-4-5-20250929): context 200,000 tokens, output up to 64,000, 3/15 USD per million input/output tokens, deprecated.",
+      "aliases": [
+        "claude sonnet 4.5",
+        "sonnet 4.5",
+        "claude-sonnet-4-5",
+        "claude-sonnet-4-5-20250929"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-sonnet-4-5-20250929",
+      "context_window": 200000,
+      "max_output": 64000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2025-09-29",
+      "retires_on": "2026-11-30",
+      "lifecycle": "deprecated",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "3",
+          "cached_input_read": "0.30",
+          "cached_input_write": "3.75",
+          "output": "15",
+          "batch_input": "1.50",
+          "batch_output": "7.50",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-sonnet-4-6",
+      "type": "model",
+      "title": "Claude Sonnet 4.6",
+      "summary": "Claude Sonnet 4.6 (claude-sonnet-4-6): context 1,000,000 tokens, output up to 128,000, 3/15 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude sonnet 4.6",
+        "sonnet 4.6",
+        "claude-sonnet-4-6"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-sonnet-4-6",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-02-17",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "3",
+          "cached_input_read": "0.30",
+          "cached_input_write": "3.75",
+          "output": "15",
+          "batch_input": "1.50",
+          "batch_output": "7.50",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-sonnet-5",
+      "type": "model",
+      "title": "Claude Sonnet 5",
+      "summary": "Claude Sonnet 5 (claude-sonnet-5): context 1,000,000 tokens, output up to 128,000, 2/10 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude sonnet 5",
+        "sonnet 5",
+        "claude-sonnet-5"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-sonnet-5",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-06-30",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2",
+          "cached_input_read": "0.20",
+          "cached_input_write": "2.50",
+          "output": "10",
+          "batch_input": "1",
+          "batch_output": "5",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/anthropic/claude-sonnet-5-5",
+      "type": "model",
+      "title": "Claude Sonnet 5.5",
+      "summary": "Claude Sonnet 5.5 (claude-sonnet-5-5): context 1,000,000 tokens, output up to 128,000, 2/10 USD per million input/output tokens, active.",
+      "aliases": [
+        "claude sonnet 5.5",
+        "sonnet 5.5",
+        "claude-sonnet-5-5"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/anthropic-pricing",
+          "retrieved": "2026-11-11T19:14:05Z",
+          "snapshot_sha256": "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+        },
+        {
+          "id": "source/anthropic-models",
+          "retrieved": "2026-11-11T19:14:14Z",
+          "snapshot_sha256": "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+        },
+        {
+          "id": "source/anthropic-deprecations",
+          "retrieved": "2026-11-11T19:14:16Z",
+          "snapshot_sha256": "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+        }
+      ],
+      "links": [
+        "provider/anthropic"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/anthropic",
+      "model_id": "claude-sonnet-5-5",
+      "context_window": 1000000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-09-28",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2",
+          "cached_input_read": "0.10",
+          "cached_input_write": "2.50",
+          "output": "10",
+          "batch_input": "1",
+          "batch_output": "5",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/deepseek/deepseek-flash",
+      "type": "model",
+      "title": "DeepSeek Flash",
+      "summary": "DeepSeek Flash (deepseek-flash): context not stated tokens, output up to 393,216, 0.15/0.6 USD per million input/output tokens, active.",
+      "aliases": [
+        "deepseek flash",
+        "deepseek-flash",
+        "deepseek v4.1 flash",
+        "deepseek-v4-flash",
+        "deepseek-v4-flash-vision-exp"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/deepseek-pricing",
+          "retrieved": "2026-11-11T19:14:31Z",
+          "snapshot_sha256": "56e59eb701b4507939580280e323b65db0f6adac3b0f55896e826678c72307d6"
+        },
+        {
+          "id": "source/deepseek-chat-api",
+          "retrieved": "2026-11-11T19:20:01Z",
+          "snapshot_sha256": "bcd88886521e0bb18f7bbb2a7304b130dc6906ca84d8ed984b1612d1079e4474"
+        },
+        {
+          "id": "source/deepseek-updates",
+          "retrieved": "2026-11-11T19:14:31Z",
+          "snapshot_sha256": "1ed926660b14d9f811a08c475afe9fb91e9b7a374403c144cb3c3d8360868958"
+        },
+        {
+          "id": "source/deepseek-rate-limit",
+          "retrieved": "2026-11-11T19:14:31Z",
+          "snapshot_sha256": "6b1d2074dbb50c02c267adcccac1dcf6956caf0e89bf6b95472479dcc10d50c5"
+        }
+      ],
+      "links": [
+        "provider/deepseek"
+      ],
+      "unknowns": [
+        "context_window",
+        "retires_on",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/deepseek",
+      "model_id": "deepseek-flash",
+      "context_window": null,
+      "max_output": 393216,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-09-10",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "off-peak",
+          "condition": "Off-peak: all other hours, including weekends and Chinese public holidays",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.15",
+          "cached_input_read": "0.003",
+          "cached_input_write": null,
+          "output": "0.6",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "peak",
+          "condition": "Peak hours: 01:00 to 04:00 and 06:00 to 10:00 UTC, Monday to Friday, except Chinese public holidays",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.3",
+          "cached_input_read": "0.006",
+          "cached_input_write": null,
+          "output": "1.2",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/deepseek/deepseek-v4-pro",
+      "type": "model",
+      "title": "DeepSeek V4 Pro",
+      "summary": "DeepSeek V4 Pro (deepseek-v4-pro): context not stated tokens, output up to 393,216, 0.66/1.98 USD per million input/output tokens, active.",
+      "aliases": [
+        "deepseek v4 pro",
+        "deepseek-v4-pro"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/deepseek-pricing",
+          "retrieved": "2026-11-11T19:14:31Z",
+          "snapshot_sha256": "56e59eb701b4507939580280e323b65db0f6adac3b0f55896e826678c72307d6"
+        },
+        {
+          "id": "source/deepseek-chat-api",
+          "retrieved": "2026-11-11T19:20:01Z",
+          "snapshot_sha256": "bcd88886521e0bb18f7bbb2a7304b130dc6906ca84d8ed984b1612d1079e4474"
+        },
+        {
+          "id": "source/deepseek-updates",
+          "retrieved": "2026-11-11T19:14:31Z",
+          "snapshot_sha256": "1ed926660b14d9f811a08c475afe9fb91e9b7a374403c144cb3c3d8360868958"
+        },
+        {
+          "id": "source/deepseek-rate-limit",
+          "retrieved": "2026-11-11T19:14:31Z",
+          "snapshot_sha256": "6b1d2074dbb50c02c267adcccac1dcf6956caf0e89bf6b95472479dcc10d50c5"
+        }
+      ],
+      "links": [
+        "provider/deepseek"
+      ],
+      "unknowns": [
+        "context_window",
+        "retires_on",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/deepseek",
+      "model_id": "deepseek-v4-pro",
+      "context_window": null,
+      "max_output": 393216,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-08-13",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "off-peak",
+          "condition": "Off-peak: all other hours, including weekends and Chinese public holidays",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.66",
+          "cached_input_read": "0.022",
+          "cached_input_write": null,
+          "output": "1.98",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "peak",
+          "condition": "Peak hours: 01:00 to 04:00 and 06:00 to 10:00 UTC, Monday to Friday, except Chinese public holidays",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.32",
+          "cached_input_read": "0.044",
+          "cached_input_write": null,
+          "output": "3.96",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/google/gemini-2.5-flash",
+      "type": "model",
+      "title": "Gemini 2.5 Flash",
+      "summary": "Gemini 2.5 Flash (gemini-2.5-flash): context 1,048,576 tokens, output up to 65,536, 0/0 USD per million input/output tokens, deprecated.",
+      "aliases": [
+        "gemini 2.5 flash",
+        "gemini-2.5-flash"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/google-gemini-pricing",
+          "retrieved": "2026-11-11T19:14:25Z",
+          "snapshot_sha256": "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+        },
+        {
+          "id": "source/google-gemini-models",
+          "retrieved": "2026-11-11T19:14:29Z",
+          "snapshot_sha256": "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+        },
+        {
+          "id": "source/google-gemini-deprecations",
+          "retrieved": "2026-11-11T19:14:30Z",
+          "snapshot_sha256": "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+        }
+      ],
+      "links": [
+        "provider/google"
+      ],
+      "unknowns": [
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/google",
+      "model_id": "gemini-2.5-flash",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2025-06-17",
+      "retires_on": "2026-12-01",
+      "lifecycle": "deprecated",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "free",
+          "condition": "Free tier",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "0",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Text, image or video input",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.30",
+          "cached_input_read": "0.03",
+          "cached_input_write": null,
+          "output": "2.50",
+          "batch_input": "0.15",
+          "batch_output": "1.25",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Text, image or video input",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.15",
+          "cached_input_read": "0.03",
+          "cached_input_write": null,
+          "output": "1.25",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "Text, image or video input",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.54",
+          "cached_input_read": "0.054",
+          "cached_input_write": null,
+          "output": "4.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/google/gemini-2.5-flash-lite",
+      "type": "model",
+      "title": "Gemini 2.5 Flash-Lite",
+      "summary": "Gemini 2.5 Flash-Lite (gemini-2.5-flash-lite): context 1,048,576 tokens, output up to 65,536, 0/0 USD per million input/output tokens, active.",
+      "aliases": [
+        "gemini 2.5 flash-lite",
+        "gemini-2.5-flash-lite"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/google-gemini-pricing",
+          "retrieved": "2026-11-11T19:14:25Z",
+          "snapshot_sha256": "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+        },
+        {
+          "id": "source/google-gemini-models",
+          "retrieved": "2026-11-11T19:14:29Z",
+          "snapshot_sha256": "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+        },
+        {
+          "id": "source/google-gemini-deprecations",
+          "retrieved": "2026-11-11T19:14:30Z",
+          "snapshot_sha256": "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+        }
+      ],
+      "links": [
+        "provider/google"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/google",
+      "model_id": "gemini-2.5-flash-lite",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2025-07-22",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "free",
+          "condition": "Free tier",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "0",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Text, image or video input",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.10",
+          "cached_input_read": "0.01",
+          "cached_input_write": null,
+          "output": "0.40",
+          "batch_input": "0.05",
+          "batch_output": "0.20",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Text, image or video input",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.05",
+          "cached_input_read": "0.01",
+          "cached_input_write": null,
+          "output": "0.20",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "Text, image or video input",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.18",
+          "cached_input_read": "0.018",
+          "cached_input_write": null,
+          "output": "0.72",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/google/gemini-2.5-pro",
+      "type": "model",
+      "title": "Gemini 2.5 Pro",
+      "summary": "Gemini 2.5 Pro (gemini-2.5-pro): context 1,048,576 tokens, output up to 65,536, 0/0 USD per million input/output tokens, deprecated.",
+      "aliases": [
+        "gemini 2.5 pro",
+        "gemini-2.5-pro"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/google-gemini-pricing",
+          "retrieved": "2026-11-11T19:14:25Z",
+          "snapshot_sha256": "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+        },
+        {
+          "id": "source/google-gemini-models",
+          "retrieved": "2026-11-11T19:14:29Z",
+          "snapshot_sha256": "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+        },
+        {
+          "id": "source/google-gemini-deprecations",
+          "retrieved": "2026-11-11T19:14:30Z",
+          "snapshot_sha256": "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+        }
+      ],
+      "links": [
+        "provider/google"
+      ],
+      "unknowns": [
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/google",
+      "model_id": "gemini-2.5-pro",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2025-06-17",
+      "retires_on": "2026-12-01",
+      "lifecycle": "deprecated",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "free",
+          "condition": "Free tier",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "0",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Prompt up to 200K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.25",
+          "cached_input_read": "0.125",
+          "cached_input_write": null,
+          "output": "10.00",
+          "batch_input": "0.625",
+          "batch_output": "5.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Prompt over 200K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.50",
+          "cached_input_read": "0.25",
+          "cached_input_write": null,
+          "output": "15.00",
+          "batch_input": "1.25",
+          "batch_output": "7.50",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Prompt up to 200K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.625",
+          "cached_input_read": "0.125",
+          "cached_input_write": null,
+          "output": "5.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Prompt over 200K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.25",
+          "cached_input_read": "0.25",
+          "cached_input_write": null,
+          "output": "7.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "Prompt up to 200K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.25",
+          "cached_input_read": "0.225",
+          "cached_input_write": null,
+          "output": "18.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "Prompt over 200K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.50",
+          "cached_input_read": "0.45",
+          "cached_input_write": null,
+          "output": "27.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/google/gemini-3-flash-preview",
+      "type": "model",
+      "title": "Gemini 3 Flash Preview",
+      "summary": "Gemini 3 Flash Preview (gemini-3-flash-preview): context 1,048,576 tokens, output up to 65,536, 0/0 USD per million input/output tokens, active.",
+      "aliases": [
+        "gemini 3 flash preview",
+        "gemini-3-flash-preview"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/google-gemini-pricing",
+          "retrieved": "2026-11-11T19:14:25Z",
+          "snapshot_sha256": "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+        },
+        {
+          "id": "source/google-gemini-models",
+          "retrieved": "2026-11-11T19:14:29Z",
+          "snapshot_sha256": "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+        },
+        {
+          "id": "source/google-gemini-deprecations",
+          "retrieved": "2026-11-11T19:14:30Z",
+          "snapshot_sha256": "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+        }
+      ],
+      "links": [
+        "provider/google"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/google",
+      "model_id": "gemini-3-flash-preview",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2025-12-17",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "free",
+          "condition": "Free tier",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0",
+          "cached_input_read": "0",
+          "cached_input_write": null,
+          "output": "0",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Text, image or video input",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.50",
+          "cached_input_read": "0.05",
+          "cached_input_write": null,
+          "output": "3.00",
+          "batch_input": "0.25",
+          "batch_output": "1.50",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Text, image or video input",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.25",
+          "cached_input_read": "0.05",
+          "cached_input_write": null,
+          "output": "1.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "Text, image or video input",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.90",
+          "cached_input_read": "0.09",
+          "cached_input_write": null,
+          "output": "5.40",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/google/gemini-3.1-flash-lite",
+      "type": "model",
+      "title": "Gemini 3.1 Flash-Lite",
+      "summary": "Gemini 3.1 Flash-Lite (gemini-3.1-flash-lite): context 1,048,576 tokens, output up to 65,536, 0/0 USD per million input/output tokens, deprecated.",
+      "aliases": [
+        "gemini 3.1 flash-lite",
+        "gemini-3.1-flash-lite"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/google-gemini-pricing",
+          "retrieved": "2026-11-11T19:14:25Z",
+          "snapshot_sha256": "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+        },
+        {
+          "id": "source/google-gemini-models",
+          "retrieved": "2026-11-11T19:14:29Z",
+          "snapshot_sha256": "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+        },
+        {
+          "id": "source/google-gemini-deprecations",
+          "retrieved": "2026-11-11T19:14:30Z",
+          "snapshot_sha256": "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+        }
+      ],
+      "links": [
+        "provider/google"
+      ],
+      "unknowns": [
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/google",
+      "model_id": "gemini-3.1-flash-lite",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-05-07",
+      "retires_on": "2027-05-07",
+      "lifecycle": "deprecated",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "free",
+          "condition": "Free tier",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "0",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Text, image or video input",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.25",
+          "cached_input_read": "0.025",
+          "cached_input_write": null,
+          "output": "1.50",
+          "batch_input": "0.125",
+          "batch_output": "0.75",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Text, image or video input",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.125",
+          "cached_input_read": "0.0125",
+          "cached_input_write": null,
+          "output": "0.75",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "Text, image or video input",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.45",
+          "cached_input_read": "0.045",
+          "cached_input_write": null,
+          "output": "2.70",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/google/gemini-3.1-pro-preview",
+      "type": "model",
+      "title": "Gemini 3.1 Pro Preview",
+      "summary": "Gemini 3.1 Pro Preview (gemini-3.1-pro-preview): context 1,048,576 tokens, output up to 65,536, 2.00/12.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gemini 3.1 pro preview",
+        "gemini-3.1-pro-preview"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/google-gemini-pricing",
+          "retrieved": "2026-11-11T19:14:25Z",
+          "snapshot_sha256": "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+        },
+        {
+          "id": "source/google-gemini-models",
+          "retrieved": "2026-11-11T19:14:29Z",
+          "snapshot_sha256": "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+        },
+        {
+          "id": "source/google-gemini-deprecations",
+          "retrieved": "2026-11-11T19:14:30Z",
+          "snapshot_sha256": "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+        }
+      ],
+      "links": [
+        "provider/google"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.cached_input_write",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/google",
+      "model_id": "gemini-3.1-pro-preview",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-02-19",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Prompt up to 200K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.20",
+          "cached_input_write": null,
+          "output": "12.00",
+          "batch_input": "1.00",
+          "batch_output": "6.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Prompt over 200K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.00",
+          "cached_input_read": "0.40",
+          "cached_input_write": null,
+          "output": "18.00",
+          "batch_input": "2.00",
+          "batch_output": "9.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Prompt up to 200K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.00",
+          "cached_input_read": "0.20",
+          "cached_input_write": null,
+          "output": "6.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Prompt over 200K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.40",
+          "cached_input_write": null,
+          "output": "9.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "Prompt up to 200K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "3.60",
+          "cached_input_read": "0.36",
+          "cached_input_write": null,
+          "output": "21.60",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "Prompt over 200K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "7.20",
+          "cached_input_read": "0.72",
+          "cached_input_write": null,
+          "output": "32.40",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/google/gemini-3.5-flash-lite",
+      "type": "model",
+      "title": "Gemini 3.5 Flash-Lite",
+      "summary": "Gemini 3.5 Flash-Lite (gemini-3.5-flash-lite): context 1,048,576 tokens, output up to 65,536, 0/0 USD per million input/output tokens, active.",
+      "aliases": [
+        "gemini 3.5 flash-lite",
+        "gemini-3.5-flash-lite"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/google-gemini-pricing",
+          "retrieved": "2026-11-11T19:14:25Z",
+          "snapshot_sha256": "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+        },
+        {
+          "id": "source/google-gemini-models",
+          "retrieved": "2026-11-11T19:14:29Z",
+          "snapshot_sha256": "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+        },
+        {
+          "id": "source/google-gemini-deprecations",
+          "retrieved": "2026-11-11T19:14:30Z",
+          "snapshot_sha256": "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+        }
+      ],
+      "links": [
+        "provider/google"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/google",
+      "model_id": "gemini-3.5-flash-lite",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-07-21",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "free",
+          "condition": "Free tier",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "0",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.30",
+          "cached_input_read": "0.03",
+          "cached_input_write": null,
+          "output": "2.50",
+          "batch_input": "0.15",
+          "batch_output": "1.25",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.15",
+          "cached_input_read": "0.02",
+          "cached_input_write": null,
+          "output": "1.25",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.54",
+          "cached_input_read": "0.05",
+          "cached_input_write": null,
+          "output": "4.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/google/gemini-3.6-flash",
+      "type": "model",
+      "title": "Gemini 3.6 Flash",
+      "summary": "Gemini 3.6 Flash (gemini-3.6-flash): context 1,048,576 tokens, output up to 65,536, 0/0 USD per million input/output tokens, active.",
+      "aliases": [
+        "gemini 3.6 flash",
+        "gemini-3.6-flash"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/google-gemini-pricing",
+          "retrieved": "2026-11-11T19:14:25Z",
+          "snapshot_sha256": "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+        },
+        {
+          "id": "source/google-gemini-models",
+          "retrieved": "2026-11-11T19:14:29Z",
+          "snapshot_sha256": "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+        },
+        {
+          "id": "source/google-gemini-deprecations",
+          "retrieved": "2026-11-11T19:14:30Z",
+          "snapshot_sha256": "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+        }
+      ],
+      "links": [
+        "provider/google"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/google",
+      "model_id": "gemini-3.6-flash",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-07-21",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "free",
+          "condition": "Free tier",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0",
+          "cached_input_read": "0",
+          "cached_input_write": null,
+          "output": "0",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Until 2026-12-31",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.75",
+          "cached_input_read": "0.075",
+          "cached_input_write": null,
+          "output": "3.75",
+          "batch_input": "0.375",
+          "batch_output": "1.875",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "From 2027-01-01",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.50",
+          "cached_input_read": "0.15",
+          "cached_input_write": null,
+          "output": "7.50",
+          "batch_input": "0.75",
+          "batch_output": "3.75",
+          "effective_on": "2027-01-01"
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Until 2026-12-31",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.375",
+          "cached_input_read": "0.0375",
+          "cached_input_write": null,
+          "output": "1.875",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "From 2027-01-01",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.75",
+          "cached_input_read": "0.075",
+          "cached_input_write": null,
+          "output": "3.75",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": "2027-01-01"
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "Until 2026-12-31",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.35",
+          "cached_input_read": "0.135",
+          "cached_input_write": null,
+          "output": "6.75",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "From 2027-01-01",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.70",
+          "cached_input_read": "0.27",
+          "cached_input_write": null,
+          "output": "13.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": "2027-01-01"
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/google/gemini-3.8-flash",
+      "type": "model",
+      "title": "Gemini 3.8 Flash",
+      "summary": "Gemini 3.8 Flash (gemini-3.8-flash): context 1,048,576 tokens, output up to 65,536, 0/0 USD per million input/output tokens, active.",
+      "aliases": [
+        "gemini 3.8 flash",
+        "gemini-3.8-flash"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/google-gemini-pricing",
+          "retrieved": "2026-11-11T19:14:25Z",
+          "snapshot_sha256": "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+        },
+        {
+          "id": "source/google-gemini-models",
+          "retrieved": "2026-11-11T19:14:29Z",
+          "snapshot_sha256": "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+        },
+        {
+          "id": "source/google-gemini-deprecations",
+          "retrieved": "2026-11-11T19:14:30Z",
+          "snapshot_sha256": "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+        }
+      ],
+      "links": [
+        "provider/google"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.cached_input_write",
+        "pricing.batch_input",
+        "pricing.batch_output",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/google",
+      "model_id": "gemini-3.8-flash",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-09-02",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "free",
+          "condition": "Free tier",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0",
+          "cached_input_read": "0",
+          "cached_input_write": null,
+          "output": "0",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Until 2026-12-31",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.75",
+          "cached_input_read": "0.075",
+          "cached_input_write": null,
+          "output": "3.75",
+          "batch_input": "0.375",
+          "batch_output": "1.875",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "From 2027-01-01",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.50",
+          "cached_input_read": "0.15",
+          "cached_input_write": null,
+          "output": "7.50",
+          "batch_input": "0.75",
+          "batch_output": "3.75",
+          "effective_on": "2027-01-01"
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Until 2026-12-31",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.375",
+          "cached_input_read": "0.0375",
+          "cached_input_write": null,
+          "output": "1.875",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "From 2027-01-01",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.75",
+          "cached_input_read": "0.075",
+          "cached_input_write": null,
+          "output": "3.75",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": "2027-01-01"
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "Until 2026-12-31",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.35",
+          "cached_input_read": "0.135",
+          "cached_input_write": null,
+          "output": "6.75",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "From 2027-01-01",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.70",
+          "cached_input_read": "0.27",
+          "cached_input_write": null,
+          "output": "13.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": "2027-01-01"
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/google/gemini-4-argon",
+      "type": "model",
+      "title": "Gemini 4 Argon",
+      "summary": "Gemini 4 Argon (gemini-4-argon): context 1,048,576 tokens, output up to 65,536, 2.00/10.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gemini 4 argon",
+        "gemini-4-argon"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/google-gemini-pricing",
+          "retrieved": "2026-11-11T19:14:25Z",
+          "snapshot_sha256": "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+        },
+        {
+          "id": "source/google-gemini-models",
+          "retrieved": "2026-11-11T19:14:29Z",
+          "snapshot_sha256": "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+        },
+        {
+          "id": "source/google-gemini-deprecations",
+          "retrieved": "2026-11-11T19:14:30Z",
+          "snapshot_sha256": "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+        }
+      ],
+      "links": [
+        "provider/google"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.cached_input_write",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/google",
+      "model_id": "gemini-4-argon",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-10-13",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Until 2026-11-30",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.10",
+          "cached_input_write": null,
+          "output": "10.00",
+          "batch_input": "1.00",
+          "batch_output": "5.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "From 2026-12-01",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.00",
+          "cached_input_read": "0.20",
+          "cached_input_write": null,
+          "output": "20.00",
+          "batch_input": "2.00",
+          "batch_output": "10.00",
+          "effective_on": "2026-12-01"
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Until 2026-11-30",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.00",
+          "cached_input_read": "0.05",
+          "cached_input_write": null,
+          "output": "5.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "From 2026-12-01",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.10",
+          "cached_input_write": null,
+          "output": "10.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": "2026-12-01"
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "Until 2026-11-30",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "3.60",
+          "cached_input_read": "0.18",
+          "cached_input_write": null,
+          "output": "18.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "From 2026-12-01",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "7.20",
+          "cached_input_read": "0.36",
+          "cached_input_write": null,
+          "output": "36.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": "2026-12-01"
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/google/gemini-4-carbon",
+      "type": "model",
+      "title": "Gemini 4 Carbon",
+      "summary": "Gemini 4 Carbon (gemini-4-carbon): context 1,048,576 tokens, output up to 65,536, 2.00/10.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gemini 4 carbon",
+        "gemini-4-carbon"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/google-gemini-pricing",
+          "retrieved": "2026-11-11T19:14:25Z",
+          "snapshot_sha256": "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+        },
+        {
+          "id": "source/google-gemini-models",
+          "retrieved": "2026-11-11T19:14:29Z",
+          "snapshot_sha256": "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+        },
+        {
+          "id": "source/google-gemini-deprecations",
+          "retrieved": "2026-11-11T19:14:30Z",
+          "snapshot_sha256": "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+        }
+      ],
+      "links": [
+        "provider/google"
+      ],
+      "unknowns": [
+        "retires_on",
+        "pricing.cached_input_write",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/google",
+      "model_id": "gemini-4-carbon",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": "2026-11-10",
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Until 2026-11-30",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.10",
+          "cached_input_write": null,
+          "output": "10.00",
+          "batch_input": "1.00",
+          "batch_output": "5.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "From 2026-12-01",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.00",
+          "cached_input_read": "0.20",
+          "cached_input_write": null,
+          "output": "20.00",
+          "batch_input": "2.00",
+          "batch_output": "10.00",
+          "effective_on": "2026-12-01"
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Until 2026-11-30",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.00",
+          "cached_input_read": "0.05",
+          "cached_input_write": null,
+          "output": "5.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "From 2026-12-01",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.10",
+          "cached_input_write": null,
+          "output": "10.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": "2026-12-01"
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "Until 2026-11-30",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "3.60",
+          "cached_input_read": "0.18",
+          "cached_input_write": null,
+          "output": "18.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "priority",
+          "condition": "From 2026-12-01",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "7.20",
+          "cached_input_read": "0.36",
+          "cached_input_write": null,
+          "output": "36.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": "2026-12-01"
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-5.2",
+      "type": "model",
+      "title": "GPT-5.2",
+      "summary": "GPT-5.2 (gpt-5.2): context 400,000 tokens, output up to 128,000, 1.75/14.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-5.2",
+        "gpt-5.2-2025-12-11"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.cached_input_write",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-5.2",
+      "context_window": 400000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.75",
+          "cached_input_read": "0.175",
+          "cached_input_write": null,
+          "output": "14.00",
+          "batch_input": "0.875",
+          "batch_output": "7.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.875",
+          "cached_input_read": "0.0875",
+          "cached_input_write": null,
+          "output": "7.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "3.50",
+          "cached_input_read": "0.35",
+          "cached_input_write": null,
+          "output": "28.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-12"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-12",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-5.2-pro",
+      "type": "model",
+      "title": "GPT-5.2 Pro",
+      "summary": "GPT-5.2 Pro (gpt-5.2-pro): context 400,000 tokens, output up to 128,000, 21.00/168.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-5.2 pro",
+        "gpt-5.2-pro",
+        "gpt-5.2-pro-2025-12-11"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.effective_on"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-5.2-pro",
+      "context_window": 400000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "21.00",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "168.00",
+          "batch_input": "10.50",
+          "batch_output": "84.00",
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-12"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-12",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-5.4",
+      "type": "model",
+      "title": "GPT-5.4",
+      "summary": "GPT-5.4 (gpt-5.4): context 1,050,000 tokens, output up to 128,000, 2.50/15.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-5.4",
+        "gpt-5.4-2026-03-05"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.cached_input_write",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-5.4",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.50",
+          "cached_input_read": "0.25",
+          "cached_input_write": null,
+          "output": "15.00",
+          "batch_input": "1.25",
+          "batch_output": "7.50",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "5.00",
+          "cached_input_read": "0.50",
+          "cached_input_write": null,
+          "output": "22.50",
+          "batch_input": "2.50",
+          "batch_output": "11.25",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.25",
+          "cached_input_read": "0.13",
+          "cached_input_write": null,
+          "output": "7.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.50",
+          "cached_input_read": "0.25",
+          "cached_input_write": null,
+          "output": "11.25",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "5.00",
+          "cached_input_read": "0.50",
+          "cached_input_write": null,
+          "output": "30.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-12"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-12",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-5.4-mini",
+      "type": "model",
+      "title": "GPT-5.4 Mini",
+      "summary": "GPT-5.4 Mini (gpt-5.4-mini): context 400,000 tokens, output up to 128,000, 0.75/4.50 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-5.4 mini",
+        "gpt-5.4-mini",
+        "gpt-5.4-mini-2026-03-17"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.cached_input_write",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-5.4-mini",
+      "context_window": 400000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.75",
+          "cached_input_read": "0.075",
+          "cached_input_write": null,
+          "output": "4.50",
+          "batch_input": "0.375",
+          "batch_output": "2.25",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.375",
+          "cached_input_read": "0.0375",
+          "cached_input_write": null,
+          "output": "2.25",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": null,
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.50",
+          "cached_input_read": "0.15",
+          "cached_input_write": null,
+          "output": "9.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-12"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-12",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-5.4-pro",
+      "type": "model",
+      "title": "GPT-5.4 Pro",
+      "summary": "GPT-5.4 Pro (gpt-5.4-pro): context 1,050,000 tokens, output up to 128,000, 30.00/180.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-5.4 pro",
+        "gpt-5.4-pro",
+        "gpt-5.4-pro-2026-03-05"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-5.4-pro",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "30.00",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "180.00",
+          "batch_input": "15.00",
+          "batch_output": "90.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "60.00",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "270.00",
+          "batch_input": "30.00",
+          "batch_output": "135.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "15.00",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "90.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "30.00",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "135.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-12"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-12",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-5.5",
+      "type": "model",
+      "title": "GPT-5.5",
+      "summary": "GPT-5.5 (gpt-5.5): context 1,050,000 tokens, output up to 128,000, 5.00/30.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-5.5",
+        "gpt-5.5-2026-04-23"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.cached_input_write",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-5.5",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "5.00",
+          "cached_input_read": "0.50",
+          "cached_input_write": null,
+          "output": "30.00",
+          "batch_input": "2.50",
+          "batch_output": "15.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "10.00",
+          "cached_input_read": "1.00",
+          "cached_input_write": null,
+          "output": "45.00",
+          "batch_input": "5.00",
+          "batch_output": "22.50",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.50",
+          "cached_input_read": "0.25",
+          "cached_input_write": null,
+          "output": "15.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "5.00",
+          "cached_input_read": "0.50",
+          "cached_input_write": null,
+          "output": "22.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "12.50",
+          "cached_input_read": "1.25",
+          "cached_input_write": null,
+          "output": "75.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-12"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-12",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-5.5-pro",
+      "type": "model",
+      "title": "GPT-5.5 Pro",
+      "summary": "GPT-5.5 Pro (gpt-5.5-pro): context 1,050,000 tokens, output up to 128,000, 30.00/180.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-5.5 pro",
+        "gpt-5.5-pro",
+        "gpt-5.5-pro-2026-04-23"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.cached_input_read",
+        "pricing.cached_input_write",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-5.5-pro",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "30.00",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "180.00",
+          "batch_input": "15.00",
+          "batch_output": "90.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "60.00",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "270.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "15.00",
+          "cached_input_read": null,
+          "cached_input_write": null,
+          "output": "90.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-12"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-12",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-5.6-luna",
+      "type": "model",
+      "title": "GPT-5.6 Luna",
+      "summary": "GPT-5.6 Luna (gpt-5.6-luna): context 1,050,000 tokens, output up to 128,000, 0.20/1.20 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-5.6 luna",
+        "gpt-5.6-luna"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-5.6-luna",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.20",
+          "cached_input_read": "0.02",
+          "cached_input_write": "0.25",
+          "output": "1.20",
+          "batch_input": "0.10",
+          "batch_output": "0.60",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.40",
+          "cached_input_read": "0.04",
+          "cached_input_write": "0.50",
+          "output": "1.80",
+          "batch_input": "0.20",
+          "batch_output": "0.90",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.10",
+          "cached_input_read": "0.01",
+          "cached_input_write": "0.125",
+          "output": "0.60",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.20",
+          "cached_input_read": "0.02",
+          "cached_input_write": "0.25",
+          "output": "0.90",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.40",
+          "cached_input_read": "0.04",
+          "cached_input_write": "0.50",
+          "output": "2.40",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.80",
+          "cached_input_read": "0.08",
+          "cached_input_write": "1.00",
+          "output": "3.60",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-5.6-sol",
+      "type": "model",
+      "title": "GPT-5.6 Sol",
+      "summary": "GPT-5.6 Sol (gpt-5.6-sol): context 1,050,000 tokens, output up to 128,000, 4.00/20.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-5.6 sol",
+        "gpt-5.6-sol"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-5.6-sol",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.00",
+          "cached_input_read": "0.40",
+          "cached_input_write": "5.00",
+          "output": "20.00",
+          "batch_input": "2.00",
+          "batch_output": "10.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "8.00",
+          "cached_input_read": "0.80",
+          "cached_input_write": "10.00",
+          "output": "30.00",
+          "batch_input": "4.00",
+          "batch_output": "15.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.20",
+          "cached_input_write": "2.50",
+          "output": "10.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.00",
+          "cached_input_read": "0.40",
+          "cached_input_write": "5.00",
+          "output": "15.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "8.00",
+          "cached_input_read": "0.80",
+          "cached_input_write": "10.00",
+          "output": "40.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "16.00",
+          "cached_input_read": "1.60",
+          "cached_input_write": "20.00",
+          "output": "60.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-5.6-terra",
+      "type": "model",
+      "title": "GPT-5.6 Terra",
+      "summary": "GPT-5.6 Terra (gpt-5.6-terra): context 1,050,000 tokens, output up to 128,000, 2.00/12.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-5.6 terra",
+        "gpt-5.6-terra"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-5.6-terra",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.20",
+          "cached_input_write": "2.50",
+          "output": "12.00",
+          "batch_input": "1.00",
+          "batch_output": "6.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.00",
+          "cached_input_read": "0.40",
+          "cached_input_write": "5.00",
+          "output": "18.00",
+          "batch_input": "2.00",
+          "batch_output": "9.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.00",
+          "cached_input_read": "0.10",
+          "cached_input_write": "1.25",
+          "output": "6.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.20",
+          "cached_input_write": "2.50",
+          "output": "9.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.00",
+          "cached_input_read": "0.40",
+          "cached_input_write": "5.00",
+          "output": "24.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "8.00",
+          "cached_input_read": "0.80",
+          "cached_input_write": "10.00",
+          "output": "36.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-6-astra",
+      "type": "model",
+      "title": "GPT-6 Astra",
+      "summary": "GPT-6 Astra (gpt-6-astra): context 1,050,000 tokens, output up to 128,000, 10.00/50.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-6 astra",
+        "gpt-6-astra"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-6-astra",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "10.00",
+          "cached_input_read": "1.00",
+          "cached_input_write": "12.50",
+          "output": "50.00",
+          "batch_input": "5.00",
+          "batch_output": "25.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "20.00",
+          "cached_input_read": "2.00",
+          "cached_input_write": "25.00",
+          "output": "75.00",
+          "batch_input": "10.00",
+          "batch_output": "37.50",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "5.00",
+          "cached_input_read": "0.50",
+          "cached_input_write": "6.25",
+          "output": "25.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "10.00",
+          "cached_input_read": "1.00",
+          "cached_input_write": "12.50",
+          "output": "37.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "20.00",
+          "cached_input_read": "2.00",
+          "cached_input_write": "25.00",
+          "output": "100.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "40.00",
+          "cached_input_read": "4.00",
+          "cached_input_write": "50.00",
+          "output": "150.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-6-luna",
+      "type": "model",
+      "title": "GPT-6 Luna",
+      "summary": "GPT-6 Luna (gpt-6-luna): context 1,050,000 tokens, output up to 128,000, 0.10/0.50 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-6 luna",
+        "gpt-6-luna"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-6-luna",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.10",
+          "cached_input_read": "0.01",
+          "cached_input_write": "0.125",
+          "output": "0.50",
+          "batch_input": "0.05",
+          "batch_output": "0.25",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.20",
+          "cached_input_read": "0.02",
+          "cached_input_write": "0.25",
+          "output": "0.75",
+          "batch_input": "0.10",
+          "batch_output": "0.375",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.05",
+          "cached_input_read": "0.005",
+          "cached_input_write": "0.0625",
+          "output": "0.25",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.10",
+          "cached_input_read": "0.01",
+          "cached_input_write": "0.125",
+          "output": "0.375",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.20",
+          "cached_input_read": "0.02",
+          "cached_input_write": "0.25",
+          "output": "1.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.40",
+          "cached_input_read": "0.04",
+          "cached_input_write": "0.50",
+          "output": "1.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-6-sol",
+      "type": "model",
+      "title": "GPT-6 Sol",
+      "summary": "GPT-6 Sol (gpt-6-sol): context 1,050,000 tokens, output up to 128,000, 2.00/10.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-6 sol",
+        "gpt-6-sol"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-6-sol",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.20",
+          "cached_input_write": "2.50",
+          "output": "10.00",
+          "batch_input": "1.00",
+          "batch_output": "5.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.00",
+          "cached_input_read": "0.40",
+          "cached_input_write": "5.00",
+          "output": "15.00",
+          "batch_input": "2.00",
+          "batch_output": "7.50",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.00",
+          "cached_input_read": "0.10",
+          "cached_input_write": "1.25",
+          "output": "5.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.20",
+          "cached_input_write": "2.50",
+          "output": "7.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.00",
+          "cached_input_read": "0.40",
+          "cached_input_write": "5.00",
+          "output": "20.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "8.00",
+          "cached_input_read": "0.80",
+          "cached_input_write": "10.00",
+          "output": "30.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-6.1-sol",
+      "type": "model",
+      "title": "GPT-6.1 Sol",
+      "summary": "GPT-6.1 Sol (gpt-6.1-sol): context 1,050,000 tokens, output up to 128,000, 2.00/10.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-6.1 sol",
+        "gpt-6.1-sol"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-6.1-sol",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.10",
+          "cached_input_write": "2.50",
+          "output": "10.00",
+          "batch_input": "1.00",
+          "batch_output": "5.00",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.00",
+          "cached_input_read": "0.20",
+          "cached_input_write": "5.00",
+          "output": "15.00",
+          "batch_input": "2.00",
+          "batch_output": "7.50",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.00",
+          "cached_input_read": "0.05",
+          "cached_input_write": "1.25",
+          "output": "5.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.10",
+          "cached_input_write": "2.50",
+          "output": "7.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.00",
+          "cached_input_read": "0.20",
+          "cached_input_write": "5.00",
+          "output": "20.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "8.00",
+          "cached_input_read": "0.40",
+          "cached_input_write": "10.00",
+          "output": "30.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "model/openai/gpt-6.1-terra",
+      "type": "model",
+      "title": "GPT-6.1 Terra",
+      "summary": "GPT-6.1 Terra (gpt-6.1-terra): context 1,050,000 tokens, output up to 128,000, 1.00/5.00 USD per million input/output tokens, active.",
+      "aliases": [
+        "gpt-6.1 terra",
+        "gpt-6.1-terra"
+      ],
+      "status": "current",
+      "observed_on": "2026-11-11",
+      "sources": [
+        {
+          "id": "source/openai-pricing",
+          "retrieved": "2026-11-11T19:14:17Z",
+          "snapshot_sha256": "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+        },
+        {
+          "id": "source/openai-models",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+        },
+        {
+          "id": "source/openai-deprecations",
+          "retrieved": "2026-11-11T19:14:24Z",
+          "snapshot_sha256": "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+        }
+      ],
+      "links": [
+        "provider/openai"
+      ],
+      "unknowns": [
+        "released_on",
+        "retires_on",
+        "pricing.effective_on",
+        "pricing.batch_input",
+        "pricing.batch_output"
+      ],
+      "schema": 1,
+      "provider": "provider/openai",
+      "model_id": "gpt-6.1-terra",
+      "context_window": 1050000,
+      "max_output": 128000,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "released_on": null,
+      "retires_on": null,
+      "lifecycle": "active",
+      "pricing": [
+        {
+          "surface": "api",
+          "tier": "standard",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.00",
+          "cached_input_read": "0.05",
+          "cached_input_write": "1.25",
+          "output": "5.00",
+          "batch_input": "0.50",
+          "batch_output": "2.50",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "long-context",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.10",
+          "cached_input_write": "2.50",
+          "output": "7.50",
+          "batch_input": "1.00",
+          "batch_output": "3.75",
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "0.50",
+          "cached_input_read": "0.025",
+          "cached_input_write": "0.625",
+          "output": "2.50",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "flex",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "1.00",
+          "cached_input_read": "0.05",
+          "cached_input_write": "1.25",
+          "output": "3.75",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input up to 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "2.00",
+          "cached_input_read": "0.10",
+          "cached_input_write": "2.50",
+          "output": "10.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        },
+        {
+          "surface": "api",
+          "tier": "fast",
+          "condition": "Input over 272K tokens",
+          "unit": "per_million_tokens",
+          "currency": "USD",
+          "input": "4.00",
+          "cached_input_read": "0.20",
+          "cached_input_write": "5.00",
+          "output": "15.00",
+          "batch_input": null,
+          "batch_output": null,
+          "effective_on": null
+        }
+      ],
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-11-11"
+      },
+      "provenance": [
+        {
+          "change": "2026-11-11",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "source.schema.json",
+  "title": "Source record, schema 1",
+  "description": "A watched source and its collection recipe: where it is, what it feeds, and how to fetch, extract and verify it, written exactly enough to repeat. It holds no run results. Its file is sources/<name>.md. Every URL in a record must belong to the domains of the sources it cites.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "type", "title", "summary", "aliases", "status", "observed_on", "sources", "links", "unknowns", "schema",
+    "url", "domains", "feeds", "fetch", "extract", "verify", "cadence", "watch_for"
+  ],
+  "properties": {
+    "review": { "$ref": "review.schema.json" },
+    "provenance": { "$ref": "provenance.schema.json" },
+    "id": { "$ref": "envelope.schema.json#/$defs/id", "pattern": "^source/[a-z0-9]([a-z0-9._-]*[a-z0-9])?$" },
+    "type": { "const": "source" },
+    "title": { "$ref": "envelope.schema.json#/$defs/title" },
+    "summary": { "$ref": "envelope.schema.json#/$defs/summary" },
+    "aliases": { "$ref": "envelope.schema.json#/$defs/aliases" },
+    "status": { "$ref": "envelope.schema.json#/$defs/status" },
+    "observed_on": { "description": "The day the recipe was last checked.", "$ref": "envelope.schema.json#/$defs/observed_on" },
+    "sources": { "description": "Always empty: a source does not cite sources.", "$ref": "envelope.schema.json#/$defs/sources", "maxItems": 0 },
+    "links": { "$ref": "envelope.schema.json#/$defs/links" },
+    "supersedes": { "$ref": "envelope.schema.json#/$defs/supersedes" },
+    "unknowns": { "$ref": "envelope.schema.json#/$defs/unknowns" },
+    "schema": { "$ref": "envelope.schema.json#/$defs/schema" },
+    "url": { "$ref": "envelope.schema.json#/$defs/https_url" },
+    "domains": {
+      "description": "The host names this source may cite, its own among them. A subdomain of a listed name counts.",
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "uniqueItems": true,
+      "items": { "type": "string", "maxLength": 253, "pattern": "^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$" }
+    },
+    "feeds": {
+      "description": "The record types it feeds.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["model", "compute", "tool", "program", "provider"] }
+    },
+    "fetch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method", "machine_readable"],
+      "properties": {
+        "method": { "description": "plain: a plain request returns the data. browser: the page needs a browser.", "enum": ["plain", "browser"] },
+        "machine_readable": { "description": "A JSON file, Markdown version or feed with the same data, if one exists.", "$ref": "envelope.schema.json#/$defs/https_url_or_null" }
+      }
+    },
+    "extract": { "description": "How the values are extracted.", "$ref": "envelope.schema.json#/$defs/text" },
+    "verify": { "description": "How they are checked against a second source.", "$ref": "envelope.schema.json#/$defs/text" },
+    "cadence": { "enum": ["hourly", "every-6-hours", "daily", "weekly"] },
+    "watch_for": { "description": "What went wrong while collecting, and what to watch for.", "$ref": "envelope.schema.json#/$defs/text_or_null" }
+  }
+}

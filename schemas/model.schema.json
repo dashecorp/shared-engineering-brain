@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "model.schema.json",
+  "title": "Model record, schema 1",
+  "description": "A model: its identity, limits, modalities, release and retirement dates, lifecycle and list prices. Prices are decimal strings per unit, one line per surface and tier, null where the source does not give them. A price change updates the record; the old values go to its history.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "type", "title", "summary", "aliases", "status", "observed_on", "sources", "links", "unknowns", "schema",
+    "provider", "model_id", "context_window", "max_output", "input_modalities", "output_modalities",
+    "released_on", "retires_on", "lifecycle", "pricing"
+  ],
+  "properties": {
+    "review": { "$ref": "review.schema.json" },
+    "provenance": { "$ref": "provenance.schema.json" },
+    "id": { "$ref": "envelope.schema.json#/$defs/id", "pattern": "^model/" },
+    "type": { "const": "model" },
+    "title": { "$ref": "envelope.schema.json#/$defs/title" },
+    "summary": { "$ref": "envelope.schema.json#/$defs/summary" },
+    "aliases": { "$ref": "envelope.schema.json#/$defs/aliases" },
+    "status": { "$ref": "envelope.schema.json#/$defs/status" },
+    "observed_on": { "$ref": "envelope.schema.json#/$defs/observed_on" },
+    "sources": { "$ref": "envelope.schema.json#/$defs/sources", "minItems": 1 },
+    "links": { "$ref": "envelope.schema.json#/$defs/links" },
+    "supersedes": { "$ref": "envelope.schema.json#/$defs/supersedes" },
+    "unknowns": { "$ref": "envelope.schema.json#/$defs/unknowns" },
+    "schema": { "$ref": "envelope.schema.json#/$defs/schema" },
+    "provider": { "$ref": "envelope.schema.json#/$defs/provider_id" },
+    "model_id": { "description": "The id the provider's API uses.", "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/@-]{0,99}$" },
+    "context_window": { "description": "In tokens.", "type": ["integer", "null"], "minimum": 1 },
+    "max_output": { "description": "In tokens.", "type": ["integer", "null"], "minimum": 1 },
+    "input_modalities": { "$ref": "#/$defs/modalities" },
+    "output_modalities": { "$ref": "#/$defs/modalities" },
+    "released_on": { "$ref": "envelope.schema.json#/$defs/date_or_null" },
+    "retires_on": { "description": "The announced retirement date.", "$ref": "envelope.schema.json#/$defs/date_or_null" },
+    "lifecycle": { "description": "About the model, not the record.", "enum": ["active", "deprecated", "retired"] },
+    "pricing": { "type": "array", "maxItems": 20, "items": { "$ref": "#/$defs/price_line" } }
+  },
+  "$defs": {
+    "modalities": {
+      "type": "array",
+      "maxItems": 6,
+      "uniqueItems": true,
+      "items": { "enum": ["text", "image", "audio", "video", "pdf", "embedding"] }
+    },
+    "price_line": {
+      "description": "The prices of one surface and tier.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "surface", "tier", "condition", "unit", "currency", "input", "cached_input_read", "cached_input_write",
+        "output", "batch_input", "batch_output", "effective_on"
+      ],
+      "properties": {
+        "surface": { "description": "Where the price applies, such as api.", "$ref": "envelope.schema.json#/$defs/slug" },
+        "tier": { "description": "Such as standard, long-context or priority.", "$ref": "envelope.schema.json#/$defs/slug" },
+        "condition": { "description": "What selects this tier; null when it always applies.", "$ref": "envelope.schema.json#/$defs/text_or_null", "x-null-means": "the price line always applies" },
+        "unit": { "enum": ["per_million_tokens", "per_image", "per_second", "per_minute", "per_request"] },
+        "currency": { "$ref": "envelope.schema.json#/$defs/currency" },
+        "input": { "$ref": "envelope.schema.json#/$defs/decimal" },
+        "cached_input_read": { "$ref": "envelope.schema.json#/$defs/decimal" },
+        "cached_input_write": { "$ref": "envelope.schema.json#/$defs/decimal" },
+        "output": { "$ref": "envelope.schema.json#/$defs/decimal" },
+        "batch_input": { "$ref": "envelope.schema.json#/$defs/decimal" },
+        "batch_output": { "$ref": "envelope.schema.json#/$defs/decimal" },
+        "effective_on": { "$ref": "envelope.schema.json#/$defs/date_or_null" }
+      }
+    }
+  }
+}

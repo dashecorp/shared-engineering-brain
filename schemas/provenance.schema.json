@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "provenance.schema.json",
+  "title": "Provenance block, schema 1",
+  "description": "Who produced each merged change to an exported record, and with what: one entry per change, newest first. The publish job builds it from the five Brain- lines at the end of each commit message and from the approving review; nobody types it, and an authored record never has it. Unknown is written as unknown and never guessed, and an unknown cost is never 0. Roles, not names. Subscription quota, API-equivalent dollars and credits are kept apart.",
+  "type": "array",
+  "minItems": 1,
+  "items": { "$ref": "#/$defs/change" },
+  "$defs": {
+    "change": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["change", "written", "reviewed"],
+      "properties": {
+        "change": { "description": "The day the change was merged.", "type": "string", "format": "date" },
+        "written": { "$ref": "#/$defs/written" },
+        "reviewed": { "$ref": "#/$defs/reviewed" }
+      }
+    },
+    "written": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["by", "model", "effort", "harness", "tokens", "cost_usd_api_equivalent", "cost_basis"],
+      "properties": {
+        "by": { "enum": ["writing-agent", "maintainer", "operator"] },
+        "model": { "$ref": "#/$defs/model" },
+        "effort": { "$ref": "#/$defs/effort" },
+        "harness": { "$ref": "#/$defs/harness" },
+        "tokens": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["input", "cached_input", "output"],
+          "properties": {
+            "input": { "$ref": "#/$defs/count" },
+            "cached_input": { "$ref": "#/$defs/count" },
+            "output": { "$ref": "#/$defs/count" }
+          }
+        },
+        "cost_usd_api_equivalent": {
+          "description": "A decimal string, or unknown. Never 0 for unknown.",
+          "type": "string",
+          "pattern": "^((0|[1-9][0-9]*)(\\.[0-9]{1,9})?|unknown)$"
+        },
+        "cost_basis": { "enum": ["subscription", "api", "credits", "unknown"] }
+      }
+    },
+    "reviewed": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["by", "model", "effort", "harness", "verdict"],
+      "properties": {
+        "by": { "enum": ["review-agent", "operator", "maintainer"] },
+        "model": { "$ref": "#/$defs/model" },
+        "effort": { "$ref": "#/$defs/effort" },
+        "harness": { "$ref": "#/$defs/harness" },
+        "verdict": { "enum": ["approved"] }
+      }
+    },
+    "model": { "description": "The exact model id, unknown, or none for a person. A model id may end with a bracketed variant, such as claude-opus-4-1[1m].", "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/@-]{0,99}(\\[[A-Za-z0-9._-]{1,20}\\])?$" },
+    "effort": { "description": "The effort setting, unknown, or none for a person.", "type": "string", "pattern": "^[a-z][a-z0-9-]{0,19}$" },
+    "harness": { "enum": ["claude-code", "opencode", "codex", "unknown", "none"] },
+    "count": { "description": "A token count, or unknown.", "type": ["integer", "string"], "minimum": 0, "pattern": "^unknown$" }
+  }
+}

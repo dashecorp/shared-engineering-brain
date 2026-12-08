@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tool.schema.json",
+  "title": "Tool record, schema 1",
+  "description": "A security review of one tool at one exact version. A new version is a new record. The verdict is the reviewer's finding and never an approval: approvals are private and separate. A fail verdict, and a risk not tied to a public advisory id, need the operator's release before they are published.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "type", "title", "summary", "aliases", "status", "observed_on", "sources", "links", "unknowns", "schema",
+    "ecosystem", "name", "version", "integrity", "audited", "audit", "reviewed", "reviewer", "verdict", "evidence",
+    "notes", "risks", "conditions", "advisories", "lifecycle"
+  ],
+  "properties": {
+    "review": { "$ref": "review.schema.json" },
+    "provenance": { "$ref": "provenance.schema.json" },
+    "id": { "$ref": "envelope.schema.json#/$defs/id", "pattern": "^tool/" },
+    "type": { "const": "tool" },
+    "title": { "$ref": "envelope.schema.json#/$defs/title" },
+    "summary": { "$ref": "envelope.schema.json#/$defs/summary" },
+    "aliases": { "$ref": "envelope.schema.json#/$defs/aliases" },
+    "status": { "$ref": "envelope.schema.json#/$defs/status" },
+    "observed_on": { "$ref": "envelope.schema.json#/$defs/observed_on" },
+    "sources": { "$ref": "envelope.schema.json#/$defs/sources", "minItems": 1 },
+    "links": { "$ref": "envelope.schema.json#/$defs/links" },
+    "supersedes": { "$ref": "envelope.schema.json#/$defs/supersedes" },
+    "unknowns": { "$ref": "envelope.schema.json#/$defs/unknowns" },
+    "schema": { "$ref": "envelope.schema.json#/$defs/schema" },
+    "ecosystem": { "description": "Such as npm, pypi or github-actions.", "$ref": "envelope.schema.json#/$defs/slug" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 214, "pattern": "^[A-Za-z0-9@][A-Za-z0-9@._/+-]*$" },
+    "version": { "description": "An exact version, never a range.", "type": "string", "pattern": "^[0-9A-Za-z][0-9A-Za-z.+_-]{0,63}$" },
+    "integrity": {
+      "description": "The registry's integrity value, a sha256 digest, or the full commit SHA of an action.",
+      "type": "string",
+      "pattern": "^(sha(256|384|512)-[A-Za-z0-9+/]+={0,2}|sha256:[0-9a-f]{64}|[0-9a-f]{40})$"
+    },
+    "audited": { "description": "The day of the mechanical pass.", "type": "string", "format": "date" },
+    "audit": {
+      "description": "What the mechanical pass found.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["install_scripts", "capabilities", "source", "source_read"],
+      "properties": {
+        "install_scripts": { "type": ["integer", "null"], "minimum": 0 },
+        "capabilities": { "type": "array", "uniqueItems": true, "items": { "$ref": "envelope.schema.json#/$defs/slug" } },
+        "source": { "description": "The registry host the artifact came from.", "type": "string", "pattern": "^[a-z0-9.-]{1,253}$" },
+        "source_read": { "description": "Whether the reviewer read the source code.", "type": "boolean" }
+      }
+    },
+    "reviewed": { "type": "string", "format": "date" },
+    "reviewer": { "description": "A role, never a name.", "enum": ["review-agent", "writing-agent", "maintainer", "operator"] },
+    "verdict": { "enum": ["pass", "pass-with-conditions", "fail"] },
+    "evidence": { "description": "What the verdict rests on, in public words.", "$ref": "envelope.schema.json#/$defs/text" },
+    "notes": { "$ref": "envelope.schema.json#/$defs/text_or_null" },
+    "risks": { "type": "array", "maxItems": 20, "items": { "$ref": "#/$defs/risk" } },
+    "conditions": { "description": "Conditions in generic words.", "type": "array", "maxItems": 10, "items": { "$ref": "envelope.schema.json#/$defs/text" } },
+    "advisories": { "description": "Known advisories for this version.", "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/advisory" } },
+    "lifecycle": { "description": "About this version, not the record.", "enum": ["active", "deprecated", "retired"] }
+  },
+  "$defs": {
+    "advisory": {
+      "description": "A public advisory id: GHSA, CVE, or an id of an OSV home database (the prefixes of the OSV schema), each in the shape its database issues, such as PYSEC-2024-1. A placeholder such as CVE-0000-0000 is not one. The publish job also looks each id up in OSV. Anything else is a negative finding, written as a risk with advisory null.",
+      "type": "string",
+      "pattern": "^(?=.{1,128}$)(?:GHSA(?:-[23456789cfghjmpqrvwx]{4}){3}|CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|ASB-A-[1-9][0-9]{7,}|PUB-A-[1-9][0-9]{8,}|ALPINE-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|ALSA-(?:19|20)[0-9]{2}:(?:(?!0+(?![0-9]))[0-9]{4,}|A(?!0+(?![0-9]))[0-9]{3,})|ALBA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{4,}|ALEA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{4,}|AZL-[1-9][0-9]{3,}|BELL-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|BIT-[a-z0-9]+(?:[-_][a-z0-9]+)*-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|BREW-[a-z0-9][a-z0-9@._+-]*-(?:CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|GHSA(?:-[23456789cfghjmpqrvwx]{4}){3}|CPANSA-[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*-(?:19|20)[0-9]{2}-[0-9]+|OSV-(?:19|20)[0-9]{2}-[1-9][0-9]*|HSEC-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,})|CGA(?:-[23456789cfghjmpqrvwx]{4}){3}|CLEANSTART-(?:19|20)[0-9]{2}-[A-Z]{2}[0-9]{5}|CLSA-(?:19|20)[0-9]{2}-[1-9][0-9]{9}|CURL-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|DEBIAN-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|DHI(?:-[a-z2-7]{4}){4}|DRUPAL-(?:CORE|CONTRIB)-(?:19|20)[0-9]{2}-(?!000)[0-9]{3}|DSA-[1-9][0-9]{2,}(?:-[1-9][0-9]*)?|DLA-(?!0+-)[0-9]{2,}-[1-9][0-9]*|ELA-[1-9][0-9]*-[1-9][0-9]*|DTSA-[1-9][0-9]*-[1-9][0-9]*|ECHO(?:-[0-9a-f]{4}){3}|EEF-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|GO-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|GSD-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|HSEC-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|JLSEC-(?:19|20)[0-9]{2}-[1-9][0-9]*|LBSEC-(?:19|20)[0-9]{2}(?:0[1-9]|1[0-2])(?:0[1-9]|[12][0-9]|3[01])-[1-9][0-9]*|LSN-(?!0+-)[0-9]{3,}-[1-9][0-9]*|MAL-(?:19|20)[0-9]{2}-[1-9][0-9]*|MINI(?:-[23456789cfghjmpqrvwx]{4}){3}|MGASA-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|OESA-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|OSEC-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{2,}|OSV-(?:19|20)[0-9]{2}-[1-9][0-9]*|openSUSE-SU-(?:19|20)[0-9]{2}[:-](?!0+-)[0-9]+-[1-9][0-9]*|PHSA-(?:19|20)[0-9]{2}-(?:[1-9][0-9]*[.][0-9]+-(?:[1-9][0-9]*-)?)?(?!0+(?![0-9]))[0-9]{4,}|PSF-(?:(?:19|20)[0-9]{2}-[1-9][0-9]*|CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,})|PYSEC-(?:19|20)[0-9]{2}-[1-9][0-9]*|RHBA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{4,}|RHEA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{4,}|RHLW-(?:19|20)[0-9]{2}-[0-9a-f]{16}|RHSA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{3,}|RLSA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{4,}|RXSA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{4,}|RPI-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|RSEC-(?:19|20)[0-9]{2}-(?:0|[1-9][0-9]*)|ROOT-(?:OS-(?:ALPINE|DEBIAN|UBUNTU)-[1-9][0-9]{1,3}|APP-[A-Z]+)-(?:CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|AIKIDO-(?:19|20)[0-9]{2}-[1-9][0-9]*|GHSA(?:-[23456789cfghjmpqrvwx]{4}){3}|NSWG-ECO-[1-9][0-9]*|SNYK-JS-[A-Z]+-[1-9][0-9]*)|RUSTSEC-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|SUSE-SU-(?:19|20)[0-9]{2}:(?!0+-)[0-9]{4,}-[1-9][0-9]*|SUSE-RU-(?:19|20)[0-9]{2}:(?!0+-)[0-9]{4,}-[1-9][0-9]*|SUSE-FU-(?:19|20)[0-9]{2}:(?!0+-)[0-9]{4,}-[1-9][0-9]*|SUSE-OU-(?:19|20)[0-9]{2}:(?!0+-)[0-9]{4,}-[1-9][0-9]*|UBUNTU-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|USN-(?!0+-)[0-9]{4,}-[1-9][0-9]*|V8-FRESHNESS)$"
+    },
+    "risk": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "advisory", "note"],
+      "properties": {
+        "id": { "description": "Unique within the record; a disclosure names it.", "$ref": "envelope.schema.json#/$defs/slug" },
+        "advisory": { "description": "null when the risk has no public advisory id.", "$ref": "#/$defs/advisory_or_null", "x-null-means": "the risk has no public advisory id" },
+        "note": { "$ref": "envelope.schema.json#/$defs/text" }
+      }
+    },
+    "advisory_or_null": {
+      "type": ["string", "null"],
+      "pattern": "^(?=.{1,128}$)(?:GHSA(?:-[23456789cfghjmpqrvwx]{4}){3}|CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|ASB-A-[1-9][0-9]{7,}|PUB-A-[1-9][0-9]{8,}|ALPINE-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|ALSA-(?:19|20)[0-9]{2}:(?:(?!0+(?![0-9]))[0-9]{4,}|A(?!0+(?![0-9]))[0-9]{3,})|ALBA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{4,}|ALEA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{4,}|AZL-[1-9][0-9]{3,}|BELL-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|BIT-[a-z0-9]+(?:[-_][a-z0-9]+)*-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|BREW-[a-z0-9][a-z0-9@._+-]*-(?:CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|GHSA(?:-[23456789cfghjmpqrvwx]{4}){3}|CPANSA-[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*-(?:19|20)[0-9]{2}-[0-9]+|OSV-(?:19|20)[0-9]{2}-[1-9][0-9]*|HSEC-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,})|CGA(?:-[23456789cfghjmpqrvwx]{4}){3}|CLEANSTART-(?:19|20)[0-9]{2}-[A-Z]{2}[0-9]{5}|CLSA-(?:19|20)[0-9]{2}-[1-9][0-9]{9}|CURL-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|DEBIAN-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|DHI(?:-[a-z2-7]{4}){4}|DRUPAL-(?:CORE|CONTRIB)-(?:19|20)[0-9]{2}-(?!000)[0-9]{3}|DSA-[1-9][0-9]{2,}(?:-[1-9][0-9]*)?|DLA-(?!0+-)[0-9]{2,}-[1-9][0-9]*|ELA-[1-9][0-9]*-[1-9][0-9]*|DTSA-[1-9][0-9]*-[1-9][0-9]*|ECHO(?:-[0-9a-f]{4}){3}|EEF-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|GO-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|GSD-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|HSEC-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|JLSEC-(?:19|20)[0-9]{2}-[1-9][0-9]*|LBSEC-(?:19|20)[0-9]{2}(?:0[1-9]|1[0-2])(?:0[1-9]|[12][0-9]|3[01])-[1-9][0-9]*|LSN-(?!0+-)[0-9]{3,}-[1-9][0-9]*|MAL-(?:19|20)[0-9]{2}-[1-9][0-9]*|MINI(?:-[23456789cfghjmpqrvwx]{4}){3}|MGASA-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|OESA-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|OSEC-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{2,}|OSV-(?:19|20)[0-9]{2}-[1-9][0-9]*|openSUSE-SU-(?:19|20)[0-9]{2}[:-](?!0+-)[0-9]+-[1-9][0-9]*|PHSA-(?:19|20)[0-9]{2}-(?:[1-9][0-9]*[.][0-9]+-(?:[1-9][0-9]*-)?)?(?!0+(?![0-9]))[0-9]{4,}|PSF-(?:(?:19|20)[0-9]{2}-[1-9][0-9]*|CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,})|PYSEC-(?:19|20)[0-9]{2}-[1-9][0-9]*|RHBA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{4,}|RHEA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{4,}|RHLW-(?:19|20)[0-9]{2}-[0-9a-f]{16}|RHSA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{3,}|RLSA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{4,}|RXSA-(?:19|20)[0-9]{2}:(?!0+(?![0-9]))[0-9]{4,}|RPI-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|RSEC-(?:19|20)[0-9]{2}-(?:0|[1-9][0-9]*)|ROOT-(?:OS-(?:ALPINE|DEBIAN|UBUNTU)-[1-9][0-9]{1,3}|APP-[A-Z]+)-(?:CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|AIKIDO-(?:19|20)[0-9]{2}-[1-9][0-9]*|GHSA(?:-[23456789cfghjmpqrvwx]{4}){3}|NSWG-ECO-[1-9][0-9]*|SNYK-JS-[A-Z]+-[1-9][0-9]*)|RUSTSEC-(?:19|20)[0-9]{2}-(?!0+(?![0-9]))[0-9]{4,}|SUSE-SU-(?:19|20)[0-9]{2}:(?!0+-)[0-9]{4,}-[1-9][0-9]*|SUSE-RU-(?:19|20)[0-9]{2}:(?!0+-)[0-9]{4,}-[1-9][0-9]*|SUSE-FU-(?:19|20)[0-9]{2}:(?!0+-)[0-9]{4,}-[1-9][0-9]*|SUSE-OU-(?:19|20)[0-9]{2}:(?!0+-)[0-9]{4,}-[1-9][0-9]*|UBUNTU-CVE-(?:1999|[2-9][0-9]{3})-(?!0+(?![0-9]))[0-9]{4,}|USN-(?!0+-)[0-9]{4,}-[1-9][0-9]*|V8-FRESHNESS)$"
+    }
+  }
+}

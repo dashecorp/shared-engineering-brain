@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "review.schema.json",
+  "title": "Review block, schema 1",
+  "description": "The review state of an exported record. The publish job derives it and adds it to the exported copy; nobody types it, and an authored record never has it. agent-reviewed: the review agent approved the change that last touched the record, and the checks passed. operator-verified: the operator confirmed the fact. The reviewer is a role, never a name.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["state", "by", "date"],
+  "properties": {
+    "state": { "enum": ["agent-reviewed", "operator-verified"] },
+    "by": { "enum": ["review-agent", "operator"] },
+    "date": { "description": "The day of the approving review, or of the verification.", "type": "string", "format": "date" }
+  }
+}

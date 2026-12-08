@@ -1,0 +1,21 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 DasheCorp
+
+The data of the Shared Engineering Brain is licensed under the Creative
+Commons Attribution 4.0 International License. The data is: the records in
+records/, the source records in sources/, the documentation in docs/, and
+the files generated from them in each release (topic pages, index, bundles,
+datasets, llms.txt and llms-full.txt).
+
+The code is licensed separately, under the MIT License in LICENSE: the
+reader kit in kit/ and the schemas in schemas/.
+
+The legal code of the licence:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+A summary of the licence:
+https://creativecommons.org/licenses/by/4.0/
+
+Suggested attribution:
+"Shared Engineering Brain" by DasheCorp, licensed under CC BY 4.0.

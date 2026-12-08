@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "provider.schema.json",
+  "title": "Provider record, schema 1",
+  "description": "A provider and its official pages: a hub for the graph and for the sensors.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "type", "title", "summary", "aliases", "status", "observed_on", "sources", "links", "unknowns", "schema",
+    "name", "pages"
+  ],
+  "properties": {
+    "review": { "$ref": "review.schema.json" },
+    "provenance": { "$ref": "provenance.schema.json" },
+    "id": { "$ref": "envelope.schema.json#/$defs/provider_id" },
+    "type": { "const": "provider" },
+    "title": { "$ref": "envelope.schema.json#/$defs/title" },
+    "summary": { "$ref": "envelope.schema.json#/$defs/summary" },
+    "aliases": { "$ref": "envelope.schema.json#/$defs/aliases" },
+    "status": { "$ref": "envelope.schema.json#/$defs/status" },
+    "observed_on": { "$ref": "envelope.schema.json#/$defs/observed_on" },
+    "sources": { "$ref": "envelope.schema.json#/$defs/sources", "minItems": 1 },
+    "links": { "$ref": "envelope.schema.json#/$defs/links" },
+    "supersedes": { "$ref": "envelope.schema.json#/$defs/supersedes" },
+    "unknowns": { "$ref": "envelope.schema.json#/$defs/unknowns" },
+    "schema": { "$ref": "envelope.schema.json#/$defs/schema" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "pages": {
+      "description": "The provider's official pages; null where it has none.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pricing", "models", "deprecations", "status"],
+      "properties": {
+        "pricing": { "$ref": "envelope.schema.json#/$defs/https_url_or_null" },
+        "models": { "$ref": "envelope.schema.json#/$defs/https_url_or_null" },
+        "deprecations": { "$ref": "envelope.schema.json#/$defs/https_url_or_null" },
+        "status": { "$ref": "envelope.schema.json#/$defs/https_url_or_null" }
+      }
+    }
+  }
+}

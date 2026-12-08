@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "program.schema.json",
+  "title": "Program record, schema 1",
+  "description": "The public terms of a startup program. An offer is not an award: whether anyone applied or was accepted is never in a public record. Credits, cash and discounts are different kinds of amount and are never added together.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "type", "title", "summary", "aliases", "status", "observed_on", "sources", "links", "unknowns", "schema",
+    "provider", "tiers", "eligibility", "geography", "route", "credit_expiry", "stacking", "deadlines", "terms_url", "lifecycle"
+  ],
+  "properties": {
+    "review": { "$ref": "review.schema.json" },
+    "provenance": { "$ref": "provenance.schema.json" },
+    "id": { "$ref": "envelope.schema.json#/$defs/id", "pattern": "^program/" },
+    "type": { "const": "program" },
+    "title": { "$ref": "envelope.schema.json#/$defs/title" },
+    "summary": { "$ref": "envelope.schema.json#/$defs/summary" },
+    "aliases": { "$ref": "envelope.schema.json#/$defs/aliases" },
+    "status": { "$ref": "envelope.schema.json#/$defs/status" },
+    "observed_on": { "$ref": "envelope.schema.json#/$defs/observed_on" },
+    "sources": { "$ref": "envelope.schema.json#/$defs/sources", "minItems": 1 },
+    "links": { "$ref": "envelope.schema.json#/$defs/links" },
+    "supersedes": { "$ref": "envelope.schema.json#/$defs/supersedes" },
+    "unknowns": { "$ref": "envelope.schema.json#/$defs/unknowns" },
+    "schema": { "$ref": "envelope.schema.json#/$defs/schema" },
+    "provider": { "$ref": "envelope.schema.json#/$defs/provider_id" },
+    "tiers": { "type": "array", "maxItems": 10, "items": { "$ref": "#/$defs/tier" } },
+    "eligibility": { "$ref": "envelope.schema.json#/$defs/text" },
+    "geography": {
+      "description": "Where the program is open, such as worldwide or a country code.",
+      "type": "array",
+      "maxItems": 30,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 60 }
+    },
+    "route": { "description": "How to apply.", "enum": ["direct", "partner", "referral"] },
+    "credit_expiry": { "$ref": "envelope.schema.json#/$defs/text_or_null" },
+    "stacking": { "description": "Whether it combines with other programs.", "$ref": "envelope.schema.json#/$defs/text_or_null" },
+    "deadlines": { "type": "array", "maxItems": 10, "items": { "$ref": "#/$defs/deadline" } },
+    "terms_url": { "$ref": "envelope.schema.json#/$defs/https_url" },
+    "lifecycle": { "description": "About the program, not the record.", "enum": ["open", "closed"] }
+  },
+  "$defs": {
+    "tier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "kind", "amount", "currency", "condition"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "kind": { "enum": ["credits", "cash", "discount"] },
+        "amount": { "$ref": "envelope.schema.json#/$defs/decimal" },
+        "currency": { "description": "null for a discount given in percent.", "type": ["string", "null"], "pattern": "^[A-Z]{3}$", "x-null-means": "a discount given in percent, which has no currency" },
+        "condition": { "$ref": "envelope.schema.json#/$defs/text_or_null" }
+      }
+    },
+    "deadline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["what", "date"],
+      "properties": {
+        "what": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "date": { "type": "string", "format": "date" }
+      }
+    }
+  }
+}
