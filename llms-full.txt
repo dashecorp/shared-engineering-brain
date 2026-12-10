@@ -18,12 +18,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on]
 schema: 1
@@ -52,8 +58,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -95,12 +119,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on]
 schema: 1
@@ -129,8 +159,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -172,12 +220,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on, pricing.cached_input_read, pricing.cached_input_write, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -218,8 +272,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -263,12 +335,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on]
 schema: 1
@@ -297,8 +375,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -338,12 +434,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on]
 schema: 1
@@ -384,8 +486,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -427,12 +547,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on]
 schema: 1
@@ -461,8 +587,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -505,12 +649,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on]
 schema: 1
@@ -539,8 +689,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -583,12 +751,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on, pricing.cached_input_read, pricing.cached_input_write, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -629,8 +803,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -675,12 +867,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [released_on, pricing.effective_on]
 schema: 1
@@ -709,8 +907,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -751,12 +967,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [released_on, pricing.effective_on]
 schema: 1
@@ -785,8 +1007,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -827,12 +1067,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on]
 schema: 1
@@ -861,8 +1107,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -902,12 +1166,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on]
 schema: 1
@@ -936,8 +1206,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -979,12 +1267,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on]
 schema: 1
@@ -1013,8 +1307,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -1056,12 +1368,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on, pricing.cached_input_read, pricing.cached_input_write, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -1102,8 +1420,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -1147,12 +1483,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on, pricing.cached_input_read, pricing.cached_input_write, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -1193,8 +1535,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -1238,12 +1598,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on, pricing.cached_input_read, pricing.cached_input_write, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -1284,8 +1650,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -1329,12 +1713,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [released_on, pricing.effective_on]
 schema: 1
@@ -1363,8 +1753,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -1405,12 +1813,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [pricing.effective_on]
 schema: 1
@@ -1439,8 +1853,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -1480,12 +1912,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on]
 schema: 1
@@ -1514,8 +1952,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -1557,12 +2013,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on]
 schema: 1
@@ -1591,8 +2053,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -1635,12 +2115,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on]
 schema: 1
@@ -1669,8 +2155,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -1712,15 +2216,23 @@ sources:
   - id: source/deepseek-pricing
     retrieved: 2026-11-11T19:14:31Z
     snapshot_sha256: "56e59eb701b4507939580280e323b65db0f6adac3b0f55896e826678c72307d6"
+    path: "../../../sources/deepseek-pricing.md"
+    read_on: 2026-11-11
   - id: source/deepseek-chat-api
     retrieved: 2026-11-11T19:20:01Z
     snapshot_sha256: "bcd88886521e0bb18f7bbb2a7304b130dc6906ca84d8ed984b1612d1079e4474"
+    path: "../../../sources/deepseek-chat-api.md"
+    read_on: 2026-11-11
   - id: source/deepseek-updates
     retrieved: 2026-11-11T19:14:31Z
     snapshot_sha256: "1ed926660b14d9f811a08c475afe9fb91e9b7a374403c144cb3c3d8360868958"
+    path: "../../../sources/deepseek-updates.md"
+    read_on: 2026-11-11
   - id: source/deepseek-rate-limit
     retrieved: 2026-11-11T19:14:31Z
     snapshot_sha256: "6b1d2074dbb50c02c267adcccac1dcf6956caf0e89bf6b95472479dcc10d50c5"
+    path: "../../../sources/deepseek-rate-limit.md"
+    read_on: 2026-11-11
 links: [provider/deepseek]
 unknowns: [context_window, retires_on, pricing.cached_input_write, pricing.batch_input, pricing.batch_output, pricing.effective_on]
 schema: 1
@@ -1761,8 +2273,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -1808,15 +2338,23 @@ sources:
   - id: source/deepseek-pricing
     retrieved: 2026-11-11T19:14:31Z
     snapshot_sha256: "56e59eb701b4507939580280e323b65db0f6adac3b0f55896e826678c72307d6"
+    path: "../../../sources/deepseek-pricing.md"
+    read_on: 2026-11-11
   - id: source/deepseek-chat-api
     retrieved: 2026-11-11T19:20:01Z
     snapshot_sha256: "bcd88886521e0bb18f7bbb2a7304b130dc6906ca84d8ed984b1612d1079e4474"
+    path: "../../../sources/deepseek-chat-api.md"
+    read_on: 2026-11-11
   - id: source/deepseek-updates
     retrieved: 2026-11-11T19:14:31Z
     snapshot_sha256: "1ed926660b14d9f811a08c475afe9fb91e9b7a374403c144cb3c3d8360868958"
+    path: "../../../sources/deepseek-updates.md"
+    read_on: 2026-11-11
   - id: source/deepseek-rate-limit
     retrieved: 2026-11-11T19:14:31Z
     snapshot_sha256: "6b1d2074dbb50c02c267adcccac1dcf6956caf0e89bf6b95472479dcc10d50c5"
+    path: "../../../sources/deepseek-rate-limit.md"
+    read_on: 2026-11-11
 links: [provider/deepseek]
 unknowns: [context_window, retires_on, pricing.cached_input_write, pricing.batch_input, pricing.batch_output, pricing.effective_on]
 schema: 1
@@ -1857,8 +2395,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -1904,12 +2460,18 @@ sources:
   - id: source/google-gemini-pricing
     retrieved: 2026-11-11T19:14:25Z
     snapshot_sha256: "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+    path: "../../../sources/google-gemini-pricing.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-models
     retrieved: 2026-11-11T19:14:29Z
     snapshot_sha256: "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+    path: "../../../sources/google-gemini-models.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-deprecations
     retrieved: 2026-11-11T19:14:30Z
     snapshot_sha256: "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+    path: "../../../sources/google-gemini-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/google]
 unknowns: [pricing.cached_input_read, pricing.cached_input_write, pricing.batch_input, pricing.batch_output, pricing.effective_on]
 schema: 1
@@ -1974,8 +2536,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -2018,12 +2598,18 @@ sources:
   - id: source/google-gemini-pricing
     retrieved: 2026-11-11T19:14:25Z
     snapshot_sha256: "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+    path: "../../../sources/google-gemini-pricing.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-models
     retrieved: 2026-11-11T19:14:29Z
     snapshot_sha256: "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+    path: "../../../sources/google-gemini-models.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-deprecations
     retrieved: 2026-11-11T19:14:30Z
     snapshot_sha256: "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+    path: "../../../sources/google-gemini-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/google]
 unknowns: [retires_on, pricing.cached_input_read, pricing.cached_input_write, pricing.batch_input, pricing.batch_output, pricing.effective_on]
 schema: 1
@@ -2088,8 +2674,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -2132,12 +2736,18 @@ sources:
   - id: source/google-gemini-pricing
     retrieved: 2026-11-11T19:14:25Z
     snapshot_sha256: "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+    path: "../../../sources/google-gemini-pricing.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-models
     retrieved: 2026-11-11T19:14:29Z
     snapshot_sha256: "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+    path: "../../../sources/google-gemini-models.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-deprecations
     retrieved: 2026-11-11T19:14:30Z
     snapshot_sha256: "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+    path: "../../../sources/google-gemini-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/google]
 unknowns: [pricing.cached_input_read, pricing.cached_input_write, pricing.batch_input, pricing.batch_output, pricing.effective_on]
 schema: 1
@@ -2238,9 +2848,9 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-11"
+  - change: "2026-12-10"
     written:
       by: writing-agent
       model: "claude-opus-5-5"
@@ -2281,12 +2891,18 @@ sources:
   - id: source/google-gemini-pricing
     retrieved: 2026-11-11T19:14:25Z
     snapshot_sha256: "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+    path: "../../../sources/google-gemini-pricing.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-models
     retrieved: 2026-11-11T19:14:29Z
     snapshot_sha256: "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+    path: "../../../sources/google-gemini-models.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-deprecations
     retrieved: 2026-11-11T19:14:30Z
     snapshot_sha256: "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+    path: "../../../sources/google-gemini-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/google]
 unknowns: [retires_on, pricing.cached_input_write, pricing.batch_input, pricing.batch_output, pricing.effective_on]
 schema: 1
@@ -2351,8 +2967,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -2395,12 +3029,18 @@ sources:
   - id: source/google-gemini-pricing
     retrieved: 2026-11-11T19:14:25Z
     snapshot_sha256: "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+    path: "../../../sources/google-gemini-pricing.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-models
     retrieved: 2026-11-11T19:14:29Z
     snapshot_sha256: "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+    path: "../../../sources/google-gemini-models.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-deprecations
     retrieved: 2026-11-11T19:14:30Z
     snapshot_sha256: "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+    path: "../../../sources/google-gemini-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/google]
 unknowns: [pricing.cached_input_read, pricing.cached_input_write, pricing.batch_input, pricing.batch_output, pricing.effective_on]
 schema: 1
@@ -2465,8 +3105,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -2509,12 +3167,18 @@ sources:
   - id: source/google-gemini-pricing
     retrieved: 2026-11-11T19:14:25Z
     snapshot_sha256: "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+    path: "../../../sources/google-gemini-pricing.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-models
     retrieved: 2026-11-11T19:14:29Z
     snapshot_sha256: "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+    path: "../../../sources/google-gemini-models.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-deprecations
     retrieved: 2026-11-11T19:14:30Z
     snapshot_sha256: "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+    path: "../../../sources/google-gemini-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/google]
 unknowns: [retires_on, pricing.cached_input_write, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -2603,9 +3267,9 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-11"
+  - change: "2026-12-10"
     written:
       by: writing-agent
       model: "claude-opus-5-5"
@@ -2647,12 +3311,18 @@ sources:
   - id: source/google-gemini-pricing
     retrieved: 2026-11-11T19:14:25Z
     snapshot_sha256: "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+    path: "../../../sources/google-gemini-pricing.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-models
     retrieved: 2026-11-11T19:14:29Z
     snapshot_sha256: "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+    path: "../../../sources/google-gemini-models.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-deprecations
     retrieved: 2026-11-11T19:14:30Z
     snapshot_sha256: "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+    path: "../../../sources/google-gemini-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/google]
 unknowns: [retires_on, pricing.cached_input_read, pricing.cached_input_write, pricing.batch_input, pricing.batch_output, pricing.effective_on]
 schema: 1
@@ -2717,8 +3387,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -2761,12 +3449,18 @@ sources:
   - id: source/google-gemini-pricing
     retrieved: 2026-11-11T19:14:25Z
     snapshot_sha256: "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+    path: "../../../sources/google-gemini-pricing.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-models
     retrieved: 2026-11-11T19:14:29Z
     snapshot_sha256: "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+    path: "../../../sources/google-gemini-models.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-deprecations
     retrieved: 2026-11-11T19:14:30Z
     snapshot_sha256: "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+    path: "../../../sources/google-gemini-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/google]
 unknowns: [retires_on, pricing.cached_input_write, pricing.batch_input, pricing.batch_output, pricing.effective_on]
 schema: 1
@@ -2867,9 +3561,9 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-11"
+  - change: "2026-12-10"
     written:
       by: writing-agent
       model: "claude-opus-5-5"
@@ -2909,12 +3603,18 @@ sources:
   - id: source/google-gemini-pricing
     retrieved: 2026-11-11T19:14:25Z
     snapshot_sha256: "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+    path: "../../../sources/google-gemini-pricing.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-models
     retrieved: 2026-11-11T19:14:29Z
     snapshot_sha256: "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+    path: "../../../sources/google-gemini-models.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-deprecations
     retrieved: 2026-11-11T19:14:30Z
     snapshot_sha256: "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+    path: "../../../sources/google-gemini-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/google]
 unknowns: [retires_on, pricing.cached_input_write, pricing.batch_input, pricing.batch_output, pricing.effective_on]
 schema: 1
@@ -3015,9 +3715,9 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-11"
+  - change: "2026-12-10"
     written:
       by: writing-agent
       model: "claude-opus-5-5"
@@ -3058,12 +3758,18 @@ sources:
   - id: source/google-gemini-pricing
     retrieved: 2026-11-11T19:14:25Z
     snapshot_sha256: "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+    path: "../../../sources/google-gemini-pricing.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-models
     retrieved: 2026-11-11T19:14:29Z
     snapshot_sha256: "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+    path: "../../../sources/google-gemini-models.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-deprecations
     retrieved: 2026-11-11T19:14:30Z
     snapshot_sha256: "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+    path: "../../../sources/google-gemini-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/google]
 unknowns: [retires_on, pricing.cached_input_write, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -3152,9 +3858,9 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-11"
+  - change: "2026-12-10"
     written:
       by: writing-agent
       model: "claude-opus-5-5"
@@ -3197,12 +3903,18 @@ sources:
   - id: source/google-gemini-pricing
     retrieved: 2026-11-11T19:14:25Z
     snapshot_sha256: "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+    path: "../../../sources/google-gemini-pricing.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-models
     retrieved: 2026-11-11T19:14:29Z
     snapshot_sha256: "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+    path: "../../../sources/google-gemini-models.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-deprecations
     retrieved: 2026-11-11T19:14:30Z
     snapshot_sha256: "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+    path: "../../../sources/google-gemini-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/google]
 unknowns: [retires_on, pricing.cached_input_write, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -3291,8 +4003,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -3335,12 +4065,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.cached_input_write, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -3393,8 +4129,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-12"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-12"
     written:
       by: writing-agent
@@ -3437,12 +4191,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.cached_input_read, pricing.cached_input_write, pricing.effective_on]
 schema: 1
@@ -3471,8 +4231,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-12"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-12"
     written:
       by: writing-agent
@@ -3515,12 +4293,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.cached_input_write, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -3597,8 +4381,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-12"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-12"
     written:
       by: writing-agent
@@ -3641,12 +4443,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.cached_input_write, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -3699,8 +4507,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-12"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-12"
     written:
       by: writing-agent
@@ -3743,12 +4569,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.cached_input_read, pricing.cached_input_write, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -3813,8 +4645,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-12"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-12"
     written:
       by: writing-agent
@@ -3857,12 +4707,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.cached_input_write, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -3939,8 +4795,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-12"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-12"
     written:
       by: writing-agent
@@ -3983,12 +4857,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.cached_input_read, pricing.cached_input_write, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -4041,8 +4921,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-12"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-12"
     written:
       by: writing-agent
@@ -4085,12 +4983,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -4179,8 +5083,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -4223,12 +5145,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -4317,9 +5245,9 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-11"
+  - change: "2026-12-10"
     written:
       by: writing-agent
       model: "claude-opus-5-5"
@@ -4362,12 +5290,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -4456,8 +5390,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -4500,12 +5452,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -4594,9 +5552,9 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-11"
+  - change: "2026-12-10"
     written:
       by: writing-agent
       model: "claude-opus-5-5"
@@ -4640,12 +5598,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -4734,8 +5698,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -4778,12 +5760,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -4872,8 +5860,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -4916,12 +5922,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -5010,9 +6022,9 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-11"
+  - change: "2026-12-10"
     written:
       by: writing-agent
       model: "claude-opus-5-5"
@@ -5056,12 +6068,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: [provider/openai]
 unknowns: [released_on, retires_on, pricing.effective_on, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -5150,8 +6168,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5196,6 +6232,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5208,8 +6246,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 80 GB VRAM, 117 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5252,6 +6308,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5264,8 +6322,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 80 GB VRAM, 117 GB 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5308,6 +6384,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5320,8 +6398,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 80 GB VRAM, 125 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5364,6 +6460,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5376,8 +6474,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 80 GB VRAM, 125 GB 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5420,6 +6536,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5432,8 +6550,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 48 GB VRAM, 50 G
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5476,6 +6612,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5488,8 +6626,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 48 GB VRAM, 50 GB R
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5532,6 +6688,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5544,8 +6702,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 180 GB VRAM, 283
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5588,6 +6764,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5600,8 +6778,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 180 GB VRAM, 283 GB
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5644,6 +6840,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5656,8 +6854,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 288 GB HBM3e, 25
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5700,6 +6916,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5712,8 +6930,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 288 GB HBM3e, 251 G
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5756,6 +6992,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5768,8 +7006,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 94 GB VRAM, 94 G
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5812,6 +7068,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5824,8 +7082,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 94 GB VRAM, 94 GB R
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5868,6 +7144,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5880,8 +7158,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 80 GB VRAM, 188 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5924,6 +7220,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5936,8 +7234,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 80 GB VRAM, 188 GB 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -5980,6 +7296,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -5992,8 +7310,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 80 GB VRAM, 125 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6036,6 +7372,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6048,8 +7386,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 80 GB VRAM, 125 GB 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6092,6 +7448,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6104,8 +7462,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 141 GB VRAM, 276
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6148,6 +7524,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6160,8 +7538,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 141 GB VRAM, 276 GB
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6204,6 +7600,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6216,8 +7614,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 24 GB VRAM, 50 G
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6260,6 +7676,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6272,8 +7690,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 24 GB VRAM, 50 GB R
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6316,6 +7752,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6328,8 +7766,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 48 GB VRAM, 94 G
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6372,6 +7828,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6384,8 +7842,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 48 GB VRAM, 94 GB R
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6428,6 +7904,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6440,8 +7918,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 48 GB VRAM, 94 G
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6484,6 +7980,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6496,8 +7994,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 48 GB VRAM, 94 GB R
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6540,6 +8056,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6552,8 +8070,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 24 GB VRAM, 31 G
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6596,6 +8132,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6608,8 +8146,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 24 GB VRAM, 31 GB R
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6652,6 +8208,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6664,8 +8222,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 48 GB VRAM, 62 G
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6708,6 +8284,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6720,8 +8298,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 48 GB VRAM, 62 GB R
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6764,6 +8360,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6776,8 +8374,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 24 GB VRAM, 125 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6820,6 +8436,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6832,8 +8450,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 24 GB VRAM, 125 GB 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6876,6 +8512,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6888,8 +8526,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 24 GB VRAM, 41 G
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6932,6 +8588,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -6944,8 +8602,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 24 GB VRAM, 41 GB R
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -6988,6 +8664,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -7000,8 +8678,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 32 GB VRAM, 35 G
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -7044,6 +8740,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -7056,8 +8754,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 32 GB VRAM, 35 GB R
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -7100,6 +8816,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -7112,8 +8830,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 48 GB VRAM, 167 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -7156,6 +8892,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -7168,8 +8906,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 48 GB VRAM, 167 GB 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -7212,6 +8968,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -7224,8 +8982,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 24 GB VRAM, 25 G
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -7268,6 +9044,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -7280,8 +9058,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 24 GB VRAM, 25 GB R
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -7324,6 +9120,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -7336,8 +9134,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 48 GB VRAM, 50 G
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -7380,6 +9196,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -7392,8 +9210,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 48 GB VRAM, 50 GB R
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -7436,6 +9272,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -7448,8 +9286,26 @@ conditions: "On-demand GPU Pod on Community Cloud; one GPU with 96 GB VRAM, 188 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -7492,6 +9348,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -7504,8 +9362,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 96 GB VRAM, 188 GB 
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -7550,6 +9426,8 @@ sources:
   - id: source/public-review-junit-sqlite-jdbc
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "2760a20f96d2b2f15f7827aad1da3fef08de2835ad82f13ce24b0370f61c3748"
+    path: "../../../../../sources/public-review-junit-sqlite-jdbc.md"
+    read_on: 2026-11-28
 links: [tool/maven/org.xerial/sqlite-jdbc/3.54.1.0]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -7581,8 +9459,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -7623,6 +9519,8 @@ sources:
   - id: source/public-review-junit-sqlite-jdbc
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "2760a20f96d2b2f15f7827aad1da3fef08de2835ad82f13ce24b0370f61c3748"
+    path: "../../../../../sources/public-review-junit-sqlite-jdbc.md"
+    read_on: 2026-11-28
 links: [tool/maven/org.junit.platform/junit-platform-console-standalone/6.1.3]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -7654,8 +9552,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -7696,6 +9612,8 @@ sources:
   - id: source/public-review-biome-2-6-9
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "ca9c544c4e8e22db5c760f6ad858ba6fb07a3d1de5f2b8e814a1c48ad95bbc8b"
+    path: "../../../../../sources/public-review-biome-2-6-9.md"
+    read_on: 2026-11-28
 links: [tool/npm/biomejs/cli-linux-x64/2.6.9, tool/npm/biomejs/cli-linux-arm64/2.6.9]
 unknowns: []
 schema: 1
@@ -7729,12 +9647,12 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-28"
+  - change: "2026-12-10"
     written:
       by: writing-agent
-      model: "claude-sonnet-5-5"
+      model: "claude-opus-5-5"
       effort: "unknown"
       harness: claude-code
       tokens:
@@ -7772,6 +9690,8 @@ sources:
   - id: source/public-review-biome-2-6-9
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "ca9c544c4e8e22db5c760f6ad858ba6fb07a3d1de5f2b8e814a1c48ad95bbc8b"
+    path: "../../../../../sources/public-review-biome-2-6-9.md"
+    read_on: 2026-11-28
 links: [tool/npm/biomejs/biome/2.6.9]
 unknowns: []
 schema: 1
@@ -7806,8 +9726,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -7848,6 +9786,8 @@ sources:
   - id: source/public-review-biome-2-6-9
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "ca9c544c4e8e22db5c760f6ad858ba6fb07a3d1de5f2b8e814a1c48ad95bbc8b"
+    path: "../../../../../sources/public-review-biome-2-6-9.md"
+    read_on: 2026-11-28
 links: [tool/npm/biomejs/biome/2.6.9]
 unknowns: []
 schema: 1
@@ -7882,8 +9822,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -7924,6 +9882,8 @@ sources:
   - id: source/public-review-nuget-mstest-sqlite
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "6f011f4d5626cb60ab589d0520b3881a1ee6529cdba4cc7cf7da0f80ea5645a1"
+    path: "../../../../sources/public-review-nuget-mstest-sqlite.md"
+    read_on: 2026-11-28
 links: [tool/nuget/sqlitepclraw.bundle_e_sqlite3/2.1.14]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -7983,12 +9943,12 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-28"
+  - change: "2026-12-10"
     written:
       by: writing-agent
-      model: "claude-sonnet-5-5"
+      model: "claude-opus-5-5"
       effort: "unknown"
       harness: claude-code
       tokens:
@@ -8025,6 +9985,8 @@ sources:
   - id: source/public-review-nuget-mstest-sqlite
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "6f011f4d5626cb60ab589d0520b3881a1ee6529cdba4cc7cf7da0f80ea5645a1"
+    path: "../../../../sources/public-review-nuget-mstest-sqlite.md"
+    read_on: 2026-11-28
 links: [tool/nuget/mstest.testframework/4.5.3]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -8056,8 +10018,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -8098,6 +10078,8 @@ sources:
   - id: source/public-review-nuget-mstest-sqlite
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "6f011f4d5626cb60ab589d0520b3881a1ee6529cdba4cc7cf7da0f80ea5645a1"
+    path: "../../../../sources/public-review-nuget-mstest-sqlite.md"
+    read_on: 2026-11-28
 links: [tool/nuget/mstest.testadapter/4.5.3]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -8129,8 +10111,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -8171,6 +10171,8 @@ sources:
   - id: source/public-review-nuget-mstest-sqlite
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "6f011f4d5626cb60ab589d0520b3881a1ee6529cdba4cc7cf7da0f80ea5645a1"
+    path: "../../../../sources/public-review-nuget-mstest-sqlite.md"
+    read_on: 2026-11-28
 links: [tool/nuget/microsoft.data.sqlite/10.0.15]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -8200,8 +10202,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -8243,6 +10263,8 @@ sources:
   - id: source/public-review-dotnet-sdk-10-0-404
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "e69bf53ccb4704c8595868075bd096d02c1d4042b434df729ae63075405ab09b"
+    path: "../../../../sources/public-review-dotnet-sdk-10-0-404.md"
+    read_on: 2026-11-28
 links: [tool/tarball/dotnet-sdk-linux-x64/10.0.404]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -8276,12 +10298,12 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-28"
+  - change: "2026-12-10"
     written:
       by: writing-agent
-      model: "claude-sonnet-5-5"
+      model: "claude-opus-5-5"
       effort: "unknown"
       harness: claude-code
       tokens:
@@ -8318,6 +10340,8 @@ sources:
   - id: source/public-review-dotnet-sdk-10-0-404
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "e69bf53ccb4704c8595868075bd096d02c1d4042b434df729ae63075405ab09b"
+    path: "../../../../sources/public-review-dotnet-sdk-10-0-404.md"
+    read_on: 2026-11-28
 links: [tool/tarball/dotnet-sdk-linux-arm64/10.0.404]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -8351,12 +10375,12 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-28"
+  - change: "2026-12-10"
     written:
       by: writing-agent
-      model: "claude-sonnet-5-5"
+      model: "claude-opus-5-5"
       effort: "unknown"
       harness: claude-code
       tokens:
@@ -8393,6 +10417,8 @@ sources:
   - id: source/public-review-java-toolchain
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "41f43646a26cab88f4d2af8157ab113049d2404d678d253a78cf723579a5693d"
+    path: "../../../../sources/public-review-java-toolchain.md"
+    read_on: 2026-11-28
 links: [tool/tarball/temurin-jdk-linux-x64/25.0.5.1_2]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -8423,8 +10449,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -8465,6 +10509,8 @@ sources:
   - id: source/public-review-java-toolchain
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "41f43646a26cab88f4d2af8157ab113049d2404d678d253a78cf723579a5693d"
+    path: "../../../../sources/public-review-java-toolchain.md"
+    read_on: 2026-11-28
 links: [tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -8495,8 +10541,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -8541,12 +10605,18 @@ sources:
   - id: source/anthropic-pricing
     retrieved: 2026-11-11T19:14:05Z
     snapshot_sha256: "2b2bd28b8868e5b84e6f13b5e31d5e17a2fd36b091476f0c6c3495d32b725788"
+    path: "../../sources/anthropic-pricing.md"
+    read_on: 2026-11-11
   - id: source/anthropic-models
     retrieved: 2026-11-11T19:14:14Z
     snapshot_sha256: "01117ea1ab6e51eac2c9e18a728569eff81a91cc95a3c4ff01c79e7a8a9cd9bf"
+    path: "../../sources/anthropic-models.md"
+    read_on: 2026-11-11
   - id: source/anthropic-deprecations
     retrieved: 2026-11-11T19:14:16Z
     snapshot_sha256: "edc665a0e5329bea296a9a9c9cc3129f572c1e1c5935602f556d08519855ce5b"
+    path: "../../sources/anthropic-deprecations.md"
+    read_on: 2026-11-11
 links: []
 unknowns: [pages.status]
 schema: 1
@@ -8559,8 +10629,26 @@ pages:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -8603,9 +10691,13 @@ sources:
   - id: source/deepseek-pricing
     retrieved: 2026-11-11T19:14:31Z
     snapshot_sha256: "56e59eb701b4507939580280e323b65db0f6adac3b0f55896e826678c72307d6"
+    path: "../../sources/deepseek-pricing.md"
+    read_on: 2026-11-11
   - id: source/deepseek-updates
     retrieved: 2026-11-11T19:14:31Z
     snapshot_sha256: "1ed926660b14d9f811a08c475afe9fb91e9b7a374403c144cb3c3d8360868958"
+    path: "../../sources/deepseek-updates.md"
+    read_on: 2026-11-11
 links: []
 unknowns: [pages.deprecations, pages.status]
 schema: 1
@@ -8618,8 +10710,26 @@ pages:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -8662,12 +10772,18 @@ sources:
   - id: source/google-gemini-pricing
     retrieved: 2026-11-11T19:14:25Z
     snapshot_sha256: "89f037b1c010dd52bd32dac24f16f58a47bdb8f3a201b3c5a238827bb1bebca5"
+    path: "../../sources/google-gemini-pricing.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-models
     retrieved: 2026-11-11T19:14:29Z
     snapshot_sha256: "03802294a5cdc4c8626c2795f1344a9b2305435e3a67d4ed9d6e924cd71d9cf8"
+    path: "../../sources/google-gemini-models.md"
+    read_on: 2026-11-11
   - id: source/google-gemini-deprecations
     retrieved: 2026-11-11T19:14:30Z
     snapshot_sha256: "d7e00a8daea3696e054a911e8997d826416a467c1b667189992d63e2ad933c0c"
+    path: "../../sources/google-gemini-deprecations.md"
+    read_on: 2026-11-11
 links: []
 unknowns: [pages.status]
 schema: 1
@@ -8680,8 +10796,26 @@ pages:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -8724,12 +10858,18 @@ sources:
   - id: source/openai-pricing
     retrieved: 2026-11-11T19:14:17Z
     snapshot_sha256: "084b6e8db82d03cd75bbecba019eb7f5f539c8f2e674bce227102c392f30b91c"
+    path: "../../sources/openai-pricing.md"
+    read_on: 2026-11-11
   - id: source/openai-models
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "01aeb9aec01d6f7bda174997f4b1b253c3204e0feeec3208984834872af9ed72"
+    path: "../../sources/openai-models.md"
+    read_on: 2026-11-11
   - id: source/openai-deprecations
     retrieved: 2026-11-11T19:14:24Z
     snapshot_sha256: "2a671276f323e28edc503f9421caf94be3a1796028c2e996402dc28eb4813288"
+    path: "../../sources/openai-deprecations.md"
+    read_on: 2026-11-11
 links: []
 unknowns: [pages.status]
 schema: 1
@@ -8742,8 +10882,26 @@ pages:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent
@@ -8787,6 +10945,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: []
 unknowns: [pages.models, pages.deprecations, pages.status]
 schema: 1
@@ -8799,8 +10959,26 @@ pages:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent

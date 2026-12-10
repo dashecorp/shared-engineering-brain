@@ -5,7 +5,7 @@ A public record set about the models, compute, tools, programs and providers tha
 ## What is here
 
 - `BRAIN.md`: the router, the first file to read.
-- `MAP.md`: one line per record, with its title and state.
+- `MAP.md`: one line per record, its title linked to its file and its status, sorted by id, as the Brain Standard v0.1 writes a map. `topics/index.md` lists every record and source by type, with its lifecycle.
 - `records/` and `sources/`: the records and the source records they cite.
 - `topics/`, `bundles/`, `index/`, `data/`, `llms.txt` and `llms-full.txt`: generated from the records for each release.
 - `kit/brain.mjs`: the reader, one Node file with no dependency (`node kit/brain.mjs find "<question>"`, then `get <id>`).

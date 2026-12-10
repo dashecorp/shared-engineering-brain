@@ -10,15 +10,23 @@ sources:
   - id: source/deepseek-pricing
     retrieved: 2026-11-11T19:14:31Z
     snapshot_sha256: "56e59eb701b4507939580280e323b65db0f6adac3b0f55896e826678c72307d6"
+    path: "../../../sources/deepseek-pricing.md"
+    read_on: 2026-11-11
   - id: source/deepseek-chat-api
     retrieved: 2026-11-11T19:20:01Z
     snapshot_sha256: "bcd88886521e0bb18f7bbb2a7304b130dc6906ca84d8ed984b1612d1079e4474"
+    path: "../../../sources/deepseek-chat-api.md"
+    read_on: 2026-11-11
   - id: source/deepseek-updates
     retrieved: 2026-11-11T19:14:31Z
     snapshot_sha256: "1ed926660b14d9f811a08c475afe9fb91e9b7a374403c144cb3c3d8360868958"
+    path: "../../../sources/deepseek-updates.md"
+    read_on: 2026-11-11
   - id: source/deepseek-rate-limit
     retrieved: 2026-11-11T19:14:31Z
     snapshot_sha256: "6b1d2074dbb50c02c267adcccac1dcf6956caf0e89bf6b95472479dcc10d50c5"
+    path: "../../../sources/deepseek-rate-limit.md"
+    read_on: 2026-11-11
 links: [provider/deepseek]
 unknowns: [context_window, retires_on, pricing.cached_input_write, pricing.batch_input, pricing.batch_output, pricing.effective_on]
 schema: 1
@@ -59,8 +67,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent

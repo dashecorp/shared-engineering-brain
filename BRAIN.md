@@ -4,7 +4,7 @@ Small, sourced fact records on models, GPU rates, tool reviews at one version, s
 
 ## Map
 
-- MAP.md: one line per record: file, title, status; a superseded one names its successor
+- MAP.md: a linked title and status per record; topics/index.md: by type, with successors
 - records/{type}/: one file per record; id {id} is records/{id}.md
 - sources/{name}.md: the file of source/{name}
 - topics/models.md, topics/compute.md, topics/tools.md, topics/programs.md, topics/providers.md, topics/sources.md: current records by topic

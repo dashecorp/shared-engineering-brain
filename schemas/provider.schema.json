@@ -21,6 +21,7 @@
     "observed_on": { "$ref": "envelope.schema.json#/$defs/observed_on" },
     "sources": { "$ref": "envelope.schema.json#/$defs/sources", "minItems": 1 },
     "links": { "$ref": "envelope.schema.json#/$defs/links" },
+    "successor": { "$ref": "envelope.schema.json#/$defs/successor" },
     "supersedes": { "$ref": "envelope.schema.json#/$defs/supersedes" },
     "unknowns": { "$ref": "envelope.schema.json#/$defs/unknowns" },
     "schema": { "$ref": "envelope.schema.json#/$defs/schema" },

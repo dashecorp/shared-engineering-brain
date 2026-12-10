@@ -23,12 +23,16 @@ The schemas of the private record types (approvals, consumers, verifications, di
 **Rules every record follows:**
 
 - **Path.** A record's file is `records/<id>.md`. The one exception is a source, `source/<name>`, whose file is `sources/<name>.md`.
-- **Two kinds of state.** `status` is about the record: `current`, `superseded` or `unknown`. `lifecycle` is about the thing itself, such as a retired model, and only the types that have one carry it. A retired model has a `current` record whose `lifecycle` is `retired`.
+- **Two kinds of state.** `status` is about the record: `current` or `superseded`, the two states of the Brain Standard v0.1. `lifecycle` is about the thing itself, such as a retired model, and only the types that have one carry it. A retired model has a `current` record whose `lifecycle` is `retired`.
 - **Unknown is written as unknown.** A value the source does not give is `null`, and every field that is `null`, at any depth, is named under `unknowns` by its dotted path with list positions left out: `pricing.batch_input` for the `batch_input` of a line of `pricing`. Every name under `unknowns` is such a field. A value is never 0 and never a guess for unknown.
 - **Some nulls are values.** A field whose schema carries `x-null-means` gives its `null` a meaning, and that null need not be named under `unknowns`: a price line's `condition` (the line always applies), a program tier's `currency` (a discount in percent) and a risk's `advisory` (no public advisory id). `x-null-means` is the Brain's own schema annotation; a JSON Schema validator that does not know it ignores it.
 - **Decimals are quoted strings**, prices among them: `"3.00"`.
-- **Small.** An exported record is at most 4,000 bytes. The file written here is at most 3,500 bytes, which leaves room for the `review` and `provenance` blocks the publish job adds.
+- **Small.** An exported record is at most 4,300 bytes. The file written here is at most 3,800 bytes, every byte counted, which leaves room for the `review` and `provenance` blocks the publish job adds. The owner raised both limits from 3,500 and 4,000 on 2026-12-10, when the Brain Standard's source lines were added.
 - **Links resolve.** Every id under `links`, `sources` and `supersedes` exists. A record named under `supersedes` has `status: superseded`, and nothing is deleted.
+- **The Brain Standard v0.1.** The records follow the Brain Standard v0.1, and its checker reads every record under `records/`:
+  - Each entry of `sources` names, besides its `id`, `retrieved` and `snapshot_sha256`, the source's file relative to the record (`path`, quoted, since it starts with a dot) and the day it was read (`read_on`, the date of `retrieved` in UTC).
+  - A superseded record names the record that replaced it under `successor`: the record that names it under `supersedes`. A current record has no `successor`.
+  - A record under `records/` has no comment: the standard's checker accepts none.
 - **Derived blocks.** An author never writes `review` or `provenance`. The publish job adds both to the exported copy, so a record in a release has them and a record in this tree does not.
 
 **Tool record ids.** A tool record's id is `tool/<ecosystem>/<name>/<version>`, lower case, and these rules keep it inside the id pattern:
@@ -69,6 +73,8 @@ sources:
   - id: source/example-pricing
     retrieved: 2026-11-11T12:40:00Z
     snapshot_sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+    path: "../../../sources/example-pricing.md"
+    read_on: 2026-11-11
 aliases: [example 1, example-model-1]
 ```
 

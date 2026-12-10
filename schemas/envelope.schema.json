@@ -20,15 +20,15 @@
       "items": { "type": "string", "minLength": 1, "maxLength": 80 }
     },
     "status": {
-      "description": "About the record. current: the latest reviewed statement. superseded: another record replaced it. unknown: a reviewed change found the source gone or unreadable.",
-      "enum": ["current", "superseded", "unknown"]
+      "description": "About the record. current: the latest reviewed statement. superseded: another record replaced it, named under successor. These are the two states of the Brain Standard v0.1.",
+      "enum": ["current", "superseded"]
     },
     "observed_on": { "description": "The day the fact was read from its source.", "type": "string", "format": "date" },
     "sources": { "type": "array", "maxItems": 10, "items": { "$ref": "#/$defs/source_ref" } },
     "source_ref": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "retrieved", "snapshot_sha256"],
+      "required": ["id", "retrieved", "snapshot_sha256", "path", "read_on"],
       "properties": {
         "id": { "$ref": "#/$defs/id", "pattern": "^source/" },
         "retrieved": { "type": "string", "format": "date-time" },
@@ -36,7 +36,14 @@
           "description": "SHA-256 of the normalised page, computed the way the sensor computes it.",
           "type": "string",
           "pattern": "^[0-9a-f]{64}$"
-        }
+        },
+        "path": {
+          "description": "Brain Standard v0.1: the file of the source named by id, relative to this record's file (records/model/a/b.md cites ../../../sources/x.md).",
+          "type": "string",
+          "maxLength": 200,
+          "pattern": "^(\\.\\./)*(sources/)?[a-z0-9]([a-z0-9._-]*[a-z0-9])?\\.md$"
+        },
+        "read_on": { "description": "Brain Standard v0.1: the day the source was read, the UTC date of retrieved.", "type": "string", "format": "date" }
       }
     },
     "links": {
@@ -45,6 +52,10 @@
       "maxItems": 30,
       "uniqueItems": true,
       "items": { "$ref": "#/$defs/id" }
+    },
+    "successor": {
+      "description": "Brain Standard v0.1: the id of the record that replaced this one. Only a superseded record has it, and it is the record that names this one under supersedes.",
+      "$ref": "#/$defs/id"
     },
     "supersedes": {
       "description": "Ids of the records this one replaced. Each of them has status superseded.",

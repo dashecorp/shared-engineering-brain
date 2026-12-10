@@ -1,6 +1,7 @@
 {
   "brain": 1,
   "id": "shared-engineering-brain",
+  "types": ["model", "compute", "tool", "program", "provider"],
   "topics": [
     { "id": "models", "type": "model", "page": "topics/models.md" },
     { "id": "compute", "type": "compute", "page": "topics/compute.md" },

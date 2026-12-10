@@ -10,6 +10,8 @@ sources:
   - id: source/runpod-pricing
     retrieved: 2026-11-11T19:14:32Z
     snapshot_sha256: "dd687c51c81cc55dd552641b486096e58a875f24259287e265a52eb162fe933e"
+    path: "../../../sources/runpod-pricing.md"
+    read_on: 2026-11-11
 links: [provider/runpod]
 unknowns: [region]
 schema: 1
@@ -22,8 +24,26 @@ conditions: "On-demand GPU Pod on Secure Cloud; one GPU with 94 GB VRAM, 94 GB R
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-11"
     written:
       by: writing-agent

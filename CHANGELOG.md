@@ -1,8 +1,8 @@
 # Changelog
 
-Changes of this export against the previous export: 132 records added, 0 changed, 0 removed; 17 other files changed.
+Changes of this export against the previous export: 0 records added, 109 changed, 0 removed; 24 other files changed.
 
-## Records added
+## Records changed
 
 compute/runpod/a100-pcie-community | Runpod A100 PCIe, Community Cloud | current
 compute/runpod/a100-pcie-secure | Runpod A100 PCIe, Secure Cloud | current
@@ -113,52 +113,36 @@ tool/tarball/dotnet-sdk-linux-arm64/10.0.404 | .NET SDK 10.0.404 tarball, Linux 
 tool/tarball/dotnet-sdk-linux-x64/10.0.404 | .NET SDK 10.0.404 tarball, Linux x64 | current
 tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2 | Eclipse Temurin JDK 25.0.5.1+2 tarball, Linux aarch64 | current
 tool/tarball/temurin-jdk-linux-x64/25.0.5.1_2 | Eclipse Temurin JDK 25.0.5.1+2 tarball, Linux x64 | current
-source/anthropic-deprecations | Anthropic model deprecations | current
-source/anthropic-models | Anthropic models overview and model pages | current
-source/anthropic-pricing | Anthropic pricing page (Claude API) | current
-source/anthropic-rate-limits | Anthropic API rate limits | current
-source/deepseek-chat-api | DeepSeek chat completion API reference | current
-source/deepseek-pricing | DeepSeek models and pricing | current
-source/deepseek-rate-limit | DeepSeek rate limit and isolation | current
-source/deepseek-updates | DeepSeek API change log | current
-source/google-gemini-deprecations | Gemini deprecations | current
-source/google-gemini-models | Gemini models overview and model pages | current
-source/google-gemini-pricing | Gemini Developer API pricing | current
-source/google-gemini-rate-limits | Gemini API rate limits | current
-source/models-dev | Models.dev model catalog | current
-source/openai-deprecations | OpenAI deprecations | current
-source/openai-models | OpenAI models catalog and model pages | current
-source/openai-pricing | OpenAI API pricing page | current
-source/openai-rate-limits | OpenAI rate limits guide | current
-source/public-review-biome-2-6-9 | Public security review of Biome 2.6.9 | current
-source/public-review-dotnet-sdk-10-0-404 | Public security review of the .NET SDK 10.0.404 | current
-source/public-review-java-toolchain | Public security review of the Java toolchain | current
-source/public-review-junit-sqlite-jdbc | Public security review of JUnit and sqlite-jdbc | current
-source/public-review-nuget-mstest-sqlite | Public security review of MSTest and Microsoft.Data.Sqlite | current
-source/runpod-pricing | Runpod pricing page | current
 
 ## Other files
 
-BRAIN.md | added
-LICENSE | added
-LICENSE-DATA | added
-MAP.md | added
-README.md | added
-brain.json | added
-kit/brain.mjs | added
-schemas/README.md | added
-schemas/compute.schema.json | added
-schemas/envelope.schema.json | added
-schemas/model.schema.json | added
-schemas/program.schema.json | added
-schemas/provenance.schema.json | added
-schemas/provider.schema.json | added
-schemas/review.schema.json | added
-schemas/source.schema.json | added
-schemas/tool.schema.json | added
+BRAIN.md | changed
+MAP.md | changed
+README.md | changed
+brain.json | changed
+history/model/google/gemini-2.5-pro.jsonl | added
+history/model/google/gemini-3.1-pro-preview.jsonl | added
+history/model/google/gemini-3.6-flash.jsonl | added
+history/model/google/gemini-3.8-flash.jsonl | added
+history/model/google/gemini-4-argon.jsonl | added
+history/model/openai/gpt-5.6-sol.jsonl | added
+history/model/openai/gpt-6-astra.jsonl | added
+history/model/openai/gpt-6.1-sol.jsonl | added
+history/tool/npm/biomejs/biome/2.6.9.jsonl | added
+history/tool/nuget/microsoft.data.sqlite/10.0.15.jsonl | added
+history/tool/tarball/dotnet-sdk-linux-arm64/10.0.404.jsonl | added
+history/tool/tarball/dotnet-sdk-linux-x64/10.0.404.jsonl | added
+schemas/README.md | changed
+schemas/compute.schema.json | changed
+schemas/envelope.schema.json | changed
+schemas/model.schema.json | changed
+schemas/program.schema.json | changed
+schemas/provider.schema.json | changed
+schemas/source.schema.json | changed
+schemas/tool.schema.json | changed
 
 ## Release
 
-- Tag: release-20261208-95d065f31176
-- Export digest (SHA-256 of every file but this one, as pipeline/lib/publish.mjs computes it): 95d065f311765dfd577be18495120c6cd15aa291848d3c374ff8b8a30b25df8c
-- Index pin, for the reader kit's --pin (SHA-256 of index/search.json): 1234d9d70ae16c8825a5cc0ad2b96d7b50c3429f604d8056c6fa77815f1306d7
+- Tag: release-20261210-592d8c7cb4bf
+- Export digest (SHA-256 of every file but this one, as pipeline/lib/publish.mjs computes it): 592d8c7cb4bf7a94ce64bcadc651fd2ca68007da7322d9b324325a8017e0f56a
+- Index pin, for the reader kit's --pin (SHA-256 of index/search.json): c21323894384e8afe26dddca6b69ebf96017e144d0d28d3dffe566fed6ab84a0

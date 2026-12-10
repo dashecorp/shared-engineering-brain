@@ -16,6 +16,8 @@ sources:
   - id: source/public-review-junit-sqlite-jdbc
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "2760a20f96d2b2f15f7827aad1da3fef08de2835ad82f13ce24b0370f61c3748"
+    path: "../../../../../sources/public-review-junit-sqlite-jdbc.md"
+    read_on: 2026-11-28
 links: [tool/maven/org.xerial/sqlite-jdbc/3.54.1.0]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -47,8 +49,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -89,6 +109,8 @@ sources:
   - id: source/public-review-junit-sqlite-jdbc
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "2760a20f96d2b2f15f7827aad1da3fef08de2835ad82f13ce24b0370f61c3748"
+    path: "../../../../../sources/public-review-junit-sqlite-jdbc.md"
+    read_on: 2026-11-28
 links: [tool/maven/org.junit.platform/junit-platform-console-standalone/6.1.3]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -120,8 +142,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -162,6 +202,8 @@ sources:
   - id: source/public-review-biome-2-6-9
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "ca9c544c4e8e22db5c760f6ad858ba6fb07a3d1de5f2b8e814a1c48ad95bbc8b"
+    path: "../../../../../sources/public-review-biome-2-6-9.md"
+    read_on: 2026-11-28
 links: [tool/npm/biomejs/cli-linux-x64/2.6.9, tool/npm/biomejs/cli-linux-arm64/2.6.9]
 unknowns: []
 schema: 1
@@ -195,12 +237,12 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-28"
+  - change: "2026-12-10"
     written:
       by: writing-agent
-      model: "claude-sonnet-5-5"
+      model: "claude-opus-5-5"
       effort: "unknown"
       harness: claude-code
       tokens:
@@ -238,6 +280,8 @@ sources:
   - id: source/public-review-biome-2-6-9
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "ca9c544c4e8e22db5c760f6ad858ba6fb07a3d1de5f2b8e814a1c48ad95bbc8b"
+    path: "../../../../../sources/public-review-biome-2-6-9.md"
+    read_on: 2026-11-28
 links: [tool/npm/biomejs/biome/2.6.9]
 unknowns: []
 schema: 1
@@ -272,8 +316,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -314,6 +376,8 @@ sources:
   - id: source/public-review-biome-2-6-9
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "ca9c544c4e8e22db5c760f6ad858ba6fb07a3d1de5f2b8e814a1c48ad95bbc8b"
+    path: "../../../../../sources/public-review-biome-2-6-9.md"
+    read_on: 2026-11-28
 links: [tool/npm/biomejs/biome/2.6.9]
 unknowns: []
 schema: 1
@@ -348,8 +412,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -390,6 +472,8 @@ sources:
   - id: source/public-review-nuget-mstest-sqlite
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "6f011f4d5626cb60ab589d0520b3881a1ee6529cdba4cc7cf7da0f80ea5645a1"
+    path: "../../../../sources/public-review-nuget-mstest-sqlite.md"
+    read_on: 2026-11-28
 links: [tool/nuget/sqlitepclraw.bundle_e_sqlite3/2.1.14]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -449,12 +533,12 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-28"
+  - change: "2026-12-10"
     written:
       by: writing-agent
-      model: "claude-sonnet-5-5"
+      model: "claude-opus-5-5"
       effort: "unknown"
       harness: claude-code
       tokens:
@@ -491,6 +575,8 @@ sources:
   - id: source/public-review-nuget-mstest-sqlite
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "6f011f4d5626cb60ab589d0520b3881a1ee6529cdba4cc7cf7da0f80ea5645a1"
+    path: "../../../../sources/public-review-nuget-mstest-sqlite.md"
+    read_on: 2026-11-28
 links: [tool/nuget/mstest.testframework/4.5.3]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -522,8 +608,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -564,6 +668,8 @@ sources:
   - id: source/public-review-nuget-mstest-sqlite
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "6f011f4d5626cb60ab589d0520b3881a1ee6529cdba4cc7cf7da0f80ea5645a1"
+    path: "../../../../sources/public-review-nuget-mstest-sqlite.md"
+    read_on: 2026-11-28
 links: [tool/nuget/mstest.testadapter/4.5.3]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -595,8 +701,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -637,6 +761,8 @@ sources:
   - id: source/public-review-nuget-mstest-sqlite
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "6f011f4d5626cb60ab589d0520b3881a1ee6529cdba4cc7cf7da0f80ea5645a1"
+    path: "../../../../sources/public-review-nuget-mstest-sqlite.md"
+    read_on: 2026-11-28
 links: [tool/nuget/microsoft.data.sqlite/10.0.15]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -666,8 +792,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -709,6 +853,8 @@ sources:
   - id: source/public-review-dotnet-sdk-10-0-404
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "e69bf53ccb4704c8595868075bd096d02c1d4042b434df729ae63075405ab09b"
+    path: "../../../../sources/public-review-dotnet-sdk-10-0-404.md"
+    read_on: 2026-11-28
 links: [tool/tarball/dotnet-sdk-linux-x64/10.0.404]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -742,12 +888,12 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-28"
+  - change: "2026-12-10"
     written:
       by: writing-agent
-      model: "claude-sonnet-5-5"
+      model: "claude-opus-5-5"
       effort: "unknown"
       harness: claude-code
       tokens:
@@ -784,6 +930,8 @@ sources:
   - id: source/public-review-dotnet-sdk-10-0-404
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "e69bf53ccb4704c8595868075bd096d02c1d4042b434df729ae63075405ab09b"
+    path: "../../../../sources/public-review-dotnet-sdk-10-0-404.md"
+    read_on: 2026-11-28
 links: [tool/tarball/dotnet-sdk-linux-arm64/10.0.404]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -817,12 +965,12 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
-  - change: "2026-11-28"
+  - change: "2026-12-10"
     written:
       by: writing-agent
-      model: "claude-sonnet-5-5"
+      model: "claude-opus-5-5"
       effort: "unknown"
       harness: claude-code
       tokens:
@@ -859,6 +1007,8 @@ sources:
   - id: source/public-review-java-toolchain
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "41f43646a26cab88f4d2af8157ab113049d2404d678d253a78cf723579a5693d"
+    path: "../../../../sources/public-review-java-toolchain.md"
+    read_on: 2026-11-28
 links: [tool/tarball/temurin-jdk-linux-x64/25.0.5.1_2]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -889,8 +1039,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent
@@ -931,6 +1099,8 @@ sources:
   - id: source/public-review-java-toolchain
     retrieved: 2026-11-28T17:08:57Z
     snapshot_sha256: "41f43646a26cab88f4d2af8157ab113049d2404d678d253a78cf723579a5693d"
+    path: "../../../../sources/public-review-java-toolchain.md"
+    read_on: 2026-11-28
 links: [tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2]
 unknowns: [audit.install_scripts]
 schema: 1
@@ -961,8 +1131,26 @@ lifecycle: active
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-28"
+  date: "2026-12-10"
 provenance:
+  - change: "2026-12-10"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-11-28"
     written:
       by: writing-agent

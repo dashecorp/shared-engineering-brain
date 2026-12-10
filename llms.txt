@@ -4,6 +4,8 @@
 
 The router is [BRAIN.md](BRAIN.md). Paths are relative to the root of this release. Topic pages list current records; a record's file is records/{id}.md, and the file of source/{name} is sources/{name}.md.
 
+The title map is [MAP.md](MAP.md): one linked title and status per record, sorted by id (Brain Standard v0.1). [topics/index.md](topics/index.md) lists every record and source by type, with its lifecycle and successor.
+
 ## Topics
 
 - [models](topics/models.md): 4 shard pages
@@ -15,12 +17,13 @@ The router is [BRAIN.md](BRAIN.md). Paths are relative to the root of this relea
 
 ## Bundles
 
-- [bundles/models/anthropic.md](bundles/models/anthropic.md): 21 whole records
+- [bundles/models/anthropic/1.md](bundles/models/anthropic/1.md): 20 whole records
+- [bundles/models/anthropic/2.md](bundles/models/anthropic/2.md): 1 whole record
 - [bundles/models/deepseek.md](bundles/models/deepseek.md): 2 whole records
 - [bundles/models/google.md](bundles/models/google.md): 11 whole records
 - [bundles/models/openai.md](bundles/models/openai.md): 15 whole records
-- [bundles/compute/runpod/1.md](bundles/compute/runpod/1.md): 39 whole records
-- [bundles/compute/runpod/2.md](bundles/compute/runpod/2.md): 3 whole records
+- [bundles/compute/runpod/1.md](bundles/compute/runpod/1.md): 29 whole records
+- [bundles/compute/runpod/2.md](bundles/compute/runpod/2.md): 13 whole records
 - [bundles/tools.md](bundles/tools.md): 13 whole records
 - [bundles/programs.md](bundles/programs.md): 0 whole records
 - [bundles/providers.md](bundles/providers.md): 5 whole records
