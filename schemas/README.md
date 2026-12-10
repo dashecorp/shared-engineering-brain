@@ -17,6 +17,7 @@ JSON Schema, draft 2020-12, schema version 1. The envelope holds the fields ever
 | `program.schema.json` | The public terms of a startup program | `records/program/<provider>/<name>.md` |
 | `review.schema.json` | The `review` block the publish job adds to each exported record | |
 | `provenance.schema.json` | The `provenance` block the publish job adds to each exported record | |
+| `inbound.schema.json` | `inbound.json`: the records of other public brains that cite a record here (not a record) | `inbound.json` |
 
 The schemas of the private record types (approvals, consumers, verifications, disclosures and test cases) are not published.
 

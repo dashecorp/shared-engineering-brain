@@ -6,6 +6,8 @@ The router is [BRAIN.md](BRAIN.md). Paths are relative to the root of this relea
 
 The title map is [MAP.md](MAP.md): one linked title and status per record, sorted by id (Brain Standard v0.1). [topics/index.md](topics/index.md) lists every record and source by type, with its lifecycle and successor.
 
+Records of other public brains that cite a record here are listed in [inbound.json](inbound.json): each with its repository, pinned commit, file, the id it cites, its page and its SHA-256 (schema schemas/inbound.schema.json).
+
 ## Topics
 
 - [models](topics/models.md): 4 shard pages

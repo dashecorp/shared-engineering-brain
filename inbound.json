@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "references": [
+    {
+      "brain": "diagram-contracts",
+      "repository": "dashecorp/diagram-contracts",
+      "commit": "e202ccf5fe344100b91cbfc228921f432013b07c",
+      "record": "brain/records/j07-worker-results.md",
+      "file": "https://github.com/dashecorp/diagram-contracts/blob/e202ccf5fe344100b91cbfc228921f432013b07c/brain/records/j07-worker-results.md",
+      "target": "provider/deepseek",
+      "site": "https://brains.dashecorp.com/diagram-contracts/records/j07-worker-results",
+      "sha256": "cbe8aa91baf49669181b0f79320bce9c714af3eab68e0da4417cc3d5ef629a1c"
+    },
+    {
+      "brain": "diagram-contracts",
+      "repository": "dashecorp/diagram-contracts",
+      "commit": "e202ccf5fe344100b91cbfc228921f432013b07c",
+      "record": "brain/records/sqlite-pins.md",
+      "file": "https://github.com/dashecorp/diagram-contracts/blob/e202ccf5fe344100b91cbfc228921f432013b07c/brain/records/sqlite-pins.md",
+      "target": "tool/nuget/microsoft.data.sqlite/10.0.15",
+      "site": "https://brains.dashecorp.com/diagram-contracts/records/sqlite-pins",
+      "sha256": "0ac9fe663a66cffcf5123f8b68013476a0b789d75b227b47835f7c1e81201fce"
+    }
+  ]
+}

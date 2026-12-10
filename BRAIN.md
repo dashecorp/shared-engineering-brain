@@ -1,14 +1,15 @@
 # Shared Engineering Brain
 
-Small, sourced fact records on models, GPU rates, tool reviews at one version, startup programs and their sources. Paths are relative to this release.
+Sourced facts on models, GPU rates, tool reviews and startup programs. Paths are relative to this release.
 
 ## Map
 
 - MAP.md: a linked title and status per record; topics/index.md: by type, with successors
-- records/{type}/: one file per record; id {id} is records/{id}.md
+- records/{id}.md: the file of record {id}
 - sources/{name}.md: the file of source/{name}
 - topics/models.md, topics/compute.md, topics/tools.md, topics/programs.md, topics/providers.md, topics/sources.md: current records by topic
 - llms.txt: bundles and datasets
+- inbound.json: records of other public brains citing one here
 
 ## Reading
 

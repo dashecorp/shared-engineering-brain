@@ -9,6 +9,7 @@ A public record set about the models, compute, tools, programs and providers tha
 - `records/` and `sources/`: the records and the source records they cite.
 - `topics/`, `bundles/`, `index/`, `data/`, `llms.txt` and `llms-full.txt`: generated from the records for each release.
 - `kit/brain.mjs`: the reader, one Node file with no dependency (`node kit/brain.mjs find "<question>"`, then `get <id>`).
+- `inbound.json`: the records of other public brains that cite a record here, each with its repository, pinned commit, file, page and SHA-256 (`schemas/inbound.schema.json`). It lists public repositories only, each checked as public without credentials; a private brain is never listed. The site shows them as "Referenced by" on the cited record's page.
 - `schemas/`: the JSON Schemas of the records.
 - `CHANGELOG.md`: what changed in this release, its tag, its digest and the index pin that the reader's `--pin` takes.
 

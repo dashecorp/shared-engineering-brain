@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "inbound.schema.json",
+  "title": "Inbound references, format 1",
+  "description": "inbound.json: the records of other public brains that cite a record of this brain under shared_reference. Each entry names the referrer's GitHub repository (owner/name), the commit its record is pinned at, the record's file there and its URL at that commit, the id it cites here, the record's page on its site and the SHA-256 of the record's bytes at that commit. Entries are sorted by target, then brain, then record.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "references"],
+  "properties": {
+    "format": { "const": 1 },
+    "references": {
+      "type": "array",
+      "maxItems": 500,
+      "items": { "$ref": "#/$defs/reference" }
+    }
+  },
+  "$defs": {
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["brain", "repository", "commit", "record", "file", "target", "site", "sha256"],
+      "properties": {
+        "brain": {
+          "description": "The referrer brain's name, as its site path names it.",
+          "type": "string",
+          "pattern": "^[a-z0-9](?:[a-z0-9-]{0,62}[a-z0-9])?$"
+        },
+        "repository": {
+          "description": "The referrer's public GitHub repository, owner/name, on the allowlist of brain-check.",
+          "type": "string",
+          "maxLength": 140,
+          "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$"
+        },
+        "commit": {
+          "description": "The full commit SHA the referrer's record is read at.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "record": {
+          "description": "The referrer's record file, relative to its repository root.",
+          "type": "string",
+          "maxLength": 200,
+          "pattern": "^(?:[a-z0-9][a-z0-9_-]*/)*[a-z0-9][a-z0-9._-]*\\.md$"
+        },
+        "file": {
+          "description": "The referrer's record on GitHub at commit: https://github.com/<repository>/blob/<commit>/<record>.",
+          "type": "string",
+          "maxLength": 400,
+          "pattern": "^https://github\\.com/[A-Za-z0-9-]+/[A-Za-z0-9._-]+/blob/[0-9a-f]{40}/"
+        },
+        "target": {
+          "description": "The id of the record of this brain that the referrer cites.",
+          "$ref": "envelope.schema.json#/$defs/id"
+        },
+        "site": {
+          "description": "The referrer record's page on its brain's site.",
+          "type": "string",
+          "maxLength": 300,
+          "pattern": "^https://brains\\.dashecorp\\.com/[a-z0-9-]+/records/[a-z0-9][a-z0-9._-]*$"
+        },
+        "sha256": {
+          "description": "SHA-256 of the referrer record's bytes at commit.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    }
+  }
+}
