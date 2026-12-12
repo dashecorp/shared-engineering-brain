@@ -39,7 +39,7 @@
       "type": "array",
       "minItems": 1,
       "uniqueItems": true,
-      "items": { "enum": ["model", "compute", "tool", "program", "provider"] }
+      "items": { "enum": ["model", "compute", "tool", "program", "plan", "provider"] }
     },
     "fetch": {
       "type": "object",

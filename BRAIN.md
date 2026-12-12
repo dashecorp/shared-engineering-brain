@@ -1,13 +1,13 @@
 # Shared Engineering Brain
 
-Sourced facts on models, GPU rates, tool reviews and startup programs. Paths are relative to this release.
+Sourced facts on models, GPU rates, tool reviews, programs and plans. Paths are relative to this release.
 
 ## Map
 
 - MAP.md: a linked title and status per record; topics/index.md: by type, with successors
 - records/{id}.md: the file of record {id}
 - sources/{name}.md: the file of source/{name}
-- topics/models.md, topics/compute.md, topics/tools.md, topics/programs.md, topics/providers.md, topics/sources.md: current records by topic
+- topics/models.md, topics/compute.md, topics/tools.md, topics/programs.md, topics/plans.md, topics/providers.md, topics/sources.md: current records
 - llms.txt: bundles and datasets
 - inbound.json: records of other public brains citing one here
 

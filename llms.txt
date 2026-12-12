@@ -1,6 +1,6 @@
 # Shared Engineering Brain
 
-> Small, sourced fact records: model limits, prices and lifecycle, GPU rental rates, tool security reviews at an exact version, startup programs, and the sources they come from. Each record states what a source said on a date.
+> Small, sourced fact records: model limits, prices and lifecycle, GPU rental rates, tool security reviews at an exact version, startup programs, the terms of subscription plans, and the sources they come from. Each record states what a source said on a date.
 
 The router is [BRAIN.md](BRAIN.md). Paths are relative to the root of this release. Topic pages list current records; a record's file is records/{id}.md, and the file of source/{name} is sources/{name}.md.
 
@@ -14,8 +14,9 @@ Records of other public brains that cite a record here are listed in [inbound.js
 - [compute](topics/compute.md): 6 shard pages
 - [tools](topics/tools.md): 13 current records
 - [programs](topics/programs.md): 0 current records
+- [plans](topics/plans.md): 1 current records
 - [providers](topics/providers.md): 5 current records
-- [sources](topics/sources.md): 23 current records
+- [sources](topics/sources.md): 8 shard pages
 
 ## Bundles
 
@@ -28,12 +29,14 @@ Records of other public brains that cite a record here are listed in [inbound.js
 - [bundles/compute/runpod/2.md](bundles/compute/runpod/2.md): 13 whole records
 - [bundles/tools.md](bundles/tools.md): 13 whole records
 - [bundles/programs.md](bundles/programs.md): 0 whole records
+- [bundles/plans.md](bundles/plans.md): 1 whole record
 - [bundles/providers.md](bundles/providers.md): 5 whole records
 - [bundles/sources/a.md](bundles/sources/a.md): 4 whole records
+- [bundles/sources/c.md](bundles/sources/c.md): 2 whole records
 - [bundles/sources/d.md](bundles/sources/d.md): 4 whole records
 - [bundles/sources/g.md](bundles/sources/g.md): 4 whole records
 - [bundles/sources/m.md](bundles/sources/m.md): 1 whole record
-- [bundles/sources/o.md](bundles/sources/o.md): 4 whole records
+- [bundles/sources/o.md](bundles/sources/o.md): 10 whole records
 - [bundles/sources/p.md](bundles/sources/p.md): 5 whole records
 - [bundles/sources/r.md](bundles/sources/r.md): 1 whole record
 
@@ -42,6 +45,7 @@ Records of other public brains that cite a record here are listed in [inbound.js
 - [data/models.json](data/models.json): 49 records, schema data/models.schema.json
 - [data/tools.json](data/tools.json): 13 records, schema data/tools.schema.json
 - [data/programs.json](data/programs.json): 0 records, schema data/programs.schema.json
+- [data/plans.json](data/plans.json): 1 records, schema data/plans.schema.json
 - [index/search.json](index/search.json): the word index of the reader kit
 
 ## Optional

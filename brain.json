@@ -1,12 +1,13 @@
 {
   "brain": 1,
   "id": "shared-engineering-brain",
-  "types": ["model", "compute", "tool", "program", "provider"],
+  "types": ["model", "compute", "tool", "program", "plan", "provider"],
   "topics": [
     { "id": "models", "type": "model", "page": "topics/models.md" },
     { "id": "compute", "type": "compute", "page": "topics/compute.md" },
     { "id": "tools", "type": "tool", "page": "topics/tools.md" },
     { "id": "programs", "type": "program", "page": "topics/programs.md" },
+    { "id": "plans", "type": "plan", "page": "topics/plans.md" },
     { "id": "providers", "type": "provider", "page": "topics/providers.md" },
     { "id": "sources", "type": "source", "page": "topics/sources.md" }
   ]

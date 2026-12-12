@@ -37,14 +37,14 @@ import { basename, dirname, isAbsolute, join, relative, resolve, sep } from 'nod
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 
-export const KIT_VERSION = '1.2.0';
+export const KIT_VERSION = '1.3.0';
 // The release format this kit reads, as index/search.json states it under
 // "format" (brain.json states the same under "brain", design 6.6). An index
 // of another format is refused with a message that says so.
 export const FORMAT = 1;
 export const BUDGET = 1200; // bytes of one answer (design 6.2)
 export const MAX_RESULTS = 5;
-export const TYPES = ['model', 'compute', 'tool', 'program', 'provider', 'source'];
+export const TYPES = ['model', 'compute', 'tool', 'program', 'plan', 'provider', 'source'];
 // The types of a private set (#127), never in the public brain: fact,
 // decision and lesson records, and section, one cut of a Markdown file made
 // by the docs converter (pipeline/corpus.mjs). The kit reads an export of
@@ -177,6 +177,7 @@ export const CARD_FIRST = new Map([
   ['compute', [...CARD_HEAD, 'hourly_rate', 'currency', 'conditions']],
   ['source', [...CARD_HEAD, 'url', 'domains']],
   ['provider', [...CARD_HEAD, 'pages']],
+  ['plan', [...CARD_HEAD, 'lifecycle', 'prices', 'seats', 'sign_in', 'sharing', 'devices']],
   ['fact', [...CARD_HEAD, 'superseded_by']],
   ['decision', [...CARD_HEAD, 'decided_on', 'decided_by', 'superseded_by']],
   ['lesson', [...CARD_HEAD, 'learned_on', 'superseded_by']],
@@ -278,7 +279,7 @@ function internal(error) {
 const SEGMENT = '[a-z0-9_][a-z0-9._-]*';
 // A record of a private set may sit deeper: a section's id holds the path of
 // its file and its heading.
-const RECORD_PATH = new RegExp(`^(?:records/(?:model|compute|tool|program|provider)(?:/${SEGMENT}){1,4}|records/(?:${SET_TYPES.join('|')})(?:/${SEGMENT}){1,8}|sources/${SEGMENT})\\.md$`);
+const RECORD_PATH = new RegExp(`^(?:records/(?:model|compute|tool|program|plan|provider)(?:/${SEGMENT}){1,4}|records/(?:${SET_TYPES.join('|')})(?:/${SEGMENT}){1,8}|sources/${SEGMENT})\\.md$`);
 export function isRecordPath(path) {
   return typeof path === 'string' && RECORD_PATH.test(path) && !path.split('/').some((part) => /^\.+$/.test(part));
 }
@@ -287,13 +288,74 @@ export function isRecordPath(path) {
 // source/<name> (the router's path rule).
 export const pathOfId = (id) => (id.startsWith('source/') ? `sources/${id.slice('source/'.length)}.md` : `records/${id}.md`);
 
+// A record type a later release may add: a lower-case word that this kit
+// does not know, on an entry whose id starts with it.
+const LATER_TYPE = /^[a-z][a-z0-9-]{0,39}$/;
+const ofLaterType = (doc) => doc !== null && typeof doc === 'object' && !Array.isArray(doc) && typeof doc.type === 'string'
+  && LATER_TYPE.test(doc.type) && !ALL_TYPES.includes(doc.type) && typeof doc.id === 'string' && doc.id.startsWith(`${doc.type}/`);
+
+// Since kit 1.3.0, an entry of a record type this kit does not know is left
+// out instead of refusing the whole index, so a release that adds a type does
+// not break this kit (kit 1.2.0 refuses such an index). The postings of the
+// entries left out are dropped and the others renumbered; a term or line term
+// that named only such entries goes with them, and a successor that is one is
+// dropped. index.skipped then says how many entries of which types were left
+// out. Everything else is checked as before.
+function leaveOutLaterTypes(index) {
+  if (!Array.isArray(index.docs)) return index;
+  const skip = index.docs.map(ofLaterType);
+  if (!skip.some(Boolean)) return index;
+  const position = [];
+  let next = 0;
+  skip.forEach((left, n) => { position[n] = left ? -1 : next++; });
+  const leftOut = index.docs.filter((_, n) => skip[n]);
+  const leftIds = new Set(leftOut.map((doc) => doc.id));
+  const renumber = (list) => {
+    if (!Array.isArray(list)) return list;
+    const out = [];
+    for (const term of list) {
+      if (!Array.isArray(term) || !Array.isArray(term[1])) {
+        out.push(term);
+        continue;
+      }
+      const postings = term[1].flatMap((p) => {
+        if (!Array.isArray(p) || !Number.isSafeInteger(p[0]) || position[p[0]] === undefined) return [p];
+        return position[p[0]] < 0 ? [] : [[position[p[0]], ...p.slice(1)]];
+      });
+      if (postings.length || !term[1].length) out.push([term[0], postings, ...term.slice(2)]);
+    }
+    return out;
+  };
+  const docs = index.docs.filter((_, n) => !skip[n]).map((doc) => {
+    if (doc === null || typeof doc !== 'object' || !leftIds.has(doc.successor)) return doc;
+    const { successor: _, ...rest } = doc;
+    return rest;
+  });
+  return {
+    ...index,
+    docs,
+    terms: renumber(index.terms),
+    ...(index.lineTerms !== undefined ? { lineTerms: renumber(index.lineTerms) } : {}),
+    skipped: { count: leftOut.length, types: [...new Set(leftOut.map((doc) => doc.type))].sort() },
+  };
+}
+
+// The types left out of the indexes this process read (parseIndex), for the
+// note find and get add.
+const SKIPPED_TYPES = new Set();
+export const skippedNote = () => (SKIPPED_TYPES.size
+  ? `brain: note: the release holds records of types this kit (${KIT_VERSION}) does not read (${[...SKIPPED_TYPES].sort().join(', ')}); they were left out. kit/brain.mjs of that release reads them.\n`
+  : '');
+
 // Reads and checks a parsed index/search.json; throws a BrainError with a
-// fixed text when it is not one this kit can read.
-export function checkIndex(index) {
-  if (index === null || typeof index !== 'object' || Array.isArray(index)) throw new BrainError('index/search.json is not a JSON object');
-  if (index.format !== FORMAT) {
-    throw new BrainError(`index/search.json has format ${cutBytes(String(JSON.stringify(index.format)), 40)}; this kit (${KIT_VERSION}) reads format ${FORMAT}. A kit of the release's own version reads it: kit/brain.mjs of that release.`);
+// fixed text when it is not one this kit can read. Entries of a record type
+// this kit does not know are left out first (leaveOutLaterTypes).
+export function checkIndex(input) {
+  if (input === null || typeof input !== 'object' || Array.isArray(input)) throw new BrainError('index/search.json is not a JSON object');
+  if (input.format !== FORMAT) {
+    throw new BrainError(`index/search.json has format ${cutBytes(String(JSON.stringify(input.format)), 40)}; this kit (${KIT_VERSION}) reads format ${FORMAT}. A kit of the release's own version reads it: kit/brain.mjs of that release.`);
   }
+  const index = leaveOutLaterTypes(input);
   if (!Array.isArray(index.docs) || !Array.isArray(index.terms)) throw new BrainError('index/search.json has no docs or terms list');
   const ids = new Set();
   index.docs.forEach((doc, n) => {
@@ -1361,7 +1423,9 @@ function parseIndex(bytes) {
     if (error instanceof BrainError) throw error;
     throw new BrainError('index/search.json is not valid JSON');
   }
-  return checkIndex(value);
+  const index = checkIndex(value);
+  for (const type of index.skipped?.types ?? []) SKIPPED_TYPES.add(type);
+  return index;
 }
 
 // The index bytes against --pin, when one is given.
@@ -1835,7 +1899,7 @@ export async function main(argv, { fetch: fetchImpl = globalThis.fetch } = {}) {
       const question = rest.join(' ').trim();
       if (!question) return { code: EXIT.usage, out: '', err: `brain: find needs a question\n${USAGE}\n` };
       const answer = await find(question, { type: values.type ?? null, ...place });
-      return { code: answer.found ? EXIT.answer : EXIT.notFound, out: `${answer.text}\n`, err: '' };
+      return { code: answer.found ? EXIT.answer : EXIT.notFound, out: `${answer.text}\n`, err: skippedNote() };
     }
     if (command === 'get') {
       if (values.type !== undefined) return { code: EXIT.usage, out: '', err: 'brain: --type belongs to find\n' };
@@ -1850,7 +1914,7 @@ export async function main(argv, { fetch: fetchImpl = globalThis.fetch } = {}) {
         verify: values.verify ?? false,
         ...place,
       });
-      return { code: answer.found ? EXIT.answer : EXIT.notFound, out: `${answer.text}\n`, err: '' };
+      return { code: answer.found ? EXIT.answer : EXIT.notFound, out: `${answer.text}\n`, err: skippedNote() };
     }
     return { code: EXIT.usage, out: '', err: `brain: unknown command ${cutBytes(oneLine(command), 40)}\n${USAGE}\n` };
   } catch (error) {

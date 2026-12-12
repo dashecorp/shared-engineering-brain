@@ -91,6 +91,7 @@
 - [GPT-6 Sol](records/model/openai/gpt-6-sol.md) — current
 - [GPT-6.1 Sol](records/model/openai/gpt-6.1-sol.md) — current
 - [GPT-6.1 Terra](records/model/openai/gpt-6.1-terra.md) — current
+- [ChatGPT Business](records/plan/openai/chatgpt-business.md) — current
 - [Anthropic](records/provider/anthropic.md) — current
 - [DeepSeek](records/provider/deepseek.md) — current
 - [Google (Gemini Developer API)](records/provider/google.md) — current

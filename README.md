@@ -1,6 +1,6 @@
 # Shared Engineering Brain
 
-A public record set about the models, compute, tools, programs and providers that engineering teams use: what each one is, what it costs, where it is going, and how a tool version was reviewed. Every record names its sources and the day it was observed. The site is at https://brains.dashecorp.com/engineering/.
+A public record set about the models, compute, tools, programs, subscription plans and providers that engineering teams use: what each one is, what it costs, where it is going, and how a tool version was reviewed. Every record names its sources and the day it was observed. The site is at https://brains.dashecorp.com/engineering/.
 
 ## What is here
 

@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "plan.schema.json",
+  "title": "Plan record, schema 1",
+  "description": "The public terms of a provider's subscription plan, such as a team or business plan priced per user: prices, seats, who may sign in, the sharing and device rules, how usage limits work, the tools it includes and the controls it gives admins. It quotes and summarises the terms and gives no legal opinion. Nothing about any customer's own accounts, seats or usage is ever in a public record.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "type", "title", "summary", "aliases", "status", "observed_on", "sources", "links", "unknowns", "schema",
+    "provider", "name", "audience", "prices", "seats", "sign_in", "sharing", "devices", "concurrent_sessions",
+    "usage_limits", "included_tools", "admin_controls", "terms_url", "lifecycle"
+  ],
+  "properties": {
+    "review": { "$ref": "review.schema.json" },
+    "provenance": { "$ref": "provenance.schema.json" },
+    "id": { "$ref": "envelope.schema.json#/$defs/id", "pattern": "^plan/" },
+    "type": { "const": "plan" },
+    "title": { "$ref": "envelope.schema.json#/$defs/title" },
+    "summary": { "$ref": "envelope.schema.json#/$defs/summary" },
+    "aliases": { "$ref": "envelope.schema.json#/$defs/aliases" },
+    "status": { "$ref": "envelope.schema.json#/$defs/status" },
+    "observed_on": { "$ref": "envelope.schema.json#/$defs/observed_on" },
+    "sources": { "$ref": "envelope.schema.json#/$defs/sources", "minItems": 1 },
+    "links": { "$ref": "envelope.schema.json#/$defs/links" },
+    "successor": { "$ref": "envelope.schema.json#/$defs/successor" },
+    "supersedes": { "$ref": "envelope.schema.json#/$defs/supersedes" },
+    "unknowns": { "$ref": "envelope.schema.json#/$defs/unknowns" },
+    "schema": { "$ref": "envelope.schema.json#/$defs/schema" },
+    "provider": { "$ref": "envelope.schema.json#/$defs/provider_id" },
+    "name": { "description": "The plan's own name, as the provider writes it.", "type": "string", "minLength": 1, "maxLength": 80 },
+    "audience": {
+      "description": "Which family of terms applies to the plan.",
+      "enum": ["personal", "business", "enterprise", "education"]
+    },
+    "prices": { "type": "array", "maxItems": 10, "items": { "$ref": "#/$defs/price" } },
+    "seats": { "$ref": "#/$defs/seats" },
+    "sign_in": { "description": "Who may sign in to a seat.", "$ref": "envelope.schema.json#/$defs/text", "maxLength": 200 },
+    "sharing": { "description": "The account sharing rule.", "$ref": "envelope.schema.json#/$defs/text", "maxLength": 200 },
+    "devices": { "description": "The device rule or limit.", "$ref": "envelope.schema.json#/$defs/text_or_null", "maxLength": 200 },
+    "concurrent_sessions": { "description": "A published cap on sessions at the same time.", "$ref": "envelope.schema.json#/$defs/text_or_null" },
+    "usage_limits": { "$ref": "#/$defs/usage_limits" },
+    "included_tools": { "type": "array", "maxItems": 10, "items": { "$ref": "#/$defs/included_tool" } },
+    "admin_controls": {
+      "description": "Controls the terms or the provider's documentation give the plan's admins.",
+      "type": "array",
+      "maxItems": 10,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 120 }
+    },
+    "terms_url": { "description": "The governing terms.", "$ref": "envelope.schema.json#/$defs/https_url" },
+    "lifecycle": { "description": "About the plan, not the record.", "enum": ["available", "closed-to-new", "retired"] }
+  },
+  "$defs": {
+    "price": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["amount", "currency", "per", "billed", "condition"],
+      "properties": {
+        "amount": { "$ref": "envelope.schema.json#/$defs/decimal" },
+        "currency": { "description": "An ISO 4217 code; null when the page shows only a symbol such as $ and no code.", "type": ["string", "null"], "pattern": "^[A-Z]{3}$" },
+        "per": { "description": "The unit of the amount.", "enum": ["user-month", "user-year", "account-month", "account-year"] },
+        "billed": { "description": "How it is billed.", "enum": ["monthly", "annually", null] },
+        "condition": { "description": "What selects this price; null when it always applies.", "$ref": "envelope.schema.json#/$defs/text_or_null", "x-null-means": "the price line always applies" }
+      }
+    },
+    "seats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min", "max", "types"],
+      "properties": {
+        "min": { "description": "The least number of seats.", "type": ["integer", "null"], "minimum": 1 },
+        "max": { "description": "The greatest number of seats.", "type": ["integer", "null"], "minimum": 1, "x-null-means": "no published maximum" },
+        "types": {
+          "description": "The seat types, by their short names.",
+          "type": ["array", "null"],
+          "maxItems": 10,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1, "maxLength": 40 }
+        }
+      }
+    },
+    "usage_limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["model", "pooled_with", "extra"],
+      "properties": {
+        "model": { "description": "How the allowance works.", "$ref": "envelope.schema.json#/$defs/text", "maxLength": 200 },
+        "pooled_with": {
+          "description": "The products that draw from the same allowance.",
+          "type": "array",
+          "maxItems": 10,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1, "maxLength": 80 }
+        },
+        "extra": { "description": "How more usage is bought.", "$ref": "envelope.schema.json#/$defs/text_or_null" }
+      }
+    },
+    "included_tool": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "condition"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "condition": { "description": "What the tool depends on; null when it is always included.", "$ref": "envelope.schema.json#/$defs/text_or_null", "x-null-means": "the tool is always included" }
+      }
+    }
+  }
+}

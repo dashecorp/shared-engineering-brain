@@ -1,6 +1,6 @@
 # Map of the Shared Engineering Brain
 
-One line per record, 132 in all: its file, its title and its status, with the lifecycle of a record that has one. A superseded record names the file of the record that supersedes it. The current record holds what is true now; a superseded one holds what was true before. Paths are relative to the root of the release. pipeline/compile.mjs builds this page from the records with every release; MAP.md is the map of the Brain Standard.
+One line per record, 141 in all: its file, its title and its status, with the lifecycle of a record that has one. A superseded record names the file of the record that supersedes it. The current record holds what is true now; a superseded one holds what was true before. Paths are relative to the root of the release. pipeline/compile.mjs builds this page from the records with every release; MAP.md is the map of the Brain Standard.
 
 ## model (49)
 
@@ -115,6 +115,10 @@ One line per record, 132 in all: its file, its title and its status, with the li
 - records/tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2.md · Eclipse Temurin JDK 25.0.5.1+2 tarball, Linux aarch64 · current, active
 - records/tool/tarball/temurin-jdk-linux-x64/25.0.5.1_2.md · Eclipse Temurin JDK 25.0.5.1+2 tarball, Linux x64 · current, active
 
+## plan (1)
+
+- records/plan/openai/chatgpt-business.md · ChatGPT Business · current, available
+
 ## provider (5)
 
 - records/provider/anthropic.md · Anthropic · current
@@ -123,12 +127,14 @@ One line per record, 132 in all: its file, its title and its status, with the li
 - records/provider/openai.md · OpenAI · current
 - records/provider/runpod.md · Runpod · current
 
-## source (23)
+## source (31)
 
 - sources/anthropic-deprecations.md · Anthropic model deprecations · current
 - sources/anthropic-models.md · Anthropic models overview and model pages · current
 - sources/anthropic-pricing.md · Anthropic pricing page (Claude API) · current
 - sources/anthropic-rate-limits.md · Anthropic API rate limits · current
+- sources/chatgpt-learn-auth.md · Codex authentication page · current
+- sources/chatgpt-learn-pricing.md · ChatGPT and Codex pricing page · current
 - sources/deepseek-chat-api.md · DeepSeek chat completion API reference · current
 - sources/deepseek-pricing.md · DeepSeek models and pricing · current
 - sources/deepseek-rate-limit.md · DeepSeek rate limit and isolation · current
@@ -138,7 +144,13 @@ One line per record, 132 in all: its file, its title and its status, with the li
 - sources/google-gemini-pricing.md · Gemini Developer API pricing · current
 - sources/google-gemini-rate-limits.md · Gemini API rate limits · current
 - sources/models-dev.md · Models.dev model catalog · current
+- sources/openai-business-terms.md · OpenAI Services Agreement (business terms) · current
 - sources/openai-deprecations.md · OpenAI deprecations · current
+- sources/openai-help-account-sharing.md · OpenAI Account Sharing Policy (help article) · current
+- sources/openai-help-account-switching.md · Using multiple ChatGPT accounts (help article) · current
+- sources/openai-help-codex-usage-pool.md · Using Codex with your ChatGPT plan (help article) · current
+- sources/openai-help-device-limits.md · Card and device limits in ChatGPT (help article) · current
+- sources/openai-help-legacy-codex-seats.md · Managing legacy Codex seats in ChatGPT Business (help article) · current
 - sources/openai-models.md · OpenAI models catalog and model pages · current
 - sources/openai-pricing.md · OpenAI API pricing page · current
 - sources/openai-rate-limits.md · OpenAI rate limits guide · current
