@@ -134,12 +134,13 @@
         "public/records/model/google/gemini-4-carbon.md"
       ]
     },
-    "bundles/models/openai.md": {
-      "title": "Bundle: models, provider openai",
+    "bundles/models/openai/1.md": {
+      "title": "Bundle: models, provider openai, part 1 of 2",
       "kind": "reference",
       "status": "current",
       "owner": "shared-engineering-brain",
       "describes": [
+        "public/records/model/openai/gpt-4o-mini-tts.md",
         "public/records/model/openai/gpt-5.2-pro.md",
         "public/records/model/openai/gpt-5.2.md",
         "public/records/model/openai/gpt-5.4-mini.md",
@@ -153,7 +154,15 @@
         "public/records/model/openai/gpt-6-astra.md",
         "public/records/model/openai/gpt-6-luna.md",
         "public/records/model/openai/gpt-6-sol.md",
-        "public/records/model/openai/gpt-6.1-sol.md",
+        "public/records/model/openai/gpt-6.1-sol.md"
+      ]
+    },
+    "bundles/models/openai/2.md": {
+      "title": "Bundle: models, provider openai, part 2 of 2",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
         "public/records/model/openai/gpt-6.1-terra.md"
       ]
     },
@@ -267,11 +276,18 @@
       "status": "current",
       "owner": "shared-engineering-brain",
       "describes": [
+        "public/sources/public-review-axe-core-4-14-1.md",
         "public/sources/public-review-biome-2-6-9.md",
         "public/sources/public-review-dotnet-sdk-10-0-404.md",
         "public/sources/public-review-java-toolchain.md",
         "public/sources/public-review-junit-sqlite-jdbc.md",
-        "public/sources/public-review-nuget-mstest-sqlite.md"
+        "public/sources/public-review-kokoro-onnx-0-4-7.md",
+        "public/sources/public-review-mermaid-12-3-0.md",
+        "public/sources/public-review-nuget-mstest-sqlite.md",
+        "public/sources/public-review-quartz-5-1-0.md",
+        "public/sources/public-review-typescript-addendum-v6.md",
+        "public/sources/public-review-typescript.md",
+        "public/sources/public-review-xterm-node-pty.md"
       ]
     },
     "bundles/sources/r.md": {
@@ -283,21 +299,73 @@
         "public/sources/runpod-pricing.md"
       ]
     },
-    "bundles/tools.md": {
-      "title": "Bundle: tools",
+    "bundles/tools/github.md": {
+      "title": "Bundle: tools, ecosystem github",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/tool/github/quartz/5.1.0.md"
+      ]
+    },
+    "bundles/tools/maven.md": {
+      "title": "Bundle: tools, ecosystem maven",
       "kind": "reference",
       "status": "current",
       "owner": "shared-engineering-brain",
       "describes": [
         "public/records/tool/maven/org.junit.platform/junit-platform-console-standalone/6.1.3.md",
-        "public/records/tool/maven/org.xerial/sqlite-jdbc/3.54.1.0.md",
+        "public/records/tool/maven/org.xerial/sqlite-jdbc/3.54.1.0.md"
+      ]
+    },
+    "bundles/tools/npm.md": {
+      "title": "Bundle: tools, ecosystem npm",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/tool/npm/axe-core/4.14.1.md",
         "public/records/tool/npm/biomejs/biome/2.6.9.md",
         "public/records/tool/npm/biomejs/cli-linux-arm64/2.6.9.md",
         "public/records/tool/npm/biomejs/cli-linux-x64/2.6.9.md",
+        "public/records/tool/npm/mermaid-js/mermaid-cli/12.2.0.md",
+        "public/records/tool/npm/mermaid/12.3.0.md",
+        "public/records/tool/npm/node-pty/1.1.0.md",
+        "public/records/tool/npm/puppeteer/25.19.0.md",
+        "public/records/tool/npm/typescript/6.0.3.md",
+        "public/records/tool/npm/xterm/addon-fit/0.11.0.md",
+        "public/records/tool/npm/xterm/xterm/6.0.0.md"
+      ]
+    },
+    "bundles/tools/nuget.md": {
+      "title": "Bundle: tools, ecosystem nuget",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
         "public/records/tool/nuget/microsoft.data.sqlite/10.0.15.md",
         "public/records/tool/nuget/mstest.testadapter/4.5.3.md",
         "public/records/tool/nuget/mstest.testframework/4.5.3.md",
-        "public/records/tool/nuget/sqlitepclraw.bundle_e_sqlite3/2.1.14.md",
+        "public/records/tool/nuget/sqlitepclraw.bundle_e_sqlite3/2.1.14.md"
+      ]
+    },
+    "bundles/tools/pypi.md": {
+      "title": "Bundle: tools, ecosystem pypi",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/tool/pypi/espeakng-loader/0.2.4.md",
+        "public/records/tool/pypi/kokoro-onnx/0.4.7.md",
+        "public/records/tool/pypi/phonemizer-fork/3.3.1.md"
+      ]
+    },
+    "bundles/tools/tarball.md": {
+      "title": "Bundle: tools, ecosystem tarball",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
         "public/records/tool/tarball/dotnet-sdk-linux-arm64/10.0.404.md",
         "public/records/tool/tarball/dotnet-sdk-linux-x64/10.0.404.md",
         "public/records/tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2.md",
@@ -526,6 +594,7 @@
         "public/records/model/google/gemini-3.8-flash.md",
         "public/records/model/google/gemini-4-argon.md",
         "public/records/model/google/gemini-4-carbon.md",
+        "public/records/model/openai/gpt-4o-mini-tts.md",
         "public/records/model/openai/gpt-5.2-pro.md",
         "public/records/model/openai/gpt-5.2.md",
         "public/records/model/openai/gpt-5.4-mini.md",
@@ -547,15 +616,27 @@
         "public/records/provider/google.md",
         "public/records/provider/openai.md",
         "public/records/provider/runpod.md",
+        "public/records/tool/github/quartz/5.1.0.md",
         "public/records/tool/maven/org.junit.platform/junit-platform-console-standalone/6.1.3.md",
         "public/records/tool/maven/org.xerial/sqlite-jdbc/3.54.1.0.md",
+        "public/records/tool/npm/axe-core/4.14.1.md",
         "public/records/tool/npm/biomejs/biome/2.6.9.md",
         "public/records/tool/npm/biomejs/cli-linux-arm64/2.6.9.md",
         "public/records/tool/npm/biomejs/cli-linux-x64/2.6.9.md",
+        "public/records/tool/npm/mermaid-js/mermaid-cli/12.2.0.md",
+        "public/records/tool/npm/mermaid/12.3.0.md",
+        "public/records/tool/npm/node-pty/1.1.0.md",
+        "public/records/tool/npm/puppeteer/25.19.0.md",
+        "public/records/tool/npm/typescript/6.0.3.md",
+        "public/records/tool/npm/xterm/addon-fit/0.11.0.md",
+        "public/records/tool/npm/xterm/xterm/6.0.0.md",
         "public/records/tool/nuget/microsoft.data.sqlite/10.0.15.md",
         "public/records/tool/nuget/mstest.testadapter/4.5.3.md",
         "public/records/tool/nuget/mstest.testframework/4.5.3.md",
         "public/records/tool/nuget/sqlitepclraw.bundle_e_sqlite3/2.1.14.md",
+        "public/records/tool/pypi/espeakng-loader/0.2.4.md",
+        "public/records/tool/pypi/kokoro-onnx/0.4.7.md",
+        "public/records/tool/pypi/phonemizer-fork/3.3.1.md",
         "public/records/tool/tarball/dotnet-sdk-linux-arm64/10.0.404.md",
         "public/records/tool/tarball/dotnet-sdk-linux-x64/10.0.404.md",
         "public/records/tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2.md",
@@ -585,11 +666,18 @@
         "public/sources/openai-models.md",
         "public/sources/openai-pricing.md",
         "public/sources/openai-rate-limits.md",
+        "public/sources/public-review-axe-core-4-14-1.md",
         "public/sources/public-review-biome-2-6-9.md",
         "public/sources/public-review-dotnet-sdk-10-0-404.md",
         "public/sources/public-review-java-toolchain.md",
         "public/sources/public-review-junit-sqlite-jdbc.md",
+        "public/sources/public-review-kokoro-onnx-0-4-7.md",
+        "public/sources/public-review-mermaid-12-3-0.md",
         "public/sources/public-review-nuget-mstest-sqlite.md",
+        "public/sources/public-review-quartz-5-1-0.md",
+        "public/sources/public-review-typescript-addendum-v6.md",
+        "public/sources/public-review-typescript.md",
+        "public/sources/public-review-xterm-node-pty.md",
         "public/sources/runpod-pricing.md"
       ]
     },
@@ -633,6 +721,7 @@
         "public/records/model/google/gemini-3.8-flash.md",
         "public/records/model/google/gemini-4-argon.md",
         "public/records/model/google/gemini-4-carbon.md",
+        "public/records/model/openai/gpt-4o-mini-tts.md",
         "public/records/model/openai/gpt-5.2-pro.md",
         "public/records/model/openai/gpt-5.2.md",
         "public/records/model/openai/gpt-5.4-mini.md",
@@ -714,6 +803,7 @@
       "status": "current",
       "owner": "shared-engineering-brain",
       "describes": [
+        "public/records/model/openai/gpt-4o-mini-tts.md",
         "public/records/model/openai/gpt-5.2-pro.md",
         "public/records/model/openai/gpt-5.2.md",
         "public/records/model/openai/gpt-5.4-mini.md",
@@ -793,11 +883,18 @@
         "public/sources/openai-models.md",
         "public/sources/openai-pricing.md",
         "public/sources/openai-rate-limits.md",
+        "public/sources/public-review-axe-core-4-14-1.md",
         "public/sources/public-review-biome-2-6-9.md",
         "public/sources/public-review-dotnet-sdk-10-0-404.md",
         "public/sources/public-review-java-toolchain.md",
         "public/sources/public-review-junit-sqlite-jdbc.md",
+        "public/sources/public-review-kokoro-onnx-0-4-7.md",
+        "public/sources/public-review-mermaid-12-3-0.md",
         "public/sources/public-review-nuget-mstest-sqlite.md",
+        "public/sources/public-review-quartz-5-1-0.md",
+        "public/sources/public-review-typescript-addendum-v6.md",
+        "public/sources/public-review-typescript.md",
+        "public/sources/public-review-xterm-node-pty.md",
         "public/sources/runpod-pricing.md"
       ]
     },
@@ -880,11 +977,18 @@
       "status": "current",
       "owner": "shared-engineering-brain",
       "describes": [
+        "public/sources/public-review-axe-core-4-14-1.md",
         "public/sources/public-review-biome-2-6-9.md",
         "public/sources/public-review-dotnet-sdk-10-0-404.md",
         "public/sources/public-review-java-toolchain.md",
         "public/sources/public-review-junit-sqlite-jdbc.md",
-        "public/sources/public-review-nuget-mstest-sqlite.md"
+        "public/sources/public-review-kokoro-onnx-0-4-7.md",
+        "public/sources/public-review-mermaid-12-3-0.md",
+        "public/sources/public-review-nuget-mstest-sqlite.md",
+        "public/sources/public-review-quartz-5-1-0.md",
+        "public/sources/public-review-typescript-addendum-v6.md",
+        "public/sources/public-review-typescript.md",
+        "public/sources/public-review-xterm-node-pty.md"
       ]
     },
     "topics/sources/r.md": {
@@ -902,15 +1006,100 @@
       "status": "current",
       "owner": "shared-engineering-brain",
       "describes": [
+        "public/records/tool/github/quartz/5.1.0.md",
         "public/records/tool/maven/org.junit.platform/junit-platform-console-standalone/6.1.3.md",
         "public/records/tool/maven/org.xerial/sqlite-jdbc/3.54.1.0.md",
+        "public/records/tool/npm/axe-core/4.14.1.md",
         "public/records/tool/npm/biomejs/biome/2.6.9.md",
         "public/records/tool/npm/biomejs/cli-linux-arm64/2.6.9.md",
         "public/records/tool/npm/biomejs/cli-linux-x64/2.6.9.md",
+        "public/records/tool/npm/mermaid-js/mermaid-cli/12.2.0.md",
+        "public/records/tool/npm/mermaid/12.3.0.md",
+        "public/records/tool/npm/node-pty/1.1.0.md",
+        "public/records/tool/npm/puppeteer/25.19.0.md",
+        "public/records/tool/npm/typescript/6.0.3.md",
+        "public/records/tool/npm/xterm/addon-fit/0.11.0.md",
+        "public/records/tool/npm/xterm/xterm/6.0.0.md",
         "public/records/tool/nuget/microsoft.data.sqlite/10.0.15.md",
         "public/records/tool/nuget/mstest.testadapter/4.5.3.md",
         "public/records/tool/nuget/mstest.testframework/4.5.3.md",
         "public/records/tool/nuget/sqlitepclraw.bundle_e_sqlite3/2.1.14.md",
+        "public/records/tool/pypi/espeakng-loader/0.2.4.md",
+        "public/records/tool/pypi/kokoro-onnx/0.4.7.md",
+        "public/records/tool/pypi/phonemizer-fork/3.3.1.md",
+        "public/records/tool/tarball/dotnet-sdk-linux-arm64/10.0.404.md",
+        "public/records/tool/tarball/dotnet-sdk-linux-x64/10.0.404.md",
+        "public/records/tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2.md",
+        "public/records/tool/tarball/temurin-jdk-linux-x64/25.0.5.1_2.md"
+      ]
+    },
+    "topics/tools/github.md": {
+      "title": "tools: github",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/tool/github/quartz/5.1.0.md"
+      ]
+    },
+    "topics/tools/maven.md": {
+      "title": "tools: maven",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/tool/maven/org.junit.platform/junit-platform-console-standalone/6.1.3.md",
+        "public/records/tool/maven/org.xerial/sqlite-jdbc/3.54.1.0.md"
+      ]
+    },
+    "topics/tools/npm.md": {
+      "title": "tools: npm",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/tool/npm/axe-core/4.14.1.md",
+        "public/records/tool/npm/biomejs/biome/2.6.9.md",
+        "public/records/tool/npm/biomejs/cli-linux-arm64/2.6.9.md",
+        "public/records/tool/npm/biomejs/cli-linux-x64/2.6.9.md",
+        "public/records/tool/npm/mermaid-js/mermaid-cli/12.2.0.md",
+        "public/records/tool/npm/mermaid/12.3.0.md",
+        "public/records/tool/npm/node-pty/1.1.0.md",
+        "public/records/tool/npm/puppeteer/25.19.0.md",
+        "public/records/tool/npm/typescript/6.0.3.md",
+        "public/records/tool/npm/xterm/addon-fit/0.11.0.md",
+        "public/records/tool/npm/xterm/xterm/6.0.0.md"
+      ]
+    },
+    "topics/tools/nuget.md": {
+      "title": "tools: nuget",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/tool/nuget/microsoft.data.sqlite/10.0.15.md",
+        "public/records/tool/nuget/mstest.testadapter/4.5.3.md",
+        "public/records/tool/nuget/mstest.testframework/4.5.3.md",
+        "public/records/tool/nuget/sqlitepclraw.bundle_e_sqlite3/2.1.14.md"
+      ]
+    },
+    "topics/tools/pypi.md": {
+      "title": "tools: pypi",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/tool/pypi/espeakng-loader/0.2.4.md",
+        "public/records/tool/pypi/kokoro-onnx/0.4.7.md",
+        "public/records/tool/pypi/phonemizer-fork/3.3.1.md"
+      ]
+    },
+    "topics/tools/tarball.md": {
+      "title": "tools: tarball",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
         "public/records/tool/tarball/dotnet-sdk-linux-arm64/10.0.404.md",
         "public/records/tool/tarball/dotnet-sdk-linux-x64/10.0.404.md",
         "public/records/tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2.md",

@@ -23,9 +23,9 @@ watch_for: "The address platform.openai.com/docs/pricing redirects here. The mar
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-11-11"
+  date: "2026-12-16"
 provenance:
-  - change: "2026-11-11"
+  - change: "2026-12-16"
     written:
       by: writing-agent
       model: "claude-opus-5-5"
@@ -54,6 +54,8 @@ Recipe, as run on 2026-11-11:
 3. The Batch table gives batch_input and batch_output of the same two lines.
 4. The Flex, Fast and Ultrafast tables give one line per context range, without batch fields.
 5. The 12-hour write is kept in the record body.
+
+Run again on 2026-12-15 for model/openai/gpt-4o-mini-tts, with curl 8.7.1 and its default user agent: the Speech and transcription table, under the Multimodal models section, whose prices are per 1M tokens unless a row notes another unit. The Text row of a model gives input and its Audio row output. The Estimated cost column, a dash for that model, has no field.
 
 Snapshot, byte for byte: the characters `==>`, one space, the URL `https://developers.openai.com/api/docs/pricing.md`, one LF, then the page text decoded as UTF-8 with a leading BOM dropped, with CRLF and then any lone CR replaced by LF, put in Unicode NFC, with trailing whitespace (what Python str.rstrip removes) cut from every line, with blank lines before the first and after the last non-blank line dropped and every run of blank lines cut to one, and ending in one LF. The SHA-256 of these UTF-8 bytes is the snapshot_sha256 that fact records cite.
 

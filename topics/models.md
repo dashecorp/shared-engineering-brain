@@ -5,4 +5,4 @@ The current records of type model do not fit one page, so they are split by prov
 topics/models/anthropic.md | anthropic | 21
 topics/models/deepseek.md | deepseek | 2
 topics/models/google.md | google | 11
-topics/models/openai.md | openai | 15
+topics/models/openai.md | openai | 16

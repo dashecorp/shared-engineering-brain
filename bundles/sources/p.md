@@ -1,6 +1,62 @@
 # Bundle: sources, first letter of the name p
 
-Whole records of type source in id order, 5 records from source/public-review-biome-2-6-9 to source/public-review-nuget-mstest-sqlite. Each record follows a heading that names its id, as its file reads in this release; a relative link in a record is relative to that file.
+Whole records of type source in id order, 12 records from source/public-review-axe-core-4-14-1 to source/public-review-xterm-node-pty. Each record follows a heading that names its id, as its file reads in this release; a relative link in a record is relative to that file.
+
+## source/public-review-axe-core-4-14-1
+
+---
+id: source/public-review-axe-core-4-14-1
+type: source
+title: "Public review copy: axe-core 4.14.1"
+summary: "A stripped public copy, kept in this brain, of a private review of the npm package axe-core 4.14.1 as a dev and test dependency."
+aliases: ["axe-core review", "axe-core 4.14.1 review"]
+status: current
+observed_on: 2026-12-16
+sources: []
+links: []
+unknowns: [fetch.machine_readable]
+schema: 1
+url: https://github.com/dashecorp/shared-engineering-brain/blob/main/reviews/axe-core-4-14-1.md
+domains: [github.com]
+feeds: [tool]
+fetch:
+  method: plain
+  machine_readable: null
+extract: "The file is a stripped public copy of a private security review, written by the reviewer and kept in this brain at reviews/axe-core-4-14-1.md. The verdicts, the pins, the findings and the conditions are read from it."
+verify: "The copy ships in each release next to the records that cite it, and the SHA-256 of its bytes as they are is the snapshot_sha256 those records state; brain-check compares the two on every change. The private original is not public, so no second public source is used for the verdicts."
+cadence: weekly
+watch_for: "The address is the copy's place in the public mirror, which answers only once the mirror is public; until then the copy is read from the release. The address names main, so the bytes are pinned by the snapshot_sha256 of the records, not by the address."
+review:
+  state: agent-reviewed
+  by: review-agent
+  date: "2026-12-16"
+provenance:
+  - change: "2026-12-16"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
+---
+
+Recipe, as run on 2026-12-16:
+
+1. The copy is the file `reviews/axe-core-4-14-1.md` of this brain's release (`public/reviews/` in the source). Once the mirror is public, the raw view of the address (the same path with `raw` in place of `blob`) returns the same bytes over plain HTTPS.
+2. The private review it was stripped from is dated 2026-12-01 and stays with its owner.
+
+Snapshot, byte for byte: the file exactly as it stands, with no normalisation. Its SHA-256 is the snapshot_sha256 that tool records cite.
 
 ## source/public-review-biome-2-6-9
 
@@ -298,6 +354,118 @@ Recipe, as run on 2026-11-28:
 
 Snapshot, byte for byte: the file exactly as served, with no normalisation. Its SHA-256 is the snapshot_sha256 that tool records cite.
 
+## source/public-review-kokoro-onnx-0-4-7
+
+---
+id: source/public-review-kokoro-onnx-0-4-7
+type: source
+title: "Public review copy: kokoro-onnx 0.4.7"
+summary: "A stripped public copy, kept in this brain, of a private review of the PyPI packages kokoro-onnx 0.4.7, espeakng-loader 0.2.4 and phonemizer-fork 3.3.1 and the Kokoro v1.0 model files."
+aliases: ["kokoro-onnx review", "kokoro review"]
+status: current
+observed_on: 2026-12-16
+sources: []
+links: []
+unknowns: [fetch.machine_readable]
+schema: 1
+url: https://github.com/dashecorp/shared-engineering-brain/blob/main/reviews/kokoro-onnx-0-4-7.md
+domains: [github.com]
+feeds: [tool]
+fetch:
+  method: plain
+  machine_readable: null
+extract: "The file is a stripped public copy of a private security review, written by the reviewer and kept in this brain at reviews/kokoro-onnx-0-4-7.md. The verdicts, the pins, the findings and the conditions are read from it."
+verify: "The copy ships in each release next to the records that cite it, and the SHA-256 of its bytes as they are is the snapshot_sha256 those records state; brain-check compares the two on every change. The private original is not public, so no second public source is used for the verdicts."
+cadence: weekly
+watch_for: "The address is the copy's place in the public mirror, which answers only once the mirror is public; until then the copy is read from the release. The address names main, so the bytes are pinned by the snapshot_sha256 of the records, not by the address."
+review:
+  state: agent-reviewed
+  by: review-agent
+  date: "2026-12-16"
+provenance:
+  - change: "2026-12-16"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
+---
+
+Recipe, as run on 2026-12-16:
+
+1. The copy is the file `reviews/kokoro-onnx-0-4-7.md` of this brain's release (`public/reviews/` in the source). Once the mirror is public, the raw view of the address (the same path with `raw` in place of `blob`) returns the same bytes over plain HTTPS.
+2. The private review it was stripped from is dated 2026-11-16 and stays with its owner.
+
+Snapshot, byte for byte: the file exactly as it stands, with no normalisation. Its SHA-256 is the snapshot_sha256 that tool records cite.
+
+## source/public-review-mermaid-12-3-0
+
+---
+id: source/public-review-mermaid-12-3-0
+type: source
+title: "Public review copy: Mermaid 12.3.0 for static sites"
+summary: "A stripped public copy, kept in this brain, of a private review of mermaid 12.3.0, @mermaid-js/mermaid-cli 12.2.0 and puppeteer 25.19.0 for build-time diagrams."
+aliases: ["mermaid review", "mermaid 12.3.0 review"]
+status: current
+observed_on: 2026-12-16
+sources: []
+links: []
+unknowns: [fetch.machine_readable]
+schema: 1
+url: https://github.com/dashecorp/shared-engineering-brain/blob/main/reviews/mermaid-12-3-0.md
+domains: [github.com]
+feeds: [tool]
+fetch:
+  method: plain
+  machine_readable: null
+extract: "The file is a stripped public copy of a private security review, written by the reviewer and kept in this brain at reviews/mermaid-12-3-0.md. The verdicts, the pins, the findings and the conditions are read from it."
+verify: "The copy ships in each release next to the records that cite it, and the SHA-256 of its bytes as they are is the snapshot_sha256 those records state; brain-check compares the two on every change. The private original is not public, so no second public source is used for the verdicts."
+cadence: weekly
+watch_for: "The address is the copy's place in the public mirror, which answers only once the mirror is public; until then the copy is read from the release. The address names main, so the bytes are pinned by the snapshot_sha256 of the records, not by the address."
+review:
+  state: agent-reviewed
+  by: review-agent
+  date: "2026-12-16"
+provenance:
+  - change: "2026-12-16"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
+---
+
+Recipe, as run on 2026-12-16:
+
+1. The copy is the file `reviews/mermaid-12-3-0.md` of this brain's release (`public/reviews/` in the source). Once the mirror is public, the raw view of the address (the same path with `raw` in place of `blob`) returns the same bytes over plain HTTPS.
+2. The private review it was stripped from is dated 2026-12-10 and stays with its owner.
+
+Snapshot, byte for byte: the file exactly as it stands, with no normalisation. Its SHA-256 is the snapshot_sha256 that tool records cite.
+
 ## source/public-review-nuget-mstest-sqlite
 
 ---
@@ -371,3 +539,227 @@ Recipe, as run on 2026-11-28:
 2. The commit named in the address is 04678a9116854ec86dbd38e4ac580d8f19e42969.
 
 Snapshot, byte for byte: the file exactly as served, with no normalisation. Its SHA-256 is the snapshot_sha256 that tool records cite.
+
+## source/public-review-quartz-5-1-0
+
+---
+id: source/public-review-quartz-5-1-0
+type: source
+title: "Public review copy: Quartz 5.1.0 for a public site built in CI"
+summary: "A stripped public copy, kept in this brain, of a private review of Quartz 5.1.0, its lockfile and plugins, and the patched graph plugin with vendored d3 and pixi.js."
+aliases: ["quartz review", "quartz 5.1.0 review"]
+status: current
+observed_on: 2026-12-16
+sources: []
+links: []
+unknowns: [fetch.machine_readable]
+schema: 1
+url: https://github.com/dashecorp/shared-engineering-brain/blob/main/reviews/quartz-5-1-0.md
+domains: [github.com]
+feeds: [tool]
+fetch:
+  method: plain
+  machine_readable: null
+extract: "The file is a stripped public copy of a private security review, written by the reviewer and kept in this brain at reviews/quartz-5-1-0.md. The verdicts, the pins, the findings and the conditions are read from it."
+verify: "The copy ships in each release next to the records that cite it, and the SHA-256 of its bytes as they are is the snapshot_sha256 those records state; brain-check compares the two on every change. The private original is not public, so no second public source is used for the verdicts."
+cadence: weekly
+watch_for: "The address is the copy's place in the public mirror, which answers only once the mirror is public; until then the copy is read from the release. The address names main, so the bytes are pinned by the snapshot_sha256 of the records, not by the address."
+review:
+  state: agent-reviewed
+  by: review-agent
+  date: "2026-12-16"
+provenance:
+  - change: "2026-12-16"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
+---
+
+Recipe, as run on 2026-12-16:
+
+1. The copy is the file `reviews/quartz-5-1-0.md` of this brain's release (`public/reviews/` in the source). Once the mirror is public, the raw view of the address (the same path with `raw` in place of `blob`) returns the same bytes over plain HTTPS.
+2. The private review it was stripped from is dated 2026-11-11 and stays with its owner.
+
+Snapshot, byte for byte: the file exactly as it stands, with no normalisation. Its SHA-256 is the snapshot_sha256 that tool records cite.
+
+## source/public-review-typescript
+
+---
+id: source/public-review-typescript
+type: source
+title: "Public security review of TypeScript 6.0.3 and 7.0.2"
+summary: "A public review file covering the npm package typescript at 6.0.3 and 7.0.2, and the 7.0.2 platform packages for Linux x64 and arm64."
+aliases: ["typescript review", "typescript 6.0.3 review"]
+status: current
+observed_on: 2026-12-15
+sources: []
+links: []
+unknowns: [fetch.machine_readable]
+schema: 1
+url: https://github.com/dashecorp/diagram-contracts/blob/c03cbdae2aa99bfc85f36083f7fb1cbfebc002d7/docs/security/typescript-review.md
+domains: [github.com]
+feeds: [tool]
+fetch:
+  method: plain
+  machine_readable: null
+extract: "The page is one Markdown review file in a public repository, pinned to one commit. The verdict table, the artifact pins, the conditions and the advisory section are read from it."
+verify: "The file bytes read from git at the pinned commit are compared with the bytes the raw view of the address serves; the two SHA-256 values agree. No second public source is used for the verdicts."
+cadence: weekly
+watch_for: "The address names a commit, so its bytes cannot change. A later revision of the review is a new commit and needs a new address and a new source record."
+review:
+  state: agent-reviewed
+  by: review-agent
+  date: "2026-12-16"
+provenance:
+  - change: "2026-12-16"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
+---
+
+Recipe, as run on 2026-12-15:
+
+1. The address is a file page of a public repository. Its raw view (the same path with `raw` in place of `blob`) returns the file bytes over plain HTTPS. No browser is needed.
+2. The commit named in the address is c03cbdae2aa99bfc85f36083f7fb1cbfebc002d7.
+
+Snapshot, byte for byte: the file exactly as served, with no normalisation. Its SHA-256 is the snapshot_sha256 that tool records cite.
+
+## source/public-review-typescript-addendum-v6
+
+---
+id: source/public-review-typescript-addendum-v6
+type: source
+title: "Public addendum to the TypeScript review: the parser API of 6.0.3"
+summary: "A public addendum to the TypeScript review covering the parser calls, the module load, the hash pin and the lockfile check of typescript 6.0.3."
+aliases: ["typescript review addendum", "typescript 6.0.3 parser review"]
+status: current
+observed_on: 2026-12-15
+sources: []
+links: []
+unknowns: [fetch.machine_readable]
+schema: 1
+url: https://github.com/dashecorp/diagram-contracts/blob/c03cbdae2aa99bfc85f36083f7fb1cbfebc002d7/docs/security/typescript-review-addendum-v6.md
+domains: [github.com]
+feeds: [tool]
+fetch:
+  method: plain
+  machine_readable: null
+extract: "The page is one Markdown review file in a public repository, pinned to one commit. The verdict table, the artifact pins, the conditions and the advisory section are read from it."
+verify: "The file bytes read from git at the pinned commit are compared with the bytes the raw view of the address serves; the two SHA-256 values agree. No second public source is used for the verdicts."
+cadence: weekly
+watch_for: "The address names a commit, so its bytes cannot change. A later revision of the review is a new commit and needs a new address and a new source record."
+review:
+  state: agent-reviewed
+  by: review-agent
+  date: "2026-12-16"
+provenance:
+  - change: "2026-12-16"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
+---
+
+Recipe, as run on 2026-12-15:
+
+1. The address is a file page of a public repository. Its raw view (the same path with `raw` in place of `blob`) returns the file bytes over plain HTTPS. No browser is needed.
+2. The commit named in the address is c03cbdae2aa99bfc85f36083f7fb1cbfebc002d7.
+
+Snapshot, byte for byte: the file exactly as served, with no normalisation. Its SHA-256 is the snapshot_sha256 that tool records cite.
+
+## source/public-review-xterm-node-pty
+
+---
+id: source/public-review-xterm-node-pty
+type: source
+title: "Public review copy: xterm.js 6.0.0 and node-pty 1.1.0"
+summary: "A stripped public copy, kept in this brain, of a private review of the npm packages @xterm/xterm 6.0.0, @xterm/addon-fit 0.11.0, node-pty 1.1.0 and node-addon-api 7.1.1."
+aliases: ["xterm review", "node-pty review"]
+status: current
+observed_on: 2026-12-16
+sources: []
+links: []
+unknowns: [fetch.machine_readable]
+schema: 1
+url: https://github.com/dashecorp/shared-engineering-brain/blob/main/reviews/xterm-6-0-0-node-pty-1-1-0.md
+domains: [github.com]
+feeds: [tool]
+fetch:
+  method: plain
+  machine_readable: null
+extract: "The file is a stripped public copy of a private security review, written by the reviewer and kept in this brain at reviews/xterm-6-0-0-node-pty-1-1-0.md. The verdicts, the pins, the findings and the conditions are read from it."
+verify: "The copy ships in each release next to the records that cite it, and the SHA-256 of its bytes as they are is the snapshot_sha256 those records state; brain-check compares the two on every change. The private original is not public, so no second public source is used for the verdicts."
+cadence: weekly
+watch_for: "The address is the copy's place in the public mirror, which answers only once the mirror is public; until then the copy is read from the release. The address names main, so the bytes are pinned by the snapshot_sha256 of the records, not by the address."
+review:
+  state: agent-reviewed
+  by: review-agent
+  date: "2026-12-16"
+provenance:
+  - change: "2026-12-16"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-5"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
+---
+
+Recipe, as run on 2026-12-16:
+
+1. The copy is the file `reviews/xterm-6-0-0-node-pty-1-1-0.md` of this brain's release (`public/reviews/` in the source). Once the mirror is public, the raw view of the address (the same path with `raw` in place of `blob`) returns the same bytes over plain HTTPS.
+2. The private review it was stripped from is dated 2026-12-10 and stays with its owner.
+
+Snapshot, byte for byte: the file exactly as it stands, with no normalisation. Its SHA-256 is the snapshot_sha256 that tool records cite.

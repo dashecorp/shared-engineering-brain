@@ -56,7 +56,7 @@
         "surface": { "description": "Where the price applies, such as api.", "$ref": "envelope.schema.json#/$defs/slug" },
         "tier": { "description": "Such as standard, long-context or priority.", "$ref": "envelope.schema.json#/$defs/slug" },
         "condition": { "description": "What selects this tier; null when it always applies.", "$ref": "envelope.schema.json#/$defs/text_or_null", "x-null-means": "the price line always applies" },
-        "unit": { "enum": ["per_million_tokens", "per_image", "per_second", "per_minute", "per_request"] },
+        "unit": { "description": "per_thousand_characters: per 1,000 characters of input text, as text-to-speech is priced.", "enum": ["per_million_tokens", "per_image", "per_second", "per_minute", "per_request", "per_thousand_characters"] },
         "currency": { "$ref": "envelope.schema.json#/$defs/currency" },
         "input": { "$ref": "envelope.schema.json#/$defs/decimal" },
         "cached_input_read": { "$ref": "envelope.schema.json#/$defs/decimal" },

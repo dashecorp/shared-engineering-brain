@@ -7,6 +7,7 @@ A public record set about the models, compute, tools, programs, subscription pla
 - `BRAIN.md`: the router, the first file to read.
 - `MAP.md`: one line per record, its title linked to its file and its status, sorted by id, as the Brain Standard v0.1 writes a map. `topics/index.md` lists every record and source by type, with its lifecycle.
 - `records/` and `sources/`: the records and the source records they cite.
+- `reviews/`: stripped public copies of private tool security reviews, each the source of the tool records that cite it, pinned by its SHA-256 in those records.
 - `topics/`, `bundles/`, `index/`, `data/`, `llms.txt` and `llms-full.txt`: generated from the records for each release.
 - `kit/brain.mjs`: the reader, one Node file with no dependency (`node kit/brain.mjs find "<question>"`, then `get <id>`).
 - `inbound.json`: the records of other public brains that cite a record here, each with its repository, pinned commit, file, page and SHA-256 (`schemas/inbound.schema.json`). It lists public repositories only, each checked as public without credentials; a private brain is never listed. The site shows them as "Referenced by" on the cited record's page.

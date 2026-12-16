@@ -76,6 +76,7 @@
 - [Gemini 3.8 Flash](records/model/google/gemini-3.8-flash.md) — current
 - [Gemini 4 Argon](records/model/google/gemini-4-argon.md) — current
 - [Gemini 4 Carbon](records/model/google/gemini-4-carbon.md) — current
+- [GPT-4o mini TTS](records/model/openai/gpt-4o-mini-tts.md) — current
 - [GPT-5.2](records/model/openai/gpt-5.2.md) — current
 - [GPT-5.2 Pro](records/model/openai/gpt-5.2-pro.md) — current
 - [GPT-5.4](records/model/openai/gpt-5.4.md) — current
@@ -97,15 +98,27 @@
 - [Google (Gemini Developer API)](records/provider/google.md) — current
 - [OpenAI](records/provider/openai.md) — current
 - [Runpod](records/provider/runpod.md) — current
+- [Quartz 5.1.0 (static site generator, from its Git repository)](records/tool/github/quartz/5.1.0.md) — current
 - [JUnit console standalone 6.1.3](records/tool/maven/org.junit.platform/junit-platform-console-standalone/6.1.3.md) — current
 - [xerial sqlite-jdbc 3.54.1.0](records/tool/maven/org.xerial/sqlite-jdbc/3.54.1.0.md) — current
+- [axe-core 4.14.1 (accessibility rules engine)](records/tool/npm/axe-core/4.14.1.md) — current
 - [@biomejs/biome 2.6.9 (launcher and schemas)](records/tool/npm/biomejs/biome/2.6.9.md) — current
 - [@biomejs/cli-linux-arm64 2.6.9 (Biome executable)](records/tool/npm/biomejs/cli-linux-arm64/2.6.9.md) — current
 - [@biomejs/cli-linux-x64 2.6.9 (Biome executable)](records/tool/npm/biomejs/cli-linux-x64/2.6.9.md) — current
+- [@mermaid-js/mermaid-cli 12.2.0 (renders Mermaid to SVG)](records/tool/npm/mermaid-js/mermaid-cli/12.2.0.md) — current
+- [mermaid 12.3.0 (diagrams, rendered at build time)](records/tool/npm/mermaid/12.3.0.md) — current
+- [Pseudo-terminal package node-pty 1.1.0 (Windows ConPTY)](records/tool/npm/node-pty/1.1.0.md) — current
+- [puppeteer 25.19.0 (headless Chrome driver)](records/tool/npm/puppeteer/25.19.0.md) — current
+- [typescript 6.0.3 (tsc and parser)](records/tool/npm/typescript/6.0.3.md) — current
+- [@xterm/addon-fit 0.11.0 (xterm.js fit add-on)](records/tool/npm/xterm/addon-fit/0.11.0.md) — current
+- [@xterm/xterm 6.0.0 (terminal emulator for the browser)](records/tool/npm/xterm/xterm/6.0.0.md) — current
 - [Microsoft.Data.Sqlite 10.0.15](records/tool/nuget/microsoft.data.sqlite/10.0.15.md) — current
 - [MSTest.TestAdapter 4.5.3](records/tool/nuget/mstest.testadapter/4.5.3.md) — current
 - [MSTest.TestFramework 4.5.3](records/tool/nuget/mstest.testframework/4.5.3.md) — current
 - [SQLitePCLRaw.bundle\_e\_sqlite3 2.1.14](records/tool/nuget/sqlitepclraw.bundle_e_sqlite3/2.1.14.md) — current
+- [espeakng-loader 0.2.4 (espeak-ng for Python, macOS arm64)](records/tool/pypi/espeakng-loader/0.2.4.md) — current
+- [kokoro-onnx 0.4.7 (offline text to speech)](records/tool/pypi/kokoro-onnx/0.4.7.md) — current
+- [phonemizer-fork 3.3.1 (text to phonemes)](records/tool/pypi/phonemizer-fork/3.3.1.md) — current
 - [.NET SDK 10.0.404 tarball, Linux arm64](records/tool/tarball/dotnet-sdk-linux-arm64/10.0.404.md) — current
 - [.NET SDK 10.0.404 tarball, Linux x64](records/tool/tarball/dotnet-sdk-linux-x64/10.0.404.md) — current
 - [Eclipse Temurin JDK 25.0.5.1+2 tarball, Linux aarch64](records/tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2.md) — current
