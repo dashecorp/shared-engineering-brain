@@ -1,0 +1,922 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "CHANGELOG.md": {
+      "title": "Changelog",
+      "kind": "reference",
+      "status": "draft",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public"
+      ]
+    },
+    "bundles/compute/runpod/1.md": {
+      "title": "Bundle: compute, provider runpod, part 1 of 2",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/compute/runpod/a100-pcie-community.md",
+        "public/records/compute/runpod/a100-pcie-secure.md",
+        "public/records/compute/runpod/a100-sxm-community.md",
+        "public/records/compute/runpod/a100-sxm-secure.md",
+        "public/records/compute/runpod/a40-community.md",
+        "public/records/compute/runpod/a40-secure.md",
+        "public/records/compute/runpod/b200-community.md",
+        "public/records/compute/runpod/b200-secure.md",
+        "public/records/compute/runpod/b300-community.md",
+        "public/records/compute/runpod/b300-secure.md",
+        "public/records/compute/runpod/h100-nvl-community.md",
+        "public/records/compute/runpod/h100-nvl-secure.md",
+        "public/records/compute/runpod/h100-pcie-community.md",
+        "public/records/compute/runpod/h100-pcie-secure.md",
+        "public/records/compute/runpod/h100-sxm-community.md",
+        "public/records/compute/runpod/h100-sxm-secure.md",
+        "public/records/compute/runpod/h200-community.md",
+        "public/records/compute/runpod/h200-secure.md",
+        "public/records/compute/runpod/l4-community.md",
+        "public/records/compute/runpod/l4-secure.md",
+        "public/records/compute/runpod/l40-community.md",
+        "public/records/compute/runpod/l40-secure.md",
+        "public/records/compute/runpod/l40s-community.md",
+        "public/records/compute/runpod/l40s-secure.md",
+        "public/records/compute/runpod/pro-6000-mig-24gb-community.md",
+        "public/records/compute/runpod/pro-6000-mig-24gb-secure.md",
+        "public/records/compute/runpod/pro-6000-mig-48gb-community.md",
+        "public/records/compute/runpod/pro-6000-mig-48gb-secure.md",
+        "public/records/compute/runpod/rtx-3090-community.md"
+      ]
+    },
+    "bundles/compute/runpod/2.md": {
+      "title": "Bundle: compute, provider runpod, part 2 of 2",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/compute/runpod/rtx-3090-secure.md",
+        "public/records/compute/runpod/rtx-4090-community.md",
+        "public/records/compute/runpod/rtx-4090-secure.md",
+        "public/records/compute/runpod/rtx-5090-community.md",
+        "public/records/compute/runpod/rtx-5090-secure.md",
+        "public/records/compute/runpod/rtx-6000-ada-community.md",
+        "public/records/compute/runpod/rtx-6000-ada-secure.md",
+        "public/records/compute/runpod/rtx-a5000-community.md",
+        "public/records/compute/runpod/rtx-a5000-secure.md",
+        "public/records/compute/runpod/rtx-a6000-community.md",
+        "public/records/compute/runpod/rtx-a6000-secure.md",
+        "public/records/compute/runpod/rtx-pro-6000-community.md",
+        "public/records/compute/runpod/rtx-pro-6000-secure.md"
+      ]
+    },
+    "bundles/models/anthropic/1.md": {
+      "title": "Bundle: models, provider anthropic, part 1 of 2",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/model/anthropic/claude-fable-5-1.md",
+        "public/records/model/anthropic/claude-fable-5-2.md",
+        "public/records/model/anthropic/claude-fable-5.md",
+        "public/records/model/anthropic/claude-haiku-4-5.md",
+        "public/records/model/anthropic/claude-haiku-5-5.md",
+        "public/records/model/anthropic/claude-mythos-5-1.md",
+        "public/records/model/anthropic/claude-mythos-5-2.md",
+        "public/records/model/anthropic/claude-mythos-5.md",
+        "public/records/model/anthropic/claude-opus-4-1.md",
+        "public/records/model/anthropic/claude-opus-4-5.md",
+        "public/records/model/anthropic/claude-opus-4-6.md",
+        "public/records/model/anthropic/claude-opus-4-7.md",
+        "public/records/model/anthropic/claude-opus-4-8.md",
+        "public/records/model/anthropic/claude-opus-4.md",
+        "public/records/model/anthropic/claude-opus-5-5.md",
+        "public/records/model/anthropic/claude-opus-5.md",
+        "public/records/model/anthropic/claude-sonnet-4-5.md",
+        "public/records/model/anthropic/claude-sonnet-4-6.md",
+        "public/records/model/anthropic/claude-sonnet-4.md",
+        "public/records/model/anthropic/claude-sonnet-5.md"
+      ]
+    },
+    "bundles/models/anthropic/2.md": {
+      "title": "Bundle: models, provider anthropic, part 2 of 2",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/model/anthropic/claude-sonnet-5-5.md"
+      ]
+    },
+    "bundles/models/deepseek.md": {
+      "title": "Bundle: models, provider deepseek",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/model/deepseek/deepseek-flash.md",
+        "public/records/model/deepseek/deepseek-v4-pro.md"
+      ]
+    },
+    "bundles/models/google.md": {
+      "title": "Bundle: models, provider google",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/model/google/gemini-2.5-flash-lite.md",
+        "public/records/model/google/gemini-2.5-flash.md",
+        "public/records/model/google/gemini-2.5-pro.md",
+        "public/records/model/google/gemini-3-flash-preview.md",
+        "public/records/model/google/gemini-3.1-flash-lite.md",
+        "public/records/model/google/gemini-3.1-pro-preview.md",
+        "public/records/model/google/gemini-3.5-flash-lite.md",
+        "public/records/model/google/gemini-3.6-flash.md",
+        "public/records/model/google/gemini-3.8-flash.md",
+        "public/records/model/google/gemini-4-argon.md",
+        "public/records/model/google/gemini-4-carbon.md"
+      ]
+    },
+    "bundles/models/openai.md": {
+      "title": "Bundle: models, provider openai",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/model/openai/gpt-5.2-pro.md",
+        "public/records/model/openai/gpt-5.2.md",
+        "public/records/model/openai/gpt-5.4-mini.md",
+        "public/records/model/openai/gpt-5.4-pro.md",
+        "public/records/model/openai/gpt-5.4.md",
+        "public/records/model/openai/gpt-5.5-pro.md",
+        "public/records/model/openai/gpt-5.5.md",
+        "public/records/model/openai/gpt-5.6-luna.md",
+        "public/records/model/openai/gpt-5.6-sol.md",
+        "public/records/model/openai/gpt-5.6-terra.md",
+        "public/records/model/openai/gpt-6-astra.md",
+        "public/records/model/openai/gpt-6-luna.md",
+        "public/records/model/openai/gpt-6-sol.md",
+        "public/records/model/openai/gpt-6.1-sol.md",
+        "public/records/model/openai/gpt-6.1-terra.md"
+      ]
+    },
+    "bundles/plans.md": {
+      "title": "Bundle: plans",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/plan/openai/chatgpt-business.md"
+      ]
+    },
+    "bundles/programs.md": {
+      "title": "Bundle: programs",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "pipeline/lib/compile.mjs"
+      ]
+    },
+    "bundles/providers.md": {
+      "title": "Bundle: providers",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/provider/anthropic.md",
+        "public/records/provider/deepseek.md",
+        "public/records/provider/google.md",
+        "public/records/provider/openai.md",
+        "public/records/provider/runpod.md"
+      ]
+    },
+    "bundles/sources/a.md": {
+      "title": "Bundle: sources, first letter of the name a",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/anthropic-deprecations.md",
+        "public/sources/anthropic-models.md",
+        "public/sources/anthropic-pricing.md",
+        "public/sources/anthropic-rate-limits.md"
+      ]
+    },
+    "bundles/sources/c.md": {
+      "title": "Bundle: sources, first letter of the name c",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/chatgpt-learn-auth.md",
+        "public/sources/chatgpt-learn-pricing.md"
+      ]
+    },
+    "bundles/sources/d.md": {
+      "title": "Bundle: sources, first letter of the name d",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/deepseek-chat-api.md",
+        "public/sources/deepseek-pricing.md",
+        "public/sources/deepseek-rate-limit.md",
+        "public/sources/deepseek-updates.md"
+      ]
+    },
+    "bundles/sources/g.md": {
+      "title": "Bundle: sources, first letter of the name g",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/google-gemini-deprecations.md",
+        "public/sources/google-gemini-models.md",
+        "public/sources/google-gemini-pricing.md",
+        "public/sources/google-gemini-rate-limits.md"
+      ]
+    },
+    "bundles/sources/m.md": {
+      "title": "Bundle: sources, first letter of the name m",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/models-dev.md"
+      ]
+    },
+    "bundles/sources/o.md": {
+      "title": "Bundle: sources, first letter of the name o",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/openai-business-terms.md",
+        "public/sources/openai-deprecations.md",
+        "public/sources/openai-help-account-sharing.md",
+        "public/sources/openai-help-account-switching.md",
+        "public/sources/openai-help-codex-usage-pool.md",
+        "public/sources/openai-help-device-limits.md",
+        "public/sources/openai-help-legacy-codex-seats.md",
+        "public/sources/openai-models.md",
+        "public/sources/openai-pricing.md",
+        "public/sources/openai-rate-limits.md"
+      ]
+    },
+    "bundles/sources/p.md": {
+      "title": "Bundle: sources, first letter of the name p",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/public-review-biome-2-6-9.md",
+        "public/sources/public-review-dotnet-sdk-10-0-404.md",
+        "public/sources/public-review-java-toolchain.md",
+        "public/sources/public-review-junit-sqlite-jdbc.md",
+        "public/sources/public-review-nuget-mstest-sqlite.md"
+      ]
+    },
+    "bundles/sources/r.md": {
+      "title": "Bundle: sources, first letter of the name r",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/runpod-pricing.md"
+      ]
+    },
+    "bundles/tools.md": {
+      "title": "Bundle: tools",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/tool/maven/org.junit.platform/junit-platform-console-standalone/6.1.3.md",
+        "public/records/tool/maven/org.xerial/sqlite-jdbc/3.54.1.0.md",
+        "public/records/tool/npm/biomejs/biome/2.6.9.md",
+        "public/records/tool/npm/biomejs/cli-linux-arm64/2.6.9.md",
+        "public/records/tool/npm/biomejs/cli-linux-x64/2.6.9.md",
+        "public/records/tool/nuget/microsoft.data.sqlite/10.0.15.md",
+        "public/records/tool/nuget/mstest.testadapter/4.5.3.md",
+        "public/records/tool/nuget/mstest.testframework/4.5.3.md",
+        "public/records/tool/nuget/sqlitepclraw.bundle_e_sqlite3/2.1.14.md",
+        "public/records/tool/tarball/dotnet-sdk-linux-arm64/10.0.404.md",
+        "public/records/tool/tarball/dotnet-sdk-linux-x64/10.0.404.md",
+        "public/records/tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2.md",
+        "public/records/tool/tarball/temurin-jdk-linux-x64/25.0.5.1_2.md"
+      ]
+    },
+    "topics/compute.md": {
+      "title": "compute",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/compute/runpod/a100-pcie-community.md",
+        "public/records/compute/runpod/a100-pcie-secure.md",
+        "public/records/compute/runpod/a100-sxm-community.md",
+        "public/records/compute/runpod/a100-sxm-secure.md",
+        "public/records/compute/runpod/a40-community.md",
+        "public/records/compute/runpod/a40-secure.md",
+        "public/records/compute/runpod/b200-community.md",
+        "public/records/compute/runpod/b200-secure.md",
+        "public/records/compute/runpod/b300-community.md",
+        "public/records/compute/runpod/b300-secure.md",
+        "public/records/compute/runpod/h100-nvl-community.md",
+        "public/records/compute/runpod/h100-nvl-secure.md",
+        "public/records/compute/runpod/h100-pcie-community.md",
+        "public/records/compute/runpod/h100-pcie-secure.md",
+        "public/records/compute/runpod/h100-sxm-community.md",
+        "public/records/compute/runpod/h100-sxm-secure.md",
+        "public/records/compute/runpod/h200-community.md",
+        "public/records/compute/runpod/h200-secure.md",
+        "public/records/compute/runpod/l4-community.md",
+        "public/records/compute/runpod/l4-secure.md",
+        "public/records/compute/runpod/l40-community.md",
+        "public/records/compute/runpod/l40-secure.md",
+        "public/records/compute/runpod/l40s-community.md",
+        "public/records/compute/runpod/l40s-secure.md",
+        "public/records/compute/runpod/pro-6000-mig-24gb-community.md",
+        "public/records/compute/runpod/pro-6000-mig-24gb-secure.md",
+        "public/records/compute/runpod/pro-6000-mig-48gb-community.md",
+        "public/records/compute/runpod/pro-6000-mig-48gb-secure.md",
+        "public/records/compute/runpod/rtx-3090-community.md",
+        "public/records/compute/runpod/rtx-3090-secure.md",
+        "public/records/compute/runpod/rtx-4090-community.md",
+        "public/records/compute/runpod/rtx-4090-secure.md",
+        "public/records/compute/runpod/rtx-5090-community.md",
+        "public/records/compute/runpod/rtx-5090-secure.md",
+        "public/records/compute/runpod/rtx-6000-ada-community.md",
+        "public/records/compute/runpod/rtx-6000-ada-secure.md",
+        "public/records/compute/runpod/rtx-a5000-community.md",
+        "public/records/compute/runpod/rtx-a5000-secure.md",
+        "public/records/compute/runpod/rtx-a6000-community.md",
+        "public/records/compute/runpod/rtx-a6000-secure.md",
+        "public/records/compute/runpod/rtx-pro-6000-community.md",
+        "public/records/compute/runpod/rtx-pro-6000-secure.md"
+      ]
+    },
+    "topics/compute/runpod/a.md": {
+      "title": "compute: runpod, a",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/compute/runpod/a100-pcie-community.md",
+        "public/records/compute/runpod/a100-pcie-secure.md",
+        "public/records/compute/runpod/a100-sxm-community.md",
+        "public/records/compute/runpod/a100-sxm-secure.md",
+        "public/records/compute/runpod/a40-community.md",
+        "public/records/compute/runpod/a40-secure.md"
+      ]
+    },
+    "topics/compute/runpod/b.md": {
+      "title": "compute: runpod, b",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/compute/runpod/b200-community.md",
+        "public/records/compute/runpod/b200-secure.md",
+        "public/records/compute/runpod/b300-community.md",
+        "public/records/compute/runpod/b300-secure.md"
+      ]
+    },
+    "topics/compute/runpod/h.md": {
+      "title": "compute: runpod, h",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/compute/runpod/h100-nvl-community.md",
+        "public/records/compute/runpod/h100-nvl-secure.md",
+        "public/records/compute/runpod/h100-pcie-community.md",
+        "public/records/compute/runpod/h100-pcie-secure.md",
+        "public/records/compute/runpod/h100-sxm-community.md",
+        "public/records/compute/runpod/h100-sxm-secure.md",
+        "public/records/compute/runpod/h200-community.md",
+        "public/records/compute/runpod/h200-secure.md"
+      ]
+    },
+    "topics/compute/runpod/l.md": {
+      "title": "compute: runpod, l",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/compute/runpod/l4-community.md",
+        "public/records/compute/runpod/l4-secure.md",
+        "public/records/compute/runpod/l40-community.md",
+        "public/records/compute/runpod/l40-secure.md",
+        "public/records/compute/runpod/l40s-community.md",
+        "public/records/compute/runpod/l40s-secure.md"
+      ]
+    },
+    "topics/compute/runpod/p.md": {
+      "title": "compute: runpod, p",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/compute/runpod/pro-6000-mig-24gb-community.md",
+        "public/records/compute/runpod/pro-6000-mig-24gb-secure.md",
+        "public/records/compute/runpod/pro-6000-mig-48gb-community.md",
+        "public/records/compute/runpod/pro-6000-mig-48gb-secure.md"
+      ]
+    },
+    "topics/compute/runpod/r.md": {
+      "title": "compute: runpod, r",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/compute/runpod/rtx-3090-community.md",
+        "public/records/compute/runpod/rtx-3090-secure.md",
+        "public/records/compute/runpod/rtx-4090-community.md",
+        "public/records/compute/runpod/rtx-4090-secure.md",
+        "public/records/compute/runpod/rtx-5090-community.md",
+        "public/records/compute/runpod/rtx-5090-secure.md",
+        "public/records/compute/runpod/rtx-6000-ada-community.md",
+        "public/records/compute/runpod/rtx-6000-ada-secure.md",
+        "public/records/compute/runpod/rtx-a5000-community.md",
+        "public/records/compute/runpod/rtx-a5000-secure.md",
+        "public/records/compute/runpod/rtx-a6000-community.md",
+        "public/records/compute/runpod/rtx-a6000-secure.md",
+        "public/records/compute/runpod/rtx-pro-6000-community.md",
+        "public/records/compute/runpod/rtx-pro-6000-secure.md"
+      ]
+    },
+    "topics/index.md": {
+      "title": "Map of the Shared Engineering Brain",
+      "kind": "reference",
+      "status": "draft",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/compute/runpod/a100-pcie-community.md",
+        "public/records/compute/runpod/a100-pcie-secure.md",
+        "public/records/compute/runpod/a100-sxm-community.md",
+        "public/records/compute/runpod/a100-sxm-secure.md",
+        "public/records/compute/runpod/a40-community.md",
+        "public/records/compute/runpod/a40-secure.md",
+        "public/records/compute/runpod/b200-community.md",
+        "public/records/compute/runpod/b200-secure.md",
+        "public/records/compute/runpod/b300-community.md",
+        "public/records/compute/runpod/b300-secure.md",
+        "public/records/compute/runpod/h100-nvl-community.md",
+        "public/records/compute/runpod/h100-nvl-secure.md",
+        "public/records/compute/runpod/h100-pcie-community.md",
+        "public/records/compute/runpod/h100-pcie-secure.md",
+        "public/records/compute/runpod/h100-sxm-community.md",
+        "public/records/compute/runpod/h100-sxm-secure.md",
+        "public/records/compute/runpod/h200-community.md",
+        "public/records/compute/runpod/h200-secure.md",
+        "public/records/compute/runpod/l4-community.md",
+        "public/records/compute/runpod/l4-secure.md",
+        "public/records/compute/runpod/l40-community.md",
+        "public/records/compute/runpod/l40-secure.md",
+        "public/records/compute/runpod/l40s-community.md",
+        "public/records/compute/runpod/l40s-secure.md",
+        "public/records/compute/runpod/pro-6000-mig-24gb-community.md",
+        "public/records/compute/runpod/pro-6000-mig-24gb-secure.md",
+        "public/records/compute/runpod/pro-6000-mig-48gb-community.md",
+        "public/records/compute/runpod/pro-6000-mig-48gb-secure.md",
+        "public/records/compute/runpod/rtx-3090-community.md",
+        "public/records/compute/runpod/rtx-3090-secure.md",
+        "public/records/compute/runpod/rtx-4090-community.md",
+        "public/records/compute/runpod/rtx-4090-secure.md",
+        "public/records/compute/runpod/rtx-5090-community.md",
+        "public/records/compute/runpod/rtx-5090-secure.md",
+        "public/records/compute/runpod/rtx-6000-ada-community.md",
+        "public/records/compute/runpod/rtx-6000-ada-secure.md",
+        "public/records/compute/runpod/rtx-a5000-community.md",
+        "public/records/compute/runpod/rtx-a5000-secure.md",
+        "public/records/compute/runpod/rtx-a6000-community.md",
+        "public/records/compute/runpod/rtx-a6000-secure.md",
+        "public/records/compute/runpod/rtx-pro-6000-community.md",
+        "public/records/compute/runpod/rtx-pro-6000-secure.md",
+        "public/records/model/anthropic/claude-fable-5-1.md",
+        "public/records/model/anthropic/claude-fable-5-2.md",
+        "public/records/model/anthropic/claude-fable-5.md",
+        "public/records/model/anthropic/claude-haiku-4-5.md",
+        "public/records/model/anthropic/claude-haiku-5-5.md",
+        "public/records/model/anthropic/claude-mythos-5-1.md",
+        "public/records/model/anthropic/claude-mythos-5-2.md",
+        "public/records/model/anthropic/claude-mythos-5.md",
+        "public/records/model/anthropic/claude-opus-4-1.md",
+        "public/records/model/anthropic/claude-opus-4-5.md",
+        "public/records/model/anthropic/claude-opus-4-6.md",
+        "public/records/model/anthropic/claude-opus-4-7.md",
+        "public/records/model/anthropic/claude-opus-4-8.md",
+        "public/records/model/anthropic/claude-opus-4.md",
+        "public/records/model/anthropic/claude-opus-5-5.md",
+        "public/records/model/anthropic/claude-opus-5.md",
+        "public/records/model/anthropic/claude-sonnet-4-5.md",
+        "public/records/model/anthropic/claude-sonnet-4-6.md",
+        "public/records/model/anthropic/claude-sonnet-4.md",
+        "public/records/model/anthropic/claude-sonnet-5-5.md",
+        "public/records/model/anthropic/claude-sonnet-5.md",
+        "public/records/model/deepseek/deepseek-flash.md",
+        "public/records/model/deepseek/deepseek-v4-pro.md",
+        "public/records/model/google/gemini-2.5-flash-lite.md",
+        "public/records/model/google/gemini-2.5-flash.md",
+        "public/records/model/google/gemini-2.5-pro.md",
+        "public/records/model/google/gemini-3-flash-preview.md",
+        "public/records/model/google/gemini-3.1-flash-lite.md",
+        "public/records/model/google/gemini-3.1-pro-preview.md",
+        "public/records/model/google/gemini-3.5-flash-lite.md",
+        "public/records/model/google/gemini-3.6-flash.md",
+        "public/records/model/google/gemini-3.8-flash.md",
+        "public/records/model/google/gemini-4-argon.md",
+        "public/records/model/google/gemini-4-carbon.md",
+        "public/records/model/openai/gpt-5.2-pro.md",
+        "public/records/model/openai/gpt-5.2.md",
+        "public/records/model/openai/gpt-5.4-mini.md",
+        "public/records/model/openai/gpt-5.4-pro.md",
+        "public/records/model/openai/gpt-5.4.md",
+        "public/records/model/openai/gpt-5.5-pro.md",
+        "public/records/model/openai/gpt-5.5.md",
+        "public/records/model/openai/gpt-5.6-luna.md",
+        "public/records/model/openai/gpt-5.6-sol.md",
+        "public/records/model/openai/gpt-5.6-terra.md",
+        "public/records/model/openai/gpt-6-astra.md",
+        "public/records/model/openai/gpt-6-luna.md",
+        "public/records/model/openai/gpt-6-sol.md",
+        "public/records/model/openai/gpt-6.1-sol.md",
+        "public/records/model/openai/gpt-6.1-terra.md",
+        "public/records/plan/openai/chatgpt-business.md",
+        "public/records/provider/anthropic.md",
+        "public/records/provider/deepseek.md",
+        "public/records/provider/google.md",
+        "public/records/provider/openai.md",
+        "public/records/provider/runpod.md",
+        "public/records/tool/maven/org.junit.platform/junit-platform-console-standalone/6.1.3.md",
+        "public/records/tool/maven/org.xerial/sqlite-jdbc/3.54.1.0.md",
+        "public/records/tool/npm/biomejs/biome/2.6.9.md",
+        "public/records/tool/npm/biomejs/cli-linux-arm64/2.6.9.md",
+        "public/records/tool/npm/biomejs/cli-linux-x64/2.6.9.md",
+        "public/records/tool/nuget/microsoft.data.sqlite/10.0.15.md",
+        "public/records/tool/nuget/mstest.testadapter/4.5.3.md",
+        "public/records/tool/nuget/mstest.testframework/4.5.3.md",
+        "public/records/tool/nuget/sqlitepclraw.bundle_e_sqlite3/2.1.14.md",
+        "public/records/tool/tarball/dotnet-sdk-linux-arm64/10.0.404.md",
+        "public/records/tool/tarball/dotnet-sdk-linux-x64/10.0.404.md",
+        "public/records/tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2.md",
+        "public/records/tool/tarball/temurin-jdk-linux-x64/25.0.5.1_2.md",
+        "public/sources/anthropic-deprecations.md",
+        "public/sources/anthropic-models.md",
+        "public/sources/anthropic-pricing.md",
+        "public/sources/anthropic-rate-limits.md",
+        "public/sources/chatgpt-learn-auth.md",
+        "public/sources/chatgpt-learn-pricing.md",
+        "public/sources/deepseek-chat-api.md",
+        "public/sources/deepseek-pricing.md",
+        "public/sources/deepseek-rate-limit.md",
+        "public/sources/deepseek-updates.md",
+        "public/sources/google-gemini-deprecations.md",
+        "public/sources/google-gemini-models.md",
+        "public/sources/google-gemini-pricing.md",
+        "public/sources/google-gemini-rate-limits.md",
+        "public/sources/models-dev.md",
+        "public/sources/openai-business-terms.md",
+        "public/sources/openai-deprecations.md",
+        "public/sources/openai-help-account-sharing.md",
+        "public/sources/openai-help-account-switching.md",
+        "public/sources/openai-help-codex-usage-pool.md",
+        "public/sources/openai-help-device-limits.md",
+        "public/sources/openai-help-legacy-codex-seats.md",
+        "public/sources/openai-models.md",
+        "public/sources/openai-pricing.md",
+        "public/sources/openai-rate-limits.md",
+        "public/sources/public-review-biome-2-6-9.md",
+        "public/sources/public-review-dotnet-sdk-10-0-404.md",
+        "public/sources/public-review-java-toolchain.md",
+        "public/sources/public-review-junit-sqlite-jdbc.md",
+        "public/sources/public-review-nuget-mstest-sqlite.md",
+        "public/sources/runpod-pricing.md"
+      ]
+    },
+    "topics/models.md": {
+      "title": "models",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/model/anthropic/claude-fable-5-1.md",
+        "public/records/model/anthropic/claude-fable-5-2.md",
+        "public/records/model/anthropic/claude-fable-5.md",
+        "public/records/model/anthropic/claude-haiku-4-5.md",
+        "public/records/model/anthropic/claude-haiku-5-5.md",
+        "public/records/model/anthropic/claude-mythos-5-1.md",
+        "public/records/model/anthropic/claude-mythos-5-2.md",
+        "public/records/model/anthropic/claude-mythos-5.md",
+        "public/records/model/anthropic/claude-opus-4-1.md",
+        "public/records/model/anthropic/claude-opus-4-5.md",
+        "public/records/model/anthropic/claude-opus-4-6.md",
+        "public/records/model/anthropic/claude-opus-4-7.md",
+        "public/records/model/anthropic/claude-opus-4-8.md",
+        "public/records/model/anthropic/claude-opus-4.md",
+        "public/records/model/anthropic/claude-opus-5-5.md",
+        "public/records/model/anthropic/claude-opus-5.md",
+        "public/records/model/anthropic/claude-sonnet-4-5.md",
+        "public/records/model/anthropic/claude-sonnet-4-6.md",
+        "public/records/model/anthropic/claude-sonnet-4.md",
+        "public/records/model/anthropic/claude-sonnet-5-5.md",
+        "public/records/model/anthropic/claude-sonnet-5.md",
+        "public/records/model/deepseek/deepseek-flash.md",
+        "public/records/model/deepseek/deepseek-v4-pro.md",
+        "public/records/model/google/gemini-2.5-flash-lite.md",
+        "public/records/model/google/gemini-2.5-flash.md",
+        "public/records/model/google/gemini-2.5-pro.md",
+        "public/records/model/google/gemini-3-flash-preview.md",
+        "public/records/model/google/gemini-3.1-flash-lite.md",
+        "public/records/model/google/gemini-3.1-pro-preview.md",
+        "public/records/model/google/gemini-3.5-flash-lite.md",
+        "public/records/model/google/gemini-3.6-flash.md",
+        "public/records/model/google/gemini-3.8-flash.md",
+        "public/records/model/google/gemini-4-argon.md",
+        "public/records/model/google/gemini-4-carbon.md",
+        "public/records/model/openai/gpt-5.2-pro.md",
+        "public/records/model/openai/gpt-5.2.md",
+        "public/records/model/openai/gpt-5.4-mini.md",
+        "public/records/model/openai/gpt-5.4-pro.md",
+        "public/records/model/openai/gpt-5.4.md",
+        "public/records/model/openai/gpt-5.5-pro.md",
+        "public/records/model/openai/gpt-5.5.md",
+        "public/records/model/openai/gpt-5.6-luna.md",
+        "public/records/model/openai/gpt-5.6-sol.md",
+        "public/records/model/openai/gpt-5.6-terra.md",
+        "public/records/model/openai/gpt-6-astra.md",
+        "public/records/model/openai/gpt-6-luna.md",
+        "public/records/model/openai/gpt-6-sol.md",
+        "public/records/model/openai/gpt-6.1-sol.md",
+        "public/records/model/openai/gpt-6.1-terra.md"
+      ]
+    },
+    "topics/models/anthropic.md": {
+      "title": "models: anthropic",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/model/anthropic/claude-fable-5-1.md",
+        "public/records/model/anthropic/claude-fable-5-2.md",
+        "public/records/model/anthropic/claude-fable-5.md",
+        "public/records/model/anthropic/claude-haiku-4-5.md",
+        "public/records/model/anthropic/claude-haiku-5-5.md",
+        "public/records/model/anthropic/claude-mythos-5-1.md",
+        "public/records/model/anthropic/claude-mythos-5-2.md",
+        "public/records/model/anthropic/claude-mythos-5.md",
+        "public/records/model/anthropic/claude-opus-4-1.md",
+        "public/records/model/anthropic/claude-opus-4-5.md",
+        "public/records/model/anthropic/claude-opus-4-6.md",
+        "public/records/model/anthropic/claude-opus-4-7.md",
+        "public/records/model/anthropic/claude-opus-4-8.md",
+        "public/records/model/anthropic/claude-opus-4.md",
+        "public/records/model/anthropic/claude-opus-5-5.md",
+        "public/records/model/anthropic/claude-opus-5.md",
+        "public/records/model/anthropic/claude-sonnet-4-5.md",
+        "public/records/model/anthropic/claude-sonnet-4-6.md",
+        "public/records/model/anthropic/claude-sonnet-4.md",
+        "public/records/model/anthropic/claude-sonnet-5-5.md",
+        "public/records/model/anthropic/claude-sonnet-5.md"
+      ]
+    },
+    "topics/models/deepseek.md": {
+      "title": "models: deepseek",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/model/deepseek/deepseek-flash.md",
+        "public/records/model/deepseek/deepseek-v4-pro.md"
+      ]
+    },
+    "topics/models/google.md": {
+      "title": "models: google",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/model/google/gemini-2.5-flash-lite.md",
+        "public/records/model/google/gemini-2.5-flash.md",
+        "public/records/model/google/gemini-2.5-pro.md",
+        "public/records/model/google/gemini-3-flash-preview.md",
+        "public/records/model/google/gemini-3.1-flash-lite.md",
+        "public/records/model/google/gemini-3.1-pro-preview.md",
+        "public/records/model/google/gemini-3.5-flash-lite.md",
+        "public/records/model/google/gemini-3.6-flash.md",
+        "public/records/model/google/gemini-3.8-flash.md",
+        "public/records/model/google/gemini-4-argon.md",
+        "public/records/model/google/gemini-4-carbon.md"
+      ]
+    },
+    "topics/models/openai.md": {
+      "title": "models: openai",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/model/openai/gpt-5.2-pro.md",
+        "public/records/model/openai/gpt-5.2.md",
+        "public/records/model/openai/gpt-5.4-mini.md",
+        "public/records/model/openai/gpt-5.4-pro.md",
+        "public/records/model/openai/gpt-5.4.md",
+        "public/records/model/openai/gpt-5.5-pro.md",
+        "public/records/model/openai/gpt-5.5.md",
+        "public/records/model/openai/gpt-5.6-luna.md",
+        "public/records/model/openai/gpt-5.6-sol.md",
+        "public/records/model/openai/gpt-5.6-terra.md",
+        "public/records/model/openai/gpt-6-astra.md",
+        "public/records/model/openai/gpt-6-luna.md",
+        "public/records/model/openai/gpt-6-sol.md",
+        "public/records/model/openai/gpt-6.1-sol.md",
+        "public/records/model/openai/gpt-6.1-terra.md"
+      ]
+    },
+    "topics/plans.md": {
+      "title": "plans",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/plan/openai/chatgpt-business.md"
+      ]
+    },
+    "topics/programs.md": {
+      "title": "programs",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "pipeline/lib/compile.mjs"
+      ]
+    },
+    "topics/providers.md": {
+      "title": "providers",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/provider/anthropic.md",
+        "public/records/provider/deepseek.md",
+        "public/records/provider/google.md",
+        "public/records/provider/openai.md",
+        "public/records/provider/runpod.md"
+      ]
+    },
+    "topics/sources.md": {
+      "title": "sources",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/anthropic-deprecations.md",
+        "public/sources/anthropic-models.md",
+        "public/sources/anthropic-pricing.md",
+        "public/sources/anthropic-rate-limits.md",
+        "public/sources/chatgpt-learn-auth.md",
+        "public/sources/chatgpt-learn-pricing.md",
+        "public/sources/deepseek-chat-api.md",
+        "public/sources/deepseek-pricing.md",
+        "public/sources/deepseek-rate-limit.md",
+        "public/sources/deepseek-updates.md",
+        "public/sources/google-gemini-deprecations.md",
+        "public/sources/google-gemini-models.md",
+        "public/sources/google-gemini-pricing.md",
+        "public/sources/google-gemini-rate-limits.md",
+        "public/sources/models-dev.md",
+        "public/sources/openai-business-terms.md",
+        "public/sources/openai-deprecations.md",
+        "public/sources/openai-help-account-sharing.md",
+        "public/sources/openai-help-account-switching.md",
+        "public/sources/openai-help-codex-usage-pool.md",
+        "public/sources/openai-help-device-limits.md",
+        "public/sources/openai-help-legacy-codex-seats.md",
+        "public/sources/openai-models.md",
+        "public/sources/openai-pricing.md",
+        "public/sources/openai-rate-limits.md",
+        "public/sources/public-review-biome-2-6-9.md",
+        "public/sources/public-review-dotnet-sdk-10-0-404.md",
+        "public/sources/public-review-java-toolchain.md",
+        "public/sources/public-review-junit-sqlite-jdbc.md",
+        "public/sources/public-review-nuget-mstest-sqlite.md",
+        "public/sources/runpod-pricing.md"
+      ]
+    },
+    "topics/sources/a.md": {
+      "title": "sources: a",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/anthropic-deprecations.md",
+        "public/sources/anthropic-models.md",
+        "public/sources/anthropic-pricing.md",
+        "public/sources/anthropic-rate-limits.md"
+      ]
+    },
+    "topics/sources/c.md": {
+      "title": "sources: c",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/chatgpt-learn-auth.md",
+        "public/sources/chatgpt-learn-pricing.md"
+      ]
+    },
+    "topics/sources/d.md": {
+      "title": "sources: d",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/deepseek-chat-api.md",
+        "public/sources/deepseek-pricing.md",
+        "public/sources/deepseek-rate-limit.md",
+        "public/sources/deepseek-updates.md"
+      ]
+    },
+    "topics/sources/g.md": {
+      "title": "sources: g",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/google-gemini-deprecations.md",
+        "public/sources/google-gemini-models.md",
+        "public/sources/google-gemini-pricing.md",
+        "public/sources/google-gemini-rate-limits.md"
+      ]
+    },
+    "topics/sources/m.md": {
+      "title": "sources: m",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/models-dev.md"
+      ]
+    },
+    "topics/sources/o.md": {
+      "title": "sources: o",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/openai-business-terms.md",
+        "public/sources/openai-deprecations.md",
+        "public/sources/openai-help-account-sharing.md",
+        "public/sources/openai-help-account-switching.md",
+        "public/sources/openai-help-codex-usage-pool.md",
+        "public/sources/openai-help-device-limits.md",
+        "public/sources/openai-help-legacy-codex-seats.md",
+        "public/sources/openai-models.md",
+        "public/sources/openai-pricing.md",
+        "public/sources/openai-rate-limits.md"
+      ]
+    },
+    "topics/sources/p.md": {
+      "title": "sources: p",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/public-review-biome-2-6-9.md",
+        "public/sources/public-review-dotnet-sdk-10-0-404.md",
+        "public/sources/public-review-java-toolchain.md",
+        "public/sources/public-review-junit-sqlite-jdbc.md",
+        "public/sources/public-review-nuget-mstest-sqlite.md"
+      ]
+    },
+    "topics/sources/r.md": {
+      "title": "sources: r",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/sources/runpod-pricing.md"
+      ]
+    },
+    "topics/tools.md": {
+      "title": "tools",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/tool/maven/org.junit.platform/junit-platform-console-standalone/6.1.3.md",
+        "public/records/tool/maven/org.xerial/sqlite-jdbc/3.54.1.0.md",
+        "public/records/tool/npm/biomejs/biome/2.6.9.md",
+        "public/records/tool/npm/biomejs/cli-linux-arm64/2.6.9.md",
+        "public/records/tool/npm/biomejs/cli-linux-x64/2.6.9.md",
+        "public/records/tool/nuget/microsoft.data.sqlite/10.0.15.md",
+        "public/records/tool/nuget/mstest.testadapter/4.5.3.md",
+        "public/records/tool/nuget/mstest.testframework/4.5.3.md",
+        "public/records/tool/nuget/sqlitepclraw.bundle_e_sqlite3/2.1.14.md",
+        "public/records/tool/tarball/dotnet-sdk-linux-arm64/10.0.404.md",
+        "public/records/tool/tarball/dotnet-sdk-linux-x64/10.0.404.md",
+        "public/records/tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2.md",
+        "public/records/tool/tarball/temurin-jdk-linux-x64/25.0.5.1_2.md"
+      ]
+    }
+  },
+  "generators": {}
+}
