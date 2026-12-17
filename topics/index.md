@@ -1,6 +1,6 @@
 # Map of the Shared Engineering Brain
 
-One line per record, 161 in all: its file, its title and its status, with the lifecycle of a record that has one. A superseded record names the file of the record that supersedes it. The current record holds what is true now; a superseded one holds what was true before. Paths are relative to the root of the release. pipeline/compile.mjs builds this page from the records with every release; MAP.md is the map of the Brain Standard.
+One line per record, 167 in all: its file, its title and its status, with the lifecycle of a record that has one. A superseded record names the file of the record that supersedes it. The current record holds what is true now; a superseded one holds what was true before. Paths are relative to the root of the release. pipeline/compile.mjs builds this page from the records with every release; MAP.md is the map of the Brain Standard.
 
 ## model (50)
 
@@ -100,8 +100,11 @@ One line per record, 161 in all: its file, its title and its status, with the li
 - records/compute/runpod/rtx-pro-6000-community.md · Runpod RTX Pro 6000, Community Cloud · current
 - records/compute/runpod/rtx-pro-6000-secure.md · Runpod RTX Pro 6000, Secure Cloud · current
 
-## tool (25)
+## tool (29)
 
+- records/tool/github-actions/actions/checkout/7.0.1.md · actions/checkout 7.0.1 (GitHub Action) · current, active
+- records/tool/github-actions/actions/github-script/9.0.0.md · actions/github-script 9.0.0 (GitHub Action) · current, active
+- records/tool/github-actions/actions/setup-node/6.5.0.md · actions/setup-node 6.5.0 (GitHub Action) · current, active
 - records/tool/github/quartz/5.1.0.md · Quartz 5.1.0 (static site generator, from its Git repository) · current, active
 - records/tool/maven/org.junit.platform/junit-platform-console-standalone/6.1.3.md · JUnit console standalone 6.1.3 · current, active
 - records/tool/maven/org.xerial/sqlite-jdbc/3.54.1.0.md · xerial sqlite-jdbc 3.54.1.0 · current, active
@@ -114,6 +117,7 @@ One line per record, 161 in all: its file, its title and its status, with the li
 - records/tool/npm/node-pty/1.1.0.md · Pseudo-terminal package node-pty 1.1.0 (Windows ConPTY) · current, active
 - records/tool/npm/puppeteer/25.19.0.md · puppeteer 25.19.0 (headless Chrome driver) · current, active
 - records/tool/npm/typescript/6.0.3.md · typescript 6.0.3 (tsc and parser) · current, active
+- records/tool/npm/wrangler/4.171.0.md · wrangler 4.171.0 (Cloudflare Workers and Pages CLI) · current, active
 - records/tool/npm/xterm/addon-fit/0.11.0.md · @xterm/addon-fit 0.11.0 (xterm.js fit add-on) · current, active
 - records/tool/npm/xterm/xterm/6.0.0.md · @xterm/xterm 6.0.0 (terminal emulator for the browser) · current, active
 - records/tool/nuget/microsoft.data.sqlite/10.0.15.md · Microsoft.Data.Sqlite 10.0.15 · current, active
@@ -140,7 +144,7 @@ One line per record, 161 in all: its file, its title and its status, with the li
 - records/provider/openai.md · OpenAI · current
 - records/provider/runpod.md · Runpod · current
 
-## source (38)
+## source (40)
 
 - sources/anthropic-deprecations.md · Anthropic model deprecations · current
 - sources/anthropic-models.md · Anthropic models overview and model pages · current
@@ -170,6 +174,7 @@ One line per record, 161 in all: its file, its title and its status, with the li
 - sources/public-review-axe-core-4-14-1.md · Public review copy: axe-core 4.14.1 · current
 - sources/public-review-biome-2-6-9.md · Public security review of Biome 2.6.9 · current
 - sources/public-review-dotnet-sdk-10-0-404.md · Public security review of the .NET SDK 10.0.404 · current
+- sources/public-review-github-actions-core.md · Public review copy: actions/checkout, actions/setup-node and actions/github-script · current
 - sources/public-review-java-toolchain.md · Public security review of the Java toolchain · current
 - sources/public-review-junit-sqlite-jdbc.md · Public security review of JUnit and sqlite-jdbc · current
 - sources/public-review-kokoro-onnx-0-4-7.md · Public review copy: kokoro-onnx 0.4.7 · current
@@ -178,5 +183,6 @@ One line per record, 161 in all: its file, its title and its status, with the li
 - sources/public-review-quartz-5-1-0.md · Public review copy: Quartz 5.1.0 for a public site built in CI · current
 - sources/public-review-typescript-addendum-v6.md · Public addendum to the TypeScript review: the parser API of 6.0.3 · current
 - sources/public-review-typescript.md · Public security review of TypeScript 6.0.3 and 7.0.2 · current
+- sources/public-review-wrangler-4-171-0.md · Public review copy: wrangler 4.171.0 for Cloudflare Pages deploys from CI · current
 - sources/public-review-xterm-node-pty.md · Public review copy: xterm.js 6.0.0 and node-pty 1.1.0 · current
 - sources/runpod-pricing.md · Runpod pricing page · current

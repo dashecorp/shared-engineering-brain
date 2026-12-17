@@ -12,7 +12,7 @@ Records of other public brains that cite a record here are listed in [inbound.js
 
 - [models](topics/models.md): 4 shard pages
 - [compute](topics/compute.md): 6 shard pages
-- [tools](topics/tools.md): 6 shard pages
+- [tools](topics/tools.md): 7 shard pages
 - [programs](topics/programs.md): 0 current records
 - [plans](topics/plans.md): 1 current records
 - [providers](topics/providers.md): 5 current records
@@ -29,8 +29,9 @@ Records of other public brains that cite a record here are listed in [inbound.js
 - [bundles/compute/runpod/1.md](bundles/compute/runpod/1.md): 29 whole records
 - [bundles/compute/runpod/2.md](bundles/compute/runpod/2.md): 13 whole records
 - [bundles/tools/github.md](bundles/tools/github.md): 1 whole record
+- [bundles/tools/github-actions.md](bundles/tools/github-actions.md): 3 whole records
 - [bundles/tools/maven.md](bundles/tools/maven.md): 2 whole records
-- [bundles/tools/npm.md](bundles/tools/npm.md): 11 whole records
+- [bundles/tools/npm.md](bundles/tools/npm.md): 12 whole records
 - [bundles/tools/nuget.md](bundles/tools/nuget.md): 4 whole records
 - [bundles/tools/pypi.md](bundles/tools/pypi.md): 3 whole records
 - [bundles/tools/tarball.md](bundles/tools/tarball.md): 4 whole records
@@ -43,13 +44,13 @@ Records of other public brains that cite a record here are listed in [inbound.js
 - [bundles/sources/g.md](bundles/sources/g.md): 4 whole records
 - [bundles/sources/m.md](bundles/sources/m.md): 1 whole record
 - [bundles/sources/o.md](bundles/sources/o.md): 10 whole records
-- [bundles/sources/p.md](bundles/sources/p.md): 12 whole records
+- [bundles/sources/p.md](bundles/sources/p.md): 14 whole records
 - [bundles/sources/r.md](bundles/sources/r.md): 1 whole record
 
 ## Datasets
 
 - [data/models.json](data/models.json): 50 records, schema data/models.schema.json
-- [data/tools.json](data/tools.json): 25 records, schema data/tools.schema.json
+- [data/tools.json](data/tools.json): 29 records, schema data/tools.schema.json
 - [data/programs.json](data/programs.json): 0 records, schema data/programs.schema.json
 - [data/plans.json](data/plans.json): 1 records, schema data/plans.schema.json
 - [index/search.json](index/search.json): the word index of the reader kit

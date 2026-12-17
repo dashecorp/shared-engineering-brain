@@ -3,6 +3,258 @@
   "type": "tool",
   "records": [
     {
+      "id": "tool/github-actions/actions/checkout/7.0.1",
+      "type": "tool",
+      "title": "actions/checkout 7.0.1 (GitHub Action)",
+      "summary": "actions/checkout 7.0.1 at its release commit: fetches the repository; by default it leaves the job's token in a Git credentials file that later steps can read.",
+      "aliases": [
+        "actions/checkout",
+        "checkout 7.0.1",
+        "checkout v7",
+        "actions checkout"
+      ],
+      "status": "current",
+      "observed_on": "2026-12-17",
+      "sources": [
+        {
+          "id": "source/public-review-github-actions-core",
+          "retrieved": "2026-12-17T00:27:21Z",
+          "snapshot_sha256": "7e8f95d33a1703e6db008aa0e2b80925be049696b485f4b51636aeda48dc326f",
+          "path": "../../../../../sources/public-review-github-actions-core.md",
+          "read_on": "2026-12-17"
+        }
+      ],
+      "links": [],
+      "unknowns": [],
+      "schema": 1,
+      "ecosystem": "github-actions",
+      "name": "actions/checkout",
+      "version": "7.0.1",
+      "integrity": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "audited": "2026-12-17",
+      "audit": {
+        "install_scripts": 0,
+        "capabilities": [
+          "network",
+          "process-spawn",
+          "file-write"
+        ],
+        "source": "github.com",
+        "source_read": true
+      },
+      "reviewed": "2026-12-17",
+      "reviewer": "review-agent",
+      "verdict": "pass-with-conditions",
+      "evidence": "Tag v7.0.1 and the moving tag v7 resolve to verified commit 3d3c42e5; action.yml and dist/index.js were read as text there. It runs git, or the REST API without git; persist-credentials true writes the token as an extra header into a credentials file for later steps. No other destination. No advisory in the GitHub database, with a positive control.",
+      "notes": "Released 2026-07-20 by GitHub in its own actions organisation. node24 runtime; the post step removes the credentials. The dist bundle was searched, not rebuilt from source.",
+      "risks": [],
+      "conditions": [
+        "Pinned by the full commit SHA above with the version in a comment; a moving tag such as the major tag is not covered.",
+        "persist-credentials false in every job that runs third-party code or holds another secret; token permissions as narrow as the job needs.",
+        "Any new SHA, a patch release included, needs a new review."
+      ],
+      "advisories": [],
+      "lifecycle": "active",
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-12-17"
+      },
+      "provenance": [
+        {
+          "change": "2026-12-17",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "medium",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tool/github-actions/actions/github-script/9.0.0",
+      "type": "tool",
+      "title": "actions/github-script 9.0.0 (GitHub Action)",
+      "summary": "actions/github-script 9.0.0 at its release commit: runs inline JavaScript with an authenticated GitHub client; safe only when the script text takes no event data.",
+      "aliases": [
+        "actions/github-script",
+        "github-script 9.0.0",
+        "github-script v9",
+        "actions github-script"
+      ],
+      "status": "current",
+      "observed_on": "2026-12-17",
+      "sources": [
+        {
+          "id": "source/public-review-github-actions-core",
+          "retrieved": "2026-12-17T00:27:21Z",
+          "snapshot_sha256": "7e8f95d33a1703e6db008aa0e2b80925be049696b485f4b51636aeda48dc326f",
+          "path": "../../../../../sources/public-review-github-actions-core.md",
+          "read_on": "2026-12-17"
+        }
+      ],
+      "links": [],
+      "unknowns": [],
+      "schema": 1,
+      "ecosystem": "github-actions",
+      "name": "actions/github-script",
+      "version": "9.0.0",
+      "integrity": "3a2844b7e9c422d3c10d287c895573f7108da1b3",
+      "audited": "2026-12-17",
+      "audit": {
+        "install_scripts": 0,
+        "capabilities": [
+          "network",
+          "dynamic-code",
+          "process-spawn"
+        ],
+        "source": "github.com",
+        "source_read": true
+      },
+      "reviewed": "2026-12-17",
+      "reviewer": "review-agent",
+      "verdict": "pass-with-conditions",
+      "evidence": "Tags v9.0.0 and v9 resolve to verified commit 3a2844b7; action.yml and dist/index.js were read as text there. The script input runs as an AsyncFunction with github, context, core, exec, glob, io and require in scope; the only destination is the GitHub API or base-url. No advisory in the GitHub database, with a positive control.",
+      "notes": "Released 2026-04-09 by GitHub; the tag object is unsigned, the commit verified. The action adds no sandbox: the risk is the script text. The dist bundle was searched, not rebuilt from source.",
+      "risks": [],
+      "conditions": [
+        "Pinned by the full commit SHA above with the version in a comment; a moving tag such as the major tag is not covered.",
+        "Fixed script text; event values reach it only through env, never through expressions inside script; permissions limited to what it calls; never pull_request_target with code from the pull request.",
+        "Any new SHA, a patch release included, needs a new review."
+      ],
+      "advisories": [],
+      "lifecycle": "active",
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-12-17"
+      },
+      "provenance": [
+        {
+          "change": "2026-12-17",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "medium",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tool/github-actions/actions/setup-node/6.5.0",
+      "type": "tool",
+      "title": "actions/setup-node 6.5.0 (GitHub Action)",
+      "summary": "actions/setup-node 6.5.0, the commit the moving tag v6 points to: downloads Node without a checksum when the runner lacks it, and turns npm caching on by default.",
+      "aliases": [
+        "actions/setup-node",
+        "setup-node 6.5.0",
+        "setup-node v6",
+        "actions setup-node"
+      ],
+      "status": "current",
+      "observed_on": "2026-12-17",
+      "sources": [
+        {
+          "id": "source/public-review-github-actions-core",
+          "retrieved": "2026-12-17T00:27:21Z",
+          "snapshot_sha256": "7e8f95d33a1703e6db008aa0e2b80925be049696b485f4b51636aeda48dc326f",
+          "path": "../../../../../sources/public-review-github-actions-core.md",
+          "read_on": "2026-12-17"
+        }
+      ],
+      "links": [],
+      "unknowns": [],
+      "schema": 1,
+      "ecosystem": "github-actions",
+      "name": "actions/setup-node",
+      "version": "6.5.0",
+      "integrity": "249970729cb0ef3589644e2896645e5dc5ba9c38",
+      "audited": "2026-12-17",
+      "audit": {
+        "install_scripts": 0,
+        "capabilities": [
+          "network",
+          "process-spawn",
+          "file-write"
+        ],
+        "source": "github.com",
+        "source_read": true
+      },
+      "reviewed": "2026-12-17",
+      "reviewer": "review-agent",
+      "verdict": "pass-with-conditions",
+      "evidence": "The moving tag v6 and tag v6.5.0 resolve to verified commit 24997072; action.yml and both dist entries were read as text there. Node comes from the tool cache, else from a manifest on a moving branch or nodejs.org, with no checksum found. npm caching is on by default when package.json names npm. No advisory in the GitHub database, with a positive control.",
+      "notes": "Released 2026-07-14, the last v6 release; v7.2.0 is newer. Its post step saves the cache when the job succeeds. The dist bundles were searched, not rebuilt from source.",
+      "risks": [],
+      "conditions": [
+        "Pinned by the full commit SHA above with the version in a comment; a moving tag such as the major tag is not covered.",
+        "An exact node-version, check-latest false, no mirror; package-manager-cache false and no cache input in any job that holds a deploy token.",
+        "Any new SHA, a patch release included, needs a new review."
+      ],
+      "advisories": [],
+      "lifecycle": "active",
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-12-17"
+      },
+      "provenance": [
+        {
+          "change": "2026-12-17",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "medium",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
       "id": "tool/github/quartz/5.1.0",
       "type": "tool",
       "title": "Quartz 5.1.0 (static site generator, from its Git repository)",
@@ -1168,6 +1420,94 @@
             "by": "writing-agent",
             "model": "claude-opus-5-5",
             "effort": "unknown",
+            "harness": "claude-code",
+            "tokens": {
+              "input": "unknown",
+              "cached_input": "unknown",
+              "output": "unknown"
+            },
+            "cost_usd_api_equivalent": "unknown",
+            "cost_basis": "unknown"
+          },
+          "reviewed": {
+            "by": "review-agent",
+            "model": "unknown",
+            "effort": "unknown",
+            "harness": "unknown",
+            "verdict": "approved"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tool/npm/wrangler/4.171.0",
+      "type": "tool",
+      "title": "wrangler 4.171.0 (Cloudflare Workers and Pages CLI)",
+      "summary": "Wrangler 4.171.0, reviewed only for pages deploy of a static folder from CI: telemetry is on by default and the closure has ranged dependencies, so it passes with a lockfile and telemetry off.",
+      "aliases": [
+        "wrangler",
+        "wrangler 4.171.0",
+        "wrangler 4",
+        "cloudflare wrangler",
+        "wrangler pages deploy"
+      ],
+      "status": "current",
+      "observed_on": "2026-12-17",
+      "sources": [
+        {
+          "id": "source/public-review-wrangler-4-171-0",
+          "retrieved": "2026-12-17T00:27:21Z",
+          "snapshot_sha256": "6e7830274645f96cbf1f9975bf175768b7ed6cf0ca76c2bcaa5474bbf6f12604",
+          "path": "../../../../sources/public-review-wrangler-4-171-0.md",
+          "read_on": "2026-12-17"
+        }
+      ],
+      "links": [],
+      "unknowns": [],
+      "schema": 1,
+      "ecosystem": "npm",
+      "name": "wrangler",
+      "version": "4.171.0",
+      "integrity": "sha512-pXilcA3/5anwhJxMXvkI+FAG6s4zReAMdIVqprK14duLgAoV6/CLBsg1Zl30nUuflUCMiIWJzDvAUiFSNJDi3w==",
+      "audited": "2026-12-17",
+      "audit": {
+        "install_scripts": 0,
+        "capabilities": [
+          "network",
+          "process-spawn",
+          "telemetry",
+          "file-write"
+        ],
+        "source": "registry.npmjs.org",
+        "source_read": true
+      },
+      "reviewed": "2026-12-17",
+      "reviewer": "review-agent",
+      "verdict": "pass-with-conditions",
+      "evidence": "Tarball sha512 recomputed and equal to the registry; SLSA provenance names the vendor's monorepo commit c7e9f258 and its release workflow. The bundle was searched for destinations: the API, a telemetry endpoint (on by default, CI too), an npm update check and opt-in error reports. Closure of 133 packages: npm audit 0, OSV 0 with a positive control. Nothing was installed or run.",
+      "notes": "Published 2026-12-03 by trusted publishing. The first release whose closure locks ws 8.23.1, past GHSA-37g9-w4hg-h9qr, which 4.170.0 carries. pages deploy uploads every file of the folder except a short ignore list. Install scripts in the closure: esbuild, workerd, fsevents.",
+      "risks": [],
+      "conditions": [
+        "Exact devDependency with a committed lockfile, installed by npm ci --ignore-scripts in a step without the token; the deploy runs the installed binary. A one-off npx download is not covered.",
+        "WRANGLER_SEND_METRICS=false and WRANGLER_HIDE_BANNER=true on every run; error reports, CLOUDFLARE_API_BASE_URL and its older alias CF_API_BASE_URL unset.",
+        "A token limited to Pages edit on one account, with the account id set, given only to the deploy step and never to code from a fork's pull request, so never in a pull_request_target job that checks out its head.",
+        "The deployed folder holds only the public site; no functions folder or _worker.js in the working folder; no Git token left on disk; an existing Pages project named by --project-name (a new project can turn into a Workers deploy, which is not covered).",
+        "Any version, lockfile or command change needs a new review."
+      ],
+      "advisories": [],
+      "lifecycle": "active",
+      "review": {
+        "state": "agent-reviewed",
+        "by": "review-agent",
+        "date": "2026-12-17"
+      },
+      "provenance": [
+        {
+          "change": "2026-12-17",
+          "written": {
+            "by": "writing-agent",
+            "model": "claude-opus-5-5",
+            "effort": "medium",
             "harness": "claude-code",
             "tokens": {
               "input": "unknown",

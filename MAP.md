@@ -98,6 +98,9 @@
 - [Google (Gemini Developer API)](records/provider/google.md) — current
 - [OpenAI](records/provider/openai.md) — current
 - [Runpod](records/provider/runpod.md) — current
+- [actions/checkout 7.0.1 (GitHub Action)](records/tool/github-actions/actions/checkout/7.0.1.md) — current
+- [actions/github-script 9.0.0 (GitHub Action)](records/tool/github-actions/actions/github-script/9.0.0.md) — current
+- [actions/setup-node 6.5.0 (GitHub Action)](records/tool/github-actions/actions/setup-node/6.5.0.md) — current
 - [Quartz 5.1.0 (static site generator, from its Git repository)](records/tool/github/quartz/5.1.0.md) — current
 - [JUnit console standalone 6.1.3](records/tool/maven/org.junit.platform/junit-platform-console-standalone/6.1.3.md) — current
 - [xerial sqlite-jdbc 3.54.1.0](records/tool/maven/org.xerial/sqlite-jdbc/3.54.1.0.md) — current
@@ -110,6 +113,7 @@
 - [Pseudo-terminal package node-pty 1.1.0 (Windows ConPTY)](records/tool/npm/node-pty/1.1.0.md) — current
 - [puppeteer 25.19.0 (headless Chrome driver)](records/tool/npm/puppeteer/25.19.0.md) — current
 - [typescript 6.0.3 (tsc and parser)](records/tool/npm/typescript/6.0.3.md) — current
+- [wrangler 4.171.0 (Cloudflare Workers and Pages CLI)](records/tool/npm/wrangler/4.171.0.md) — current
 - [@xterm/addon-fit 0.11.0 (xterm.js fit add-on)](records/tool/npm/xterm/addon-fit/0.11.0.md) — current
 - [@xterm/xterm 6.0.0 (terminal emulator for the browser)](records/tool/npm/xterm/xterm/6.0.0.md) — current
 - [Microsoft.Data.Sqlite 10.0.15](records/tool/nuget/microsoft.data.sqlite/10.0.15.md) — current

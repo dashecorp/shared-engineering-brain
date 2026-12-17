@@ -11,5 +11,6 @@ tool/npm/mermaid/12.3.0 | mermaid 12.3.0 (diagrams, rendered at build time) | Me
 tool/npm/node-pty/1.1.0 | Pseudo-terminal package node-pty 1.1.0 (Windows ConPTY) | On Windows, the prebuilt add-ons of node-pty 1.1.0 are unsigned and were reject… | 2026-12-16
 tool/npm/puppeteer/25.19.0 | puppeteer 25.19.0 (headless Chrome driver) | Puppeteer 25.19.0 as the browser driver of the Mermaid render job: its postinst… | 2026-12-16
 tool/npm/typescript/6.0.3 | typescript 6.0.3 (tsc and parser) | TypeScript 6.0.3, the last JavaScript release: one package, no dependencies, no… | 2026-12-15
+tool/npm/wrangler/4.171.0 | wrangler 4.171.0 (Cloudflare Workers and Pages CLI) | Wrangler 4.171.0, reviewed only for pages deploy of a static folder from CI: te… | 2026-12-17
 tool/npm/xterm/addon-fit/0.11.0 | @xterm/addon-fit 0.11.0 (xterm.js fit add-on) | The xterm.js fit add-on 0.11.0: measures the container and resizes the terminal… | 2026-12-16
 tool/npm/xterm/xterm/6.0.0 | @xterm/xterm 6.0.0 (terminal emulator for the browser) | xterm.js 6.0.0, a terminal emulator that runs in a web page: no network, eval o… | 2026-12-16
