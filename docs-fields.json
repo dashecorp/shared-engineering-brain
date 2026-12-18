@@ -68,6 +68,16 @@
         "public/records/compute/runpod/rtx-pro-6000-secure.md"
       ]
     },
+    "bundles/harnesses.md": {
+      "title": "Bundle: harnesses",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/harness/anthropic/claude-code.md",
+        "public/records/harness/openai/codex.md"
+      ]
+    },
     "bundles/models/anthropic/1.md": {
       "title": "Bundle: models, provider anthropic, part 1 of 2",
       "kind": "reference",
@@ -216,7 +226,18 @@
       "owner": "shared-engineering-brain",
       "describes": [
         "public/sources/chatgpt-learn-auth.md",
-        "public/sources/chatgpt-learn-pricing.md"
+        "public/sources/chatgpt-learn-pricing.md",
+        "public/sources/claude-code-changelog.md",
+        "public/sources/claude-code-context-window.md",
+        "public/sources/claude-code-mcp.md",
+        "public/sources/claude-code-memory.md",
+        "public/sources/claude-code-skills.md",
+        "public/sources/codex-agents-md.md",
+        "public/sources/codex-config-advanced.md",
+        "public/sources/codex-mcp.md",
+        "public/sources/codex-memories.md",
+        "public/sources/codex-releases.md",
+        "public/sources/codex-skills.md"
       ]
     },
     "bundles/sources/d.md": {
@@ -526,6 +547,16 @@
         "public/records/compute/runpod/rtx-pro-6000-secure.md"
       ]
     },
+    "topics/harnesses.md": {
+      "title": "harnesses",
+      "kind": "reference",
+      "status": "current",
+      "owner": "shared-engineering-brain",
+      "describes": [
+        "public/records/harness/anthropic/claude-code.md",
+        "public/records/harness/openai/codex.md"
+      ]
+    },
     "topics/index.md": {
       "title": "Map of the Shared Engineering Brain",
       "kind": "reference",
@@ -574,6 +605,8 @@
         "public/records/compute/runpod/rtx-a6000-secure.md",
         "public/records/compute/runpod/rtx-pro-6000-community.md",
         "public/records/compute/runpod/rtx-pro-6000-secure.md",
+        "public/records/harness/anthropic/claude-code.md",
+        "public/records/harness/openai/codex.md",
         "public/records/model/anthropic/claude-fable-5-1.md",
         "public/records/model/anthropic/claude-fable-5-2.md",
         "public/records/model/anthropic/claude-fable-5.md",
@@ -665,6 +698,17 @@
         "public/sources/anthropic-rate-limits.md",
         "public/sources/chatgpt-learn-auth.md",
         "public/sources/chatgpt-learn-pricing.md",
+        "public/sources/claude-code-changelog.md",
+        "public/sources/claude-code-context-window.md",
+        "public/sources/claude-code-mcp.md",
+        "public/sources/claude-code-memory.md",
+        "public/sources/claude-code-skills.md",
+        "public/sources/codex-agents-md.md",
+        "public/sources/codex-config-advanced.md",
+        "public/sources/codex-mcp.md",
+        "public/sources/codex-memories.md",
+        "public/sources/codex-releases.md",
+        "public/sources/codex-skills.md",
         "public/sources/deepseek-chat-api.md",
         "public/sources/deepseek-pricing.md",
         "public/sources/deepseek-rate-limit.md",
@@ -884,6 +928,17 @@
         "public/sources/anthropic-rate-limits.md",
         "public/sources/chatgpt-learn-auth.md",
         "public/sources/chatgpt-learn-pricing.md",
+        "public/sources/claude-code-changelog.md",
+        "public/sources/claude-code-context-window.md",
+        "public/sources/claude-code-mcp.md",
+        "public/sources/claude-code-memory.md",
+        "public/sources/claude-code-skills.md",
+        "public/sources/codex-agents-md.md",
+        "public/sources/codex-config-advanced.md",
+        "public/sources/codex-mcp.md",
+        "public/sources/codex-memories.md",
+        "public/sources/codex-releases.md",
+        "public/sources/codex-skills.md",
         "public/sources/deepseek-chat-api.md",
         "public/sources/deepseek-pricing.md",
         "public/sources/deepseek-rate-limit.md",
@@ -939,7 +994,18 @@
       "owner": "shared-engineering-brain",
       "describes": [
         "public/sources/chatgpt-learn-auth.md",
-        "public/sources/chatgpt-learn-pricing.md"
+        "public/sources/chatgpt-learn-pricing.md",
+        "public/sources/claude-code-changelog.md",
+        "public/sources/claude-code-context-window.md",
+        "public/sources/claude-code-mcp.md",
+        "public/sources/claude-code-memory.md",
+        "public/sources/claude-code-skills.md",
+        "public/sources/codex-agents-md.md",
+        "public/sources/codex-config-advanced.md",
+        "public/sources/codex-mcp.md",
+        "public/sources/codex-memories.md",
+        "public/sources/codex-releases.md",
+        "public/sources/codex-skills.md"
       ]
     },
     "topics/sources/d.md": {

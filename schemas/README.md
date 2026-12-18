@@ -16,6 +16,7 @@ JSON Schema, draft 2020-12, schema version 1. The envelope holds the fields ever
 | `tool.schema.json` | A security review of one tool at one exact version | `records/tool/<ecosystem>/<name>/<version>.md` |
 | `program.schema.json` | The public terms of a startup program | `records/program/<provider>/<name>.md` |
 | `plan.schema.json` | The public terms of a provider's subscription plan: prices, seats, sign-in, sharing and device rules, usage limits, included tools and admin controls | `records/plan/<provider>/<name>.md` |
+| `harness.schema.json` | How an AI agent harness behaves at one release, from its vendor's documentation: instruction files and their order, caps, imports, built-in memory, MCP client, skills and what reloads after a compact. No `x-null-means`: every null is an unknown | `records/harness/<provider>/<name>.md` |
 | `review.schema.json` | The `review` block the publish job adds to each exported record | |
 | `provenance.schema.json` | The `provenance` block the publish job adds to each exported record | |
 | `inbound.schema.json` | `inbound.json`: the records of other public brains that cite a record here (not a record) | `inbound.json` |

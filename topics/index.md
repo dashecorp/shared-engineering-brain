@@ -1,6 +1,6 @@
 # Map of the Shared Engineering Brain
 
-One line per record, 167 in all: its file, its title and its status, with the lifecycle of a record that has one. A superseded record names the file of the record that supersedes it. The current record holds what is true now; a superseded one holds what was true before. Paths are relative to the root of the release. pipeline/compile.mjs builds this page from the records with every release; MAP.md is the map of the Brain Standard.
+One line per record, 180 in all: its file, its title and its status, with the lifecycle of a record that has one. A superseded record names the file of the record that supersedes it. The current record holds what is true now; a superseded one holds what was true before. Paths are relative to the root of the release. pipeline/compile.mjs builds this page from the records with every release; MAP.md is the map of the Brain Standard.
 
 ## model (50)
 
@@ -136,6 +136,11 @@ One line per record, 167 in all: its file, its title and its status, with the li
 
 - records/plan/openai/chatgpt-business.md · ChatGPT Business · current, available
 
+## harness (2)
+
+- records/harness/anthropic/claude-code.md · Claude Code · current
+- records/harness/openai/codex.md · Codex CLI · current
+
 ## provider (5)
 
 - records/provider/anthropic.md · Anthropic · current
@@ -144,7 +149,7 @@ One line per record, 167 in all: its file, its title and its status, with the li
 - records/provider/openai.md · OpenAI · current
 - records/provider/runpod.md · Runpod · current
 
-## source (40)
+## source (51)
 
 - sources/anthropic-deprecations.md · Anthropic model deprecations · current
 - sources/anthropic-models.md · Anthropic models overview and model pages · current
@@ -152,6 +157,17 @@ One line per record, 167 in all: its file, its title and its status, with the li
 - sources/anthropic-rate-limits.md · Anthropic API rate limits · current
 - sources/chatgpt-learn-auth.md · Codex authentication page · current
 - sources/chatgpt-learn-pricing.md · ChatGPT and Codex pricing page · current
+- sources/claude-code-changelog.md · Claude Code changelog · current
+- sources/claude-code-context-window.md · Claude Code context window page · current
+- sources/claude-code-mcp.md · Claude Code MCP page · current
+- sources/claude-code-memory.md · Claude Code memory page · current
+- sources/claude-code-skills.md · Claude Code skills page · current
+- sources/codex-agents-md.md · Codex AGENTS.md page · current
+- sources/codex-config-advanced.md · Codex advanced configuration page · current
+- sources/codex-mcp.md · Codex MCP page · current
+- sources/codex-memories.md · Codex memories page · current
+- sources/codex-releases.md · Codex releases on GitHub · current
+- sources/codex-skills.md · Codex skills page · current
 - sources/deepseek-chat-api.md · DeepSeek chat completion API reference · current
 - sources/deepseek-pricing.md · DeepSeek models and pricing · current
 - sources/deepseek-rate-limit.md · DeepSeek rate limit and isolation · current

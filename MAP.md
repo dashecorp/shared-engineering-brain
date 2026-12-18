@@ -42,6 +42,8 @@
 - [Runpod RTX A6000, Secure Cloud](records/compute/runpod/rtx-a6000-secure.md) — current
 - [Runpod RTX Pro 6000, Community Cloud](records/compute/runpod/rtx-pro-6000-community.md) — current
 - [Runpod RTX Pro 6000, Secure Cloud](records/compute/runpod/rtx-pro-6000-secure.md) — current
+- [Claude Code](records/harness/anthropic/claude-code.md) — current
+- [Codex CLI](records/harness/openai/codex.md) — current
 - [Claude Fable 5](records/model/anthropic/claude-fable-5.md) — current
 - [Claude Fable 5.1](records/model/anthropic/claude-fable-5-1.md) — current
 - [Claude Fable 5.2](records/model/anthropic/claude-fable-5-2.md) — current

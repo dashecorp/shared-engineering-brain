@@ -37,14 +37,14 @@ import { basename, dirname, isAbsolute, join, relative, resolve, sep } from 'nod
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 
-export const KIT_VERSION = '1.3.0';
+export const KIT_VERSION = '1.4.0';
 // The release format this kit reads, as index/search.json states it under
 // "format" (brain.json states the same under "brain", design 6.6). An index
 // of another format is refused with a message that says so.
 export const FORMAT = 1;
 export const BUDGET = 1200; // bytes of one answer (design 6.2)
 export const MAX_RESULTS = 5;
-export const TYPES = ['model', 'compute', 'tool', 'program', 'plan', 'provider', 'source'];
+export const TYPES = ['model', 'compute', 'tool', 'program', 'plan', 'harness', 'provider', 'source'];
 // The types of a private set (#127), never in the public brain: fact,
 // decision and lesson records, and section, one cut of a Markdown file made
 // by the docs converter (pipeline/corpus.mjs). The kit reads an export of
@@ -178,6 +178,7 @@ export const CARD_FIRST = new Map([
   ['source', [...CARD_HEAD, 'url', 'domains']],
   ['provider', [...CARD_HEAD, 'pages']],
   ['plan', [...CARD_HEAD, 'lifecycle', 'prices', 'seats', 'sign_in', 'sharing', 'devices']],
+  ['harness', [...CARD_HEAD, 'version', 'instruction_files', 'size_limit', 'imports']],
   ['fact', [...CARD_HEAD, 'superseded_by']],
   ['decision', [...CARD_HEAD, 'decided_on', 'decided_by', 'superseded_by']],
   ['lesson', [...CARD_HEAD, 'learned_on', 'superseded_by']],
@@ -279,7 +280,7 @@ function internal(error) {
 const SEGMENT = '[a-z0-9_][a-z0-9._-]*';
 // A record of a private set may sit deeper: a section's id holds the path of
 // its file and its heading.
-const RECORD_PATH = new RegExp(`^(?:records/(?:model|compute|tool|program|plan|provider)(?:/${SEGMENT}){1,4}|records/(?:${SET_TYPES.join('|')})(?:/${SEGMENT}){1,8}|sources/${SEGMENT})\\.md$`);
+const RECORD_PATH = new RegExp(`^(?:records/(?:model|compute|tool|program|plan|harness|provider)(?:/${SEGMENT}){1,4}|records/(?:${SET_TYPES.join('|')})(?:/${SEGMENT}){1,8}|sources/${SEGMENT})\\.md$`);
 export function isRecordPath(path) {
   return typeof path === 'string' && RECORD_PATH.test(path) && !path.split('/').some((part) => /^\.+$/.test(part));
 }

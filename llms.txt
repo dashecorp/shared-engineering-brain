@@ -1,6 +1,6 @@
 # Shared Engineering Brain
 
-> Small, sourced fact records: model limits, prices and lifecycle, GPU rental rates, tool security reviews at an exact version, startup programs, the terms of subscription plans, and the sources they come from. Each record states what a source said on a date.
+> Small, sourced fact records: model limits, prices and lifecycle, GPU rental rates, tool security reviews at an exact version, startup programs, the terms of subscription plans, how AI agent harnesses load instructions and memory, and the sources they come from. Each record states what a source said on a date.
 
 The router is [BRAIN.md](BRAIN.md). Paths are relative to the root of this release. Topic pages list current records; a record's file is records/{id}.md, and the file of source/{name} is sources/{name}.md.
 
@@ -15,6 +15,7 @@ Records of other public brains that cite a record here are listed in [inbound.js
 - [tools](topics/tools.md): 7 shard pages
 - [programs](topics/programs.md): 0 current records
 - [plans](topics/plans.md): 1 current records
+- [harnesses](topics/harnesses.md): 2 current records
 - [providers](topics/providers.md): 5 current records
 - [sources](topics/sources.md): 8 shard pages
 
@@ -37,9 +38,10 @@ Records of other public brains that cite a record here are listed in [inbound.js
 - [bundles/tools/tarball.md](bundles/tools/tarball.md): 4 whole records
 - [bundles/programs.md](bundles/programs.md): 0 whole records
 - [bundles/plans.md](bundles/plans.md): 1 whole record
+- [bundles/harnesses.md](bundles/harnesses.md): 2 whole records
 - [bundles/providers.md](bundles/providers.md): 5 whole records
 - [bundles/sources/a.md](bundles/sources/a.md): 4 whole records
-- [bundles/sources/c.md](bundles/sources/c.md): 2 whole records
+- [bundles/sources/c.md](bundles/sources/c.md): 13 whole records
 - [bundles/sources/d.md](bundles/sources/d.md): 4 whole records
 - [bundles/sources/g.md](bundles/sources/g.md): 4 whole records
 - [bundles/sources/m.md](bundles/sources/m.md): 1 whole record
@@ -53,6 +55,7 @@ Records of other public brains that cite a record here are listed in [inbound.js
 - [data/tools.json](data/tools.json): 29 records, schema data/tools.schema.json
 - [data/programs.json](data/programs.json): 0 records, schema data/programs.schema.json
 - [data/plans.json](data/plans.json): 1 records, schema data/plans.schema.json
+- [data/harnesses.json](data/harnesses.json): 2 records, schema data/harnesses.schema.json
 - [index/search.json](index/search.json): the word index of the reader kit
 
 ## Optional
