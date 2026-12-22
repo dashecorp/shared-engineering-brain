@@ -14,6 +14,16 @@
     {
       "brain": "diagram-contracts",
       "repository": "dashecorp/diagram-contracts",
+      "commit": "a0b58aa5060322599503cb342081504f47d0513a",
+      "record": "brain/records/java-worker-results.md",
+      "file": "https://github.com/dashecorp/diagram-contracts/blob/a0b58aa5060322599503cb342081504f47d0513a/brain/records/java-worker-results.md",
+      "target": "provider/deepseek",
+      "site": "https://brains.dashecorp.com/diagram-contracts/records/java-worker-results",
+      "sha256": "da7160a181c45d8b39a74c668394bef15c6723ab53e486ed39d8953ac750dc94"
+    },
+    {
+      "brain": "diagram-contracts",
+      "repository": "dashecorp/diagram-contracts",
       "commit": "e202ccf5fe344100b91cbfc228921f432013b07c",
       "record": "brain/records/sqlite-pins.md",
       "file": "https://github.com/dashecorp/diagram-contracts/blob/e202ccf5fe344100b91cbfc228921f432013b07c/brain/records/sqlite-pins.md",
