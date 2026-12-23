@@ -99,11 +99,10 @@
         "public/records/model/anthropic/claude-opus-4-8.md",
         "public/records/model/anthropic/claude-opus-4.md",
         "public/records/model/anthropic/claude-opus-5-5.md",
+        "public/records/model/anthropic/claude-opus-5-6.md",
         "public/records/model/anthropic/claude-opus-5.md",
         "public/records/model/anthropic/claude-sonnet-4-5.md",
-        "public/records/model/anthropic/claude-sonnet-4-6.md",
-        "public/records/model/anthropic/claude-sonnet-4.md",
-        "public/records/model/anthropic/claude-sonnet-5.md"
+        "public/records/model/anthropic/claude-sonnet-4.md"
       ]
     },
     "bundles/models/anthropic/2.md": {
@@ -112,7 +111,10 @@
       "status": "current",
       "owner": "shared-engineering-brain",
       "describes": [
-        "public/records/model/anthropic/claude-sonnet-5-5.md"
+        "public/records/model/anthropic/claude-sonnet-4-6.md",
+        "public/records/model/anthropic/claude-sonnet-5-5.md",
+        "public/records/model/anthropic/claude-sonnet-5-6.md",
+        "public/records/model/anthropic/claude-sonnet-5.md"
       ]
     },
     "bundles/models/deepseek.md": {
@@ -622,11 +624,13 @@
         "public/records/model/anthropic/claude-opus-4-8.md",
         "public/records/model/anthropic/claude-opus-4.md",
         "public/records/model/anthropic/claude-opus-5-5.md",
+        "public/records/model/anthropic/claude-opus-5-6.md",
         "public/records/model/anthropic/claude-opus-5.md",
         "public/records/model/anthropic/claude-sonnet-4-5.md",
         "public/records/model/anthropic/claude-sonnet-4-6.md",
         "public/records/model/anthropic/claude-sonnet-4.md",
         "public/records/model/anthropic/claude-sonnet-5-5.md",
+        "public/records/model/anthropic/claude-sonnet-5-6.md",
         "public/records/model/anthropic/claude-sonnet-5.md",
         "public/records/model/deepseek/deepseek-flash.md",
         "public/records/model/deepseek/deepseek-v4-pro.md",
@@ -766,11 +770,13 @@
         "public/records/model/anthropic/claude-opus-4-8.md",
         "public/records/model/anthropic/claude-opus-4.md",
         "public/records/model/anthropic/claude-opus-5-5.md",
+        "public/records/model/anthropic/claude-opus-5-6.md",
         "public/records/model/anthropic/claude-opus-5.md",
         "public/records/model/anthropic/claude-sonnet-4-5.md",
         "public/records/model/anthropic/claude-sonnet-4-6.md",
         "public/records/model/anthropic/claude-sonnet-4.md",
         "public/records/model/anthropic/claude-sonnet-5-5.md",
+        "public/records/model/anthropic/claude-sonnet-5-6.md",
         "public/records/model/anthropic/claude-sonnet-5.md",
         "public/records/model/deepseek/deepseek-flash.md",
         "public/records/model/deepseek/deepseek-v4-pro.md",
@@ -824,11 +830,13 @@
         "public/records/model/anthropic/claude-opus-4-8.md",
         "public/records/model/anthropic/claude-opus-4.md",
         "public/records/model/anthropic/claude-opus-5-5.md",
+        "public/records/model/anthropic/claude-opus-5-6.md",
         "public/records/model/anthropic/claude-opus-5.md",
         "public/records/model/anthropic/claude-sonnet-4-5.md",
         "public/records/model/anthropic/claude-sonnet-4-6.md",
         "public/records/model/anthropic/claude-sonnet-4.md",
         "public/records/model/anthropic/claude-sonnet-5-5.md",
+        "public/records/model/anthropic/claude-sonnet-5-6.md",
         "public/records/model/anthropic/claude-sonnet-5.md"
       ]
     },

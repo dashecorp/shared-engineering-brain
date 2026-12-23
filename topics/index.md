@@ -1,8 +1,8 @@
 # Map of the Shared Engineering Brain
 
-One line per record, 180 in all: its file, its title and its status, with the lifecycle of a record that has one. A superseded record names the file of the record that supersedes it. The current record holds what is true now; a superseded one holds what was true before. Paths are relative to the root of the release. pipeline/compile.mjs builds this page from the records with every release; MAP.md is the map of the Brain Standard.
+One line per record, 182 in all: its file, its title and its status, with the lifecycle of a record that has one. A superseded record names the file of the record that supersedes it. The current record holds what is true now; a superseded one holds what was true before. Paths are relative to the root of the release. pipeline/compile.mjs builds this page from the records with every release; MAP.md is the map of the Brain Standard.
 
-## model (50)
+## model (52)
 
 - records/model/anthropic/claude-fable-5-1.md · Claude Fable 5.1 · current, active
 - records/model/anthropic/claude-fable-5-2.md · Claude Fable 5.2 · current, active
@@ -13,17 +13,19 @@ One line per record, 180 in all: its file, its title and its status, with the li
 - records/model/anthropic/claude-mythos-5-2.md · Claude Mythos 5.2 · current, active
 - records/model/anthropic/claude-mythos-5.md · Claude Mythos 5 · current, active
 - records/model/anthropic/claude-opus-4-1.md · Claude Opus 4.1 · current, retired
-- records/model/anthropic/claude-opus-4-5.md · Claude Opus 4.5 · current, active
+- records/model/anthropic/claude-opus-4-5.md · Claude Opus 4.5 · current, deprecated
 - records/model/anthropic/claude-opus-4-6.md · Claude Opus 4.6 · current, active
 - records/model/anthropic/claude-opus-4-7.md · Claude Opus 4.7 · current, active
 - records/model/anthropic/claude-opus-4-8.md · Claude Opus 4.8 · current, active
 - records/model/anthropic/claude-opus-4.md · Claude Opus 4 · current, retired
 - records/model/anthropic/claude-opus-5-5.md · Claude Opus 5.5 · current, active
+- records/model/anthropic/claude-opus-5-6.md · Claude Opus 5.6 · current, active
 - records/model/anthropic/claude-opus-5.md · Claude Opus 5 · current, active
-- records/model/anthropic/claude-sonnet-4-5.md · Claude Sonnet 4.5 · current, deprecated
+- records/model/anthropic/claude-sonnet-4-5.md · Claude Sonnet 4.5 · current, retired
 - records/model/anthropic/claude-sonnet-4-6.md · Claude Sonnet 4.6 · current, active
 - records/model/anthropic/claude-sonnet-4.md · Claude Sonnet 4 · current, retired
 - records/model/anthropic/claude-sonnet-5-5.md · Claude Sonnet 5.5 · current, active
+- records/model/anthropic/claude-sonnet-5-6.md · Claude Sonnet 5.6 · current, active
 - records/model/anthropic/claude-sonnet-5.md · Claude Sonnet 5 · current, active
 - records/model/deepseek/deepseek-flash.md · DeepSeek Flash · current, active
 - records/model/deepseek/deepseek-v4-pro.md · DeepSeek V4 Pro · current, active

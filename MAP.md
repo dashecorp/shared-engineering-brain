@@ -60,11 +60,13 @@
 - [Claude Opus 4.8](records/model/anthropic/claude-opus-4-8.md) — current
 - [Claude Opus 5](records/model/anthropic/claude-opus-5.md) — current
 - [Claude Opus 5.5](records/model/anthropic/claude-opus-5-5.md) — current
+- [Claude Opus 5.6](records/model/anthropic/claude-opus-5-6.md) — current
 - [Claude Sonnet 4](records/model/anthropic/claude-sonnet-4.md) — current
 - [Claude Sonnet 4.5](records/model/anthropic/claude-sonnet-4-5.md) — current
 - [Claude Sonnet 4.6](records/model/anthropic/claude-sonnet-4-6.md) — current
 - [Claude Sonnet 5](records/model/anthropic/claude-sonnet-5.md) — current
 - [Claude Sonnet 5.5](records/model/anthropic/claude-sonnet-5-5.md) — current
+- [Claude Sonnet 5.6](records/model/anthropic/claude-sonnet-5-6.md) — current
 - [DeepSeek Flash](records/model/deepseek/deepseek-flash.md) — current
 - [DeepSeek V4 Pro](records/model/deepseek/deepseek-v4-pro.md) — current
 - [Gemini 2.5 Flash](records/model/google/gemini-2.5-flash.md) — current

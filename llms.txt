@@ -21,8 +21,8 @@ Records of other public brains that cite a record here are listed in [inbound.js
 
 ## Bundles
 
-- [bundles/models/anthropic/1.md](bundles/models/anthropic/1.md): 20 whole records
-- [bundles/models/anthropic/2.md](bundles/models/anthropic/2.md): 1 whole record
+- [bundles/models/anthropic/1.md](bundles/models/anthropic/1.md): 19 whole records
+- [bundles/models/anthropic/2.md](bundles/models/anthropic/2.md): 4 whole records
 - [bundles/models/deepseek.md](bundles/models/deepseek.md): 2 whole records
 - [bundles/models/google.md](bundles/models/google.md): 11 whole records
 - [bundles/models/openai/1.md](bundles/models/openai/1.md): 15 whole records
@@ -51,7 +51,7 @@ Records of other public brains that cite a record here are listed in [inbound.js
 
 ## Datasets
 
-- [data/models.json](data/models.json): 50 records, schema data/models.schema.json
+- [data/models.json](data/models.json): 52 records, schema data/models.schema.json
 - [data/tools.json](data/tools.json): 29 records, schema data/tools.schema.json
 - [data/programs.json](data/programs.json): 0 records, schema data/programs.schema.json
 - [data/plans.json](data/plans.json): 1 records, schema data/plans.schema.json
