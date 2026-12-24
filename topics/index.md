@@ -1,6 +1,6 @@
 # Map of the Shared Engineering Brain
 
-One line per record, 182 in all: its file, its title and its status, with the lifecycle of a record that has one. A superseded record names the file of the record that supersedes it. The current record holds what is true now; a superseded one holds what was true before. Paths are relative to the root of the release. pipeline/compile.mjs builds this page from the records with every release; MAP.md is the map of the Brain Standard.
+One line per record, 184 in all: its file, its title and its status, with the lifecycle of a record that has one. A superseded record names the file of the record that supersedes it. The current record holds what is true now; a superseded one holds what was true before. Paths are relative to the root of the release. pipeline/compile.mjs builds this page from the records with every release; MAP.md is the map of the Brain Standard.
 
 ## model (52)
 
@@ -151,9 +151,11 @@ One line per record, 182 in all: its file, its title and its status, with the li
 - records/provider/openai.md · OpenAI · current
 - records/provider/runpod.md · Runpod · current
 
-## source (51)
+## source (53)
 
+- sources/anthropic-batch-processing.md · Anthropic batch processing page · current
 - sources/anthropic-deprecations.md · Anthropic model deprecations · current
+- sources/anthropic-fast-mode.md · Anthropic fast mode page · current
 - sources/anthropic-models.md · Anthropic models overview and model pages · current
 - sources/anthropic-pricing.md · Anthropic pricing page (Claude API) · current
 - sources/anthropic-rate-limits.md · Anthropic API rate limits · current

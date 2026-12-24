@@ -1,6 +1,61 @@
 # Bundle: sources, first letter of the name a
 
-Whole records of type source in id order, 4 records from source/anthropic-deprecations to source/anthropic-rate-limits. Each record follows a heading that names its id, as its file reads in this release; a relative link in a record is relative to that file.
+Whole records of type source in id order, 6 records from source/anthropic-batch-processing to source/anthropic-rate-limits. Each record follows a heading that names its id, as its file reads in this release; a relative link in a record is relative to that file.
+
+## source/anthropic-batch-processing
+
+---
+id: source/anthropic-batch-processing
+type: source
+title: Anthropic batch processing page
+summary: "Message Batches API guide: batch limits, the beta header for up to 300,000 output tokens, and two Claude models on which that header does not work."
+aliases: [claude message batches, anthropic batch api, extended output]
+status: current
+observed_on: 2026-12-23
+sources: []
+links: []
+unknowns: []
+schema: 1
+url: https://platform.claude.com/docs/en/build-with-claude/batch-processing
+domains: [platform.claude.com]
+feeds: [model]
+fetch:
+  method: plain
+  machine_readable: https://platform.claude.com/docs/en/build-with-claude/batch-processing.md
+extract: "The section on extended output gives the beta header that raises a batch request from 128,000 to 300,000 output tokens, and names two models, Claude Opus 5.6 and Claude Sonnet 5.6, on which a request above 128,000 fails even with the header. The page does not list the models on which the header works; it points to another page for that."
+verify: "The Max output note of the models overview lists the models with 300K batch output; the two models named here must be absent from it."
+cadence: daily
+watch_for: "Batch prices are taken from the pricing page, not from here. Only the two 5.6 records cite this page; the other Claude records take their batch limit from the models overview."
+review:
+  state: agent-reviewed
+  by: review-agent
+  date: "2026-12-24"
+provenance:
+  - change: "2026-12-24"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-6"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
+---
+
+Recipe, as run on 2026-12-23: a plain HTTPS GET of the Markdown version returns text/markdown; the limit is in the prose under the extended output heading, not in a table.
+
+Snapshot, byte for byte: the characters `==>`, one space, the URL `https://platform.claude.com/docs/en/build-with-claude/batch-processing.md`, one LF, then the page text decoded as UTF-8 with a leading BOM dropped, with CRLF and then any lone CR replaced by LF, put in Unicode NFC, with trailing whitespace (what Python str.rstrip removes) cut from every line, with blank lines before the first and after the last non-blank line dropped and every run of blank lines cut to one, and ending in one LF. The SHA-256 of these UTF-8 bytes is the snapshot_sha256 that fact records cite.
+
+Every request of this recipe was made with curl 8.7.1 and its default user agent, curl/8.7.1, with no other header, following redirects.
 
 ## source/anthropic-deprecations
 
@@ -75,6 +130,61 @@ Snapshot, byte for byte: the characters `==>`, one space, the URL `https://platf
 
 Every request of this recipe was made with curl 8.4.0 and its default user agent, curl/8.4.0, with no other header, following redirects. The requests of 2026-12-23 were made the same way with curl 8.7.1.
 
+## source/anthropic-fast-mode
+
+---
+id: source/anthropic-fast-mode
+type: source
+title: Anthropic fast mode page
+summary: "Fast mode guide: which Claude models have fast mode on which platform, its status per model and its prices."
+aliases: [claude fast mode, anthropic fast mode]
+status: current
+observed_on: 2026-12-23
+sources: []
+links: []
+unknowns: []
+schema: 1
+url: https://platform.claude.com/docs/en/build-with-claude/fast-mode
+domains: [platform.claude.com]
+feeds: [model]
+fetch:
+  method: plain
+  machine_readable: https://platform.claude.com/docs/en/build-with-claude/fast-mode.md
+extract: "The Availability section has one table per platform with the API, the status and the models. The Pricing section gives fast input and output prices per model and says that Google sets them where Google manages Claude on Google Cloud."
+verify: "The prices are compared with the Fast mode table of the pricing page; the pricing page wins a disagreement."
+cadence: daily
+watch_for: "The price table does not name platforms: a model can have a price there and no fast mode on the Claude API, as Opus 5.6 on 2026-12-23. Where Google manages Claude on Google Cloud, Google sets the price and this page does not give it."
+review:
+  state: agent-reviewed
+  by: review-agent
+  date: "2026-12-24"
+provenance:
+  - change: "2026-12-24"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-6"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
+---
+
+Recipe, as run on 2026-12-23: a plain HTTPS GET of the Markdown version returns text/markdown; the platform is the heading above each availability table.
+
+Snapshot, byte for byte: the characters `==>`, one space, the URL `https://platform.claude.com/docs/en/build-with-claude/fast-mode.md`, one LF, then the page text decoded as UTF-8 with a leading BOM dropped, with CRLF and then any lone CR replaced by LF, put in Unicode NFC, with trailing whitespace (what Python str.rstrip removes) cut from every line, with blank lines before the first and after the last non-blank line dropped and every run of blank lines cut to one, and ending in one LF. The SHA-256 of these UTF-8 bytes is the snapshot_sha256 that fact records cite.
+
+Every request of this recipe was made with curl 8.7.1 and its default user agent, curl/8.7.1, with no other header, following redirects.
+
 ## source/anthropic-models
 
 ---
@@ -102,9 +212,9 @@ watch_for: "The older path /docs/en/about-claude/models/overview redirects here.
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-12-23"
+  date: "2026-12-24"
 provenance:
-  - change: "2026-12-23"
+  - change: "2026-12-24"
     written:
       by: writing-agent
       model: "claude-opus-5-6"
@@ -130,7 +240,7 @@ Recipe, as run on 2026-11-11:
 2. The All models table gives the model set and, per row, the context window and the maximum output.
 3. Every model page linked from that table is requested the same way: 18 pages on 2026-11-11, 19 on 2026-12-23.
 4. From each page: the Model ID line, the Released line (a date written as Month D, YYYY), the row headed Input → output under Capabilities, and the Max output rows.
-5. The three retired models in the table (Opus 4.1, Opus 4, Sonnet 4) have no page, so their release dates stay unknown. On 2026-12-23 Sonnet 4.5 is retired too and its page is no longer linked; its record keeps the snapshot of 2026-11-11 for the facts of that page.
+5. The three retired models in the table (Opus 4.1, Opus 4, Sonnet 4) have no page, so their release dates stay unknown. On 2026-12-23 Sonnet 4.5 is retired too: its page is no longer linked, and its address redirects to the deprecations page. Its record keeps the snapshot of 2026-11-11 for the facts of that page.
 
 Snapshot, byte for byte: one block per page, first the index page `https://platform.claude.com/docs/en/models/overview.md`, then the model pages `https://platform.claude.com/docs/en/models/SLUG/overview.md` for SLUG in fable-5-2, fable-5-1, fable-5, mythos-5-2, mythos-5-1, mythos-5, opus-5-5, opus-5, opus-4-8, opus-4-7, opus-4-6, opus-4-5, sonnet-5-5, sonnet-5, sonnet-4-6, sonnet-4-5, haiku-5-5 and haiku-4-5 (18 pages on 2026-11-11; on 2026-12-23 the same list with opus-5-6 and sonnet-5-6 added and sonnet-4-5 left out, 19 pages), in ascending code-point order of their URLs. Each block is the characters `==>`, one space, the page URL, one LF and the page text decoded as UTF-8 with a leading BOM dropped, with CRLF and then any lone CR replaced by LF, put in Unicode NFC, with trailing whitespace (what Python str.rstrip removes) cut from every line, with blank lines before the first and after the last non-blank line dropped and every run of blank lines cut to one, and ending in one LF. The blocks are joined with one LF, so one blank line separates them. The SHA-256 of these UTF-8 bytes is the snapshot_sha256 that fact records cite.
 

@@ -23,9 +23,9 @@ watch_for: "The older path /docs/en/about-claude/models/overview redirects here.
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-12-23"
+  date: "2026-12-24"
 provenance:
-  - change: "2026-12-23"
+  - change: "2026-12-24"
     written:
       by: writing-agent
       model: "claude-opus-5-6"
@@ -51,7 +51,7 @@ Recipe, as run on 2026-11-11:
 2. The All models table gives the model set and, per row, the context window and the maximum output.
 3. Every model page linked from that table is requested the same way: 18 pages on 2026-11-11, 19 on 2026-12-23.
 4. From each page: the Model ID line, the Released line (a date written as Month D, YYYY), the row headed Input → output under Capabilities, and the Max output rows.
-5. The three retired models in the table (Opus 4.1, Opus 4, Sonnet 4) have no page, so their release dates stay unknown. On 2026-12-23 Sonnet 4.5 is retired too and its page is no longer linked; its record keeps the snapshot of 2026-11-11 for the facts of that page.
+5. The three retired models in the table (Opus 4.1, Opus 4, Sonnet 4) have no page, so their release dates stay unknown. On 2026-12-23 Sonnet 4.5 is retired too: its page is no longer linked, and its address redirects to the deprecations page. Its record keeps the snapshot of 2026-11-11 for the facts of that page.
 
 Snapshot, byte for byte: one block per page, first the index page `https://platform.claude.com/docs/en/models/overview.md`, then the model pages `https://platform.claude.com/docs/en/models/SLUG/overview.md` for SLUG in fable-5-2, fable-5-1, fable-5, mythos-5-2, mythos-5-1, mythos-5, opus-5-5, opus-5, opus-4-8, opus-4-7, opus-4-6, opus-4-5, sonnet-5-5, sonnet-5, sonnet-4-6, sonnet-4-5, haiku-5-5 and haiku-4-5 (18 pages on 2026-11-11; on 2026-12-23 the same list with opus-5-6 and sonnet-5-6 added and sonnet-4-5 left out, 19 pages), in ascending code-point order of their URLs. Each block is the characters `==>`, one space, the page URL, one LF and the page text decoded as UTF-8 with a leading BOM dropped, with CRLF and then any lone CR replaced by LF, put in Unicode NFC, with trailing whitespace (what Python str.rstrip removes) cut from every line, with blank lines before the first and after the last non-blank line dropped and every run of blank lines cut to one, and ending in one LF. The blocks are joined with one LF, so one blank line separates them. The SHA-256 of these UTF-8 bytes is the snapshot_sha256 that fact records cite.
 

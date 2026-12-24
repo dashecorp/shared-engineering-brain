@@ -19,7 +19,7 @@ model/anthropic/claude-opus-4-8 | Claude Opus 4.8 | Claude Opus 4.8 (claude-opus
 model/anthropic/claude-opus-5 | Claude Opus 5 | Claude Opus 5 (claude-opus-5): context 1,000,000 tokens, output up to 128,000,… | 2026-11-11
 model/anthropic/claude-opus-5-5 | Claude Opus 5.5 | Claude Opus 5.5 (claude-opus-5-5): context 1,000,000 tokens, output up to 128,0… | 2026-11-11
 model/anthropic/claude-opus-5-6 | Claude Opus 5.6 | Claude Opus 5.6 (claude-opus-5-6): context 1,000,000 tokens, output up to 128,0… | 2026-12-23
-model/anthropic/claude-sonnet-4 | Claude Sonnet 4 | Claude Sonnet 4 (claude-sonnet-4-20250514): context 200,000 tokens, output up t… | 2026-11-11
+model/anthropic/claude-sonnet-4 | Claude Sonnet 4 | Claude Sonnet 4 (claude-sonnet-4-20250514): context 200,000 tokens, output up t… | 2026-12-23
 model/anthropic/claude-sonnet-4-5 | Claude Sonnet 4.5 | Claude Sonnet 4.5 (claude-sonnet-4-5-20250929): context 200,000 tokens, output… | 2026-12-23
 model/anthropic/claude-sonnet-4-6 | Claude Sonnet 4.6 | Claude Sonnet 4.6 (claude-sonnet-4-6): context 1,000,000 tokens, output up to 1… | 2026-11-11
 model/anthropic/claude-sonnet-5 | Claude Sonnet 5 | Claude Sonnet 5 (claude-sonnet-5): context 1,000,000 tokens, output up to 128,0… | 2026-11-11

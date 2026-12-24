@@ -22,6 +22,16 @@ sources:
     snapshot_sha256: "b025a8144b7fe5b5483fad34ce0635b8c81cd65cfb463d635d2bd31cd47be42f"
     path: "../../../sources/anthropic-deprecations.md"
     read_on: 2026-12-23
+  - id: source/anthropic-batch-processing
+    retrieved: 2026-12-23T23:46:11Z
+    snapshot_sha256: "864c44ec130c54a4197f754980ac43d214b881df4962b26666b8d3f42bda197b"
+    path: "../../../sources/anthropic-batch-processing.md"
+    read_on: 2026-12-23
+  - id: source/anthropic-fast-mode
+    retrieved: 2026-12-23T23:46:11Z
+    snapshot_sha256: "52eea0c844cb8f809f4533658cf006a82578cef2a5ae936bf0de0d340346e866"
+    path: "../../../sources/anthropic-fast-mode.md"
+    read_on: 2026-12-23
 links: [provider/anthropic]
 unknowns: [retires_on, pricing.effective_on, pricing.cached_input_read, pricing.cached_input_write, pricing.batch_input, pricing.batch_output]
 schema: 1
@@ -62,8 +72,26 @@ pricing:
 review:
   state: agent-reviewed
   by: review-agent
-  date: "2026-12-23"
+  date: "2026-12-24"
 provenance:
+  - change: "2026-12-24"
+    written:
+      by: writing-agent
+      model: "claude-opus-5-6"
+      effort: "unknown"
+      harness: claude-code
+      tokens:
+        input: unknown
+        cached_input: unknown
+        output: unknown
+      cost_usd_api_equivalent: "unknown"
+      cost_basis: unknown
+    reviewed:
+      by: review-agent
+      model: unknown
+      effort: unknown
+      harness: unknown
+      verdict: approved
   - change: "2026-12-23"
     written:
       by: writing-agent
@@ -88,8 +116,8 @@ provenance:
 |---|---|
 | 1-hour cache write | 8 USD per million tokens |
 | Retirement | not sooner than 2027-12-21 |
-| Batch output limit | not in the list of models with 300K tokens under a beta header |
-| Fast mode | priced for Claude Models on Google Cloud (Anthropic managed), not for the Claude API |
+| Batch output limit | 128K tokens; a batch request for more fails, even with the 300K beta header |
+| Fast mode | on Claude Models on Google Cloud only, not on the Claude API: 8/40 USD where Anthropic manages it; where Google manages it, Google sets the price |
 | US-only inference | 1.1x every token price |
 
 A null price field is a price the page does not list for that line.

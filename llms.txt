@@ -40,7 +40,7 @@ Records of other public brains that cite a record here are listed in [inbound.js
 - [bundles/plans.md](bundles/plans.md): 1 whole record
 - [bundles/harnesses.md](bundles/harnesses.md): 2 whole records
 - [bundles/providers.md](bundles/providers.md): 5 whole records
-- [bundles/sources/a.md](bundles/sources/a.md): 4 whole records
+- [bundles/sources/a.md](bundles/sources/a.md): 6 whole records
 - [bundles/sources/c.md](bundles/sources/c.md): 13 whole records
 - [bundles/sources/d.md](bundles/sources/d.md): 4 whole records
 - [bundles/sources/g.md](bundles/sources/g.md): 4 whole records

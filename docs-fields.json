@@ -215,7 +215,9 @@
       "status": "current",
       "owner": "shared-engineering-brain",
       "describes": [
+        "public/sources/anthropic-batch-processing.md",
         "public/sources/anthropic-deprecations.md",
+        "public/sources/anthropic-fast-mode.md",
         "public/sources/anthropic-models.md",
         "public/sources/anthropic-pricing.md",
         "public/sources/anthropic-rate-limits.md"
@@ -696,7 +698,9 @@
         "public/records/tool/tarball/dotnet-sdk-linux-x64/10.0.404.md",
         "public/records/tool/tarball/temurin-jdk-linux-aarch64/25.0.5.1_2.md",
         "public/records/tool/tarball/temurin-jdk-linux-x64/25.0.5.1_2.md",
+        "public/sources/anthropic-batch-processing.md",
         "public/sources/anthropic-deprecations.md",
+        "public/sources/anthropic-fast-mode.md",
         "public/sources/anthropic-models.md",
         "public/sources/anthropic-pricing.md",
         "public/sources/anthropic-rate-limits.md",
@@ -930,7 +934,9 @@
       "status": "current",
       "owner": "shared-engineering-brain",
       "describes": [
+        "public/sources/anthropic-batch-processing.md",
         "public/sources/anthropic-deprecations.md",
+        "public/sources/anthropic-fast-mode.md",
         "public/sources/anthropic-models.md",
         "public/sources/anthropic-pricing.md",
         "public/sources/anthropic-rate-limits.md",
@@ -989,7 +995,9 @@
       "status": "current",
       "owner": "shared-engineering-brain",
       "describes": [
+        "public/sources/anthropic-batch-processing.md",
         "public/sources/anthropic-deprecations.md",
+        "public/sources/anthropic-fast-mode.md",
         "public/sources/anthropic-models.md",
         "public/sources/anthropic-pricing.md",
         "public/sources/anthropic-rate-limits.md"
